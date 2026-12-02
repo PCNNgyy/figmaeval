@@ -1,0 +1,774 @@
+{
+  "task_previews": [
+    {
+      "asset": "public/assets/tasks/task-001.webp",
+      "sha256": "1495da95b459928b3700e645906c66f08aadeafe25e48509fb337d7e40350c64",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-001.fig",
+      "source_sha256": "cc0a135e25200bf2984531a7e4ebc653206e105f27f2ed933bf40cc9b021c6e2",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-002.webp",
+      "sha256": "373d63483aa8403613df0dc6c4d8fc19f35c6a4a4d054201cb0661389db2b3c0",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-002.fig",
+      "source_sha256": "330a8ef7d77bb1903c5d23e632c552fbfa4d7d0a4a90abb58727a0f642c0a23f",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-003.webp",
+      "sha256": "73ddfd7555c3097ab9f6285bae3ac6fd53a6fbe8545f36c852075d2b97b94616",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-003.fig",
+      "source_sha256": "8d9b6170aa8ee5c569b68c9c6f4822c7195d6acf9eafff9ab58a983abb26dbde",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-004.webp",
+      "sha256": "deeac115bca8a568ee8e98b7c7a1de5d040d3000bd2942e9ca6edef8def1b543",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-004.fig",
+      "source_sha256": "4e4aa435835f6d67c0d8293d793110d218aa0ea922c01f1b27ce1f55c590a8eb",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-005.webp",
+      "sha256": "844cb75c85bbc3298a9b530a24faca4ed7210afc0be459ddecd00647fea792ec",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-005.fig",
+      "source_sha256": "6854b9d6a311a9c6dfd8499feb60786e9aff472b717d219742f764a6426845f6",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-006.webp",
+      "sha256": "bf9353e15525bea0c95db1741a523e9904c650a55975a9ea54b080c427535f3c",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-006.fig",
+      "source_sha256": "c9e8d083dbe643f7e6b9c5a11392343ee2d7b7958f054043f4145467f3d0e7f6",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-007.webp",
+      "sha256": "f8a98b58ea3379607e0d5323b150dd9cb98d1dfbd77241b8c1b79f939f9f5401",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-007.fig",
+      "source_sha256": "f395313cd9d22e18331c8ef95168c55500d52810249a7209403d74d60b9f7510",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-008.webp",
+      "sha256": "886e21e7c48744e652a4fe15b8bad3cc24dff62d687e916d8a606ff461882faa",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-008.fig",
+      "source_sha256": "d37d8791c2f48870a069d502a19fb1e6136a686a2cd160421df01613edab3335",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-009.webp",
+      "sha256": "6eb11a1151045508477f1e180c8c1d9250c8a0d40faff35e26d66e0970dfa4c5",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-009.fig",
+      "source_sha256": "b007dd6efc20f4aae3b41a520198dd482e04d85556ac39d738305cc03f25bfe8",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-010.webp",
+      "sha256": "9a4c4010a2c120f35d05d71130a100914e969706b71f7aa24af899875ee50a38",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-010.fig",
+      "source_sha256": "106a309ea078b7606fd6af8e719c232d59ed4e51a29477f9c2dcc393bb02470a",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-011.webp",
+      "sha256": "51fa456d7c81a892b6424962bf237752ec9c7121424d44397d040c906d478c4c",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-011.fig",
+      "source_sha256": "7fcc71cf27706e584aa65cbc5dd042b4e68301cb5e81f0803ecfde06e778f815",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-012.webp",
+      "sha256": "a2922c082de4ee1ff1b33c302ece3620fcb48abae64ec0a49bf4b07fec7fea2e",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-012.fig",
+      "source_sha256": "60eb15ecf5dde7e9ead30688a0dbdb8d5cb5462f2f690a11d98da6e0f0ae3af6",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-013.webp",
+      "sha256": "616dee25850782e9e1b8dbbdd76b865071cdef33ecdf81bd60cff400f1e5d889",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-013.fig",
+      "source_sha256": "b957bb6e48203a5d39db2ef4d96e0fae3e4f1aa39699c9e83d5e4b7a0fc3332a",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-014.webp",
+      "sha256": "d082c4eac3a9f311e761da665804ecadf10a9d32251431c955190ac86daa740f",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-014.fig",
+      "source_sha256": "10562367f4962555337ce34833c1aaeeeadff3a917afede1aba275a82a309ae5",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-015.webp",
+      "sha256": "6ea075a47f167f26fc85a61c9bd3a75f5c85ea95d9beff4e5e22b0a7067e8965",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-015.fig",
+      "source_sha256": "8088ea8ffca61fe861e80c5814c0c574b7e8176ccb3933d183b50a7079cf5fb2",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-016.webp",
+      "sha256": "b17c2cf94a15b576cacd135496d7c199246fae0ef119e30c97403ecb19f94aa7",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-016.fig",
+      "source_sha256": "a6016c54c8d101d2cfcdb3f8bb5bc6b8a0084501826182b7e20caafb28ad6f47",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-017.webp",
+      "sha256": "660cc61f9c7728b6b79be8bb8060c3b9504b3efe818e49d531e52e53367b7374",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-017.fig",
+      "source_sha256": "4591aa974e1621b99b1e2b1a34acbc3ecc63a0f063224a5e03ffffc7ac664e29",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-018.webp",
+      "sha256": "315622eda19d2724bda66941f57b774034c5bdf16ab521e9b5b594351467777c",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-018.fig",
+      "source_sha256": "c9524a0a56edce973b6210b1850612a0f0bc9655d9d98e7554889a17c7b70452",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-019.webp",
+      "sha256": "e227ce07737c8e2910614a95c95f3b276f118d914d39b367509e44c8becfe94c",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-019.fig",
+      "source_sha256": "eec395dbf785c4b1cd02ea780bb972b80413a4581d5867c66f7147bdd573fb0a",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-020.webp",
+      "sha256": "cd623f871767f76c2494dffc45c129ffbac4eec9194e02ea2aca67dff9b3c695",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-020.fig",
+      "source_sha256": "464c28b8fffb883944a719b0f7f014d58be1dbb8870f9479eae3da0d5644ae15",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-021.webp",
+      "sha256": "c031d4bba6652a93527688dc48042d7b23a61ceedacd7f9609660bd57c47ec34",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-021.fig",
+      "source_sha256": "d7b9039cc3bed618e9466101c10b42f5a78bd86c6046615312b3ec814c1fbe16",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-022.webp",
+      "sha256": "c9c4d753a3492095206a65a44268c14737723dee6a28ff55761ba870f21a9667",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-022.fig",
+      "source_sha256": "da50bfb05d8e947f23762cf35ea970d0b7600ef0b8496aaf16cc00c96dd7d885",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-023.webp",
+      "sha256": "b3bb2fa2a9ebc50ce44770d5a3851e5e90e4a660ce6ace565e20e5447431c9ef",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-023.fig",
+      "source_sha256": "4e12d385095e5cdaf484ee3c31944af19d6876591d27c0bb8990bad52590fd37",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-024.webp",
+      "sha256": "122af9c67053d8860e491913e547bdab0f3e3809c1bc517dc3767da9df188cbc",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-024.fig",
+      "source_sha256": "4987733ab8aba3b6d7115632a33c04c618f07ea27720daada941d02d331dbd9f",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-025.webp",
+      "sha256": "6f94860ee458cbed0c856ed3225c9ebbfb23400db5e93fab233a247091a4f151",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-025.fig",
+      "source_sha256": "5357330fedaa565883feadd897348b4f9c57fecc897d5a9a7b7764edf1237b95",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-026.webp",
+      "sha256": "6beb4013314990295ffe7588b6506bbaefeacb926d435c66ff943f377f999842",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-026.fig",
+      "source_sha256": "8983aaf4caa11b25954641d2e4ad898ae3f85a37c67ae368c4ecc2d9bc192243",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-027.webp",
+      "sha256": "ee6fd8d4103fe4f0ec74768338a1f66ee8bc8232fe9921010eb5095d12e2519c",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-027.fig",
+      "source_sha256": "246c75f7d3ee7b9691b35ea35f598258bf1549791d2b4f73f5048b65cb25c5a6",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-028.webp",
+      "sha256": "6f103e2f3698d1c12d496775ac77ed598be02c702e432069a1c4ce1c04b8cc31",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-028.fig",
+      "source_sha256": "536fcc35ab44c0dfdf12e1fbd02f2c3e6dd59d527a78c3338409302149456154",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-029.webp",
+      "sha256": "cf910afcb218798f85db2b43ac38abaf2d4bf0ac9ef62954ebaa8906080fea1c",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-029.fig",
+      "source_sha256": "4fa876e07350d546275afffcadd4e4e5044ae93428195e75f119abde30831dc2",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-030.webp",
+      "sha256": "e38d0323158c29112b494011f8756c9e32781dbb353840e24ae8763e660d2716",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-030.fig",
+      "source_sha256": "f73042e2773af4d1461c7f2414aef4ea90af447fd12d17a6932b80291f82b548",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-031.webp",
+      "sha256": "edcbf91fa20b67dba77bb0231508b033bd6cb14160d9444d058e75155d98a127",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-031.fig",
+      "source_sha256": "a7033651dddf8d4b876a6f9a2d61e979b62f9b6cd1687ff50545f3d6db4aff23",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-032.webp",
+      "sha256": "7f52aae06610b439a9c286e16c82a31d26f99dcb404537c12b3a584cd9ee67e0",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-032.fig",
+      "source_sha256": "c70e71afff778be2e6a2029d69d83ddc5f66ef15530fbccdeb10e64f36bd7cb8",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-033.webp",
+      "sha256": "cd643e19cf8a0521e9a6111a9324f4cd15564349ba939bda60fa4be3731e6baa",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-033.fig",
+      "source_sha256": "3f107dfdd42840c6bbb54b9a1ea72bf45434fb945995c0ca198c9ad9caaca933",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-034.webp",
+      "sha256": "b9796762d3cc80c6e3dfd1e4d75fa297687d19415405c7712a44ba692bb39731",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-034.fig",
+      "source_sha256": "651b9b9021b8962b68b172b737c27b81a491d120ff3f932f7abd5e55eae0ef72",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-035.webp",
+      "sha256": "a34a4424bb7be403b529a1056a7a875550a889e710b639f6798e46d3b32d90f1",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-035.fig",
+      "source_sha256": "4e17fd125a4ceacdd810aed4b489c222671be127d0aad106840c69e9e8414876",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-036.webp",
+      "sha256": "06406abc15adfa1c4efa5a58a329d571ba00d144ee1b1464c7f2e0016c38c252",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-036.fig",
+      "source_sha256": "4b1731230f3efa9eb7042d02ff503814ce66119ebd31a9aa3591c5abd26cf34b",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-037.webp",
+      "sha256": "74d05c276a7c60a866decf091ca39f69b0ffb898339e78cc936ac9add43fe843",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-037.fig",
+      "source_sha256": "dbc806a360aa3addb7a20ed9cf4dd6ce9c9db41967bff29b751ab2b3e0ccf74f",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-038.webp",
+      "sha256": "aaff3efb63fc21b7f1f5630c34a6a47fb573ad147385ecc7f2c196f33751f80e",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-038.fig",
+      "source_sha256": "24b94d980d51ec88ee6ea401761a5feba9c376a37e1dc6ecaacfdeb94782e2c8",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-039.webp",
+      "sha256": "a581674070f2fe937f45989f917e3032e96b6f17c975a9d364c466442b5809e0",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-039.fig",
+      "source_sha256": "23b967c46e20a84e6c1a74cb149c231c4677f23ecd650e21506c1b7be87b50c1",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-040.webp",
+      "sha256": "0d3265ccdea254387b4e608c37b80549faaf6db1b465aefb615c143521b8f002",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-040.fig",
+      "source_sha256": "4a826915e6dbeb7b59eb054463b2aa002e636c4d1a70dcb50ddcd9aee9e682da",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-041.webp",
+      "sha256": "e3dbdf6b5195fff284901c13d0aadea89fe720cd2478056a5a837b9f9387ac46",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-041.fig",
+      "source_sha256": "6aa9eda7746d72a04358011b162aa5f68b24c3a638ed740e3b9e33c4064337f2",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-042.webp",
+      "sha256": "ae8eacedc998c763ffc794163c199f539a9d6217c6b85dc577f071539e4c740e",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-042.fig",
+      "source_sha256": "b12eb342123236e4259c7ff119f5a101d71900553af535b48a13e5f2a6196441",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-043.webp",
+      "sha256": "66c04a109f9f8ae66574dcb13fcdace9e46c076cff6d82420e57646dbacf6cb2",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-043.fig",
+      "source_sha256": "bb7ef92eeb7294143e7e24a3fc1c0024af27904f33fe28d1e74aa290418dc51c",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-044.webp",
+      "sha256": "25248570da245221c4e36753eab9998360c6acd98cab321e377c7d5a44d81232",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-044.fig",
+      "source_sha256": "c606d9f17cfba3cebe51d874a43cc88c6038cce2eae3a7637511eb0b327b3b61",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-045.webp",
+      "sha256": "0836832e7059d320b9f2b45718555cff48115be926ae6a97dc67e2232b2802fc",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-045.fig",
+      "source_sha256": "b41e5d6522f8424f2707d4e3b1fd288a89352ae50398ea0a221384b13eee956c",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-046.webp",
+      "sha256": "d45e71b773cfb9b32481eab1cb3ca4dc2e947a9947443f34740dc87cbc7a2ce9",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-046.fig",
+      "source_sha256": "90ca283a6b8c5e8419cce6d671c77df6bdedf6c47fc00af351a00d8bf3ed4173",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-047.webp",
+      "sha256": "02db7fa04930feef2853615b84c3e2777e11944d7b8fea185de8324f4118fe77",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-047.fig",
+      "source_sha256": "e8d1868e3a2337e16a76442df00fbf917ba99a6b99e17d7ebd1a5bb097fc8d53",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-048.webp",
+      "sha256": "40580e77900a0d340a655d4bcdac24ab0ad87a12bb7cb165a96112fe874bec97",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-048.fig",
+      "source_sha256": "37e83c2d51af1b7a9dd90e5a2a67cd859fe199050445936813fc611e6395960a",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-049.webp",
+      "sha256": "4affdbcae34715d94510c7ef0254b0119c3cc90f2f1a8b2be24d3c977d82d822",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-049.fig",
+      "source_sha256": "c898e6321078ddf780d13fb17e3377c211548d605654b336e67d033b7d5d0564",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-050.webp",
+      "sha256": "b5e7337f3b02ed03502c5ec616a00dbe493e16e7152f837fe5845aa21eebac76",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-050.fig",
+      "source_sha256": "36c69b4eb29401d3f8527cd6eb4b7ce1ae60b45d14d5d89526db7f8a276e7e39",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-051.webp",
+      "sha256": "b520de5e475a8dc92dfb2851044c1b83e6d59922c28aa2695935057dde0307f7",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-051.fig",
+      "source_sha256": "ff7fc13a5ab39d7147cacde7c107328f79a4221e6dfdd748cb7bf5e9d7beb1b1",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-052.webp",
+      "sha256": "65173e4ed90e4fa06441bdc2bb3935f19a75db7916be49be2ec2b571fef71b84",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-052.fig",
+      "source_sha256": "c7e3ad9b3ae8a4051969c43a8fde8f32a6e586fe4762e16c5e0caa0f55b512c4",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-053.webp",
+      "sha256": "8d42f736bd643ce7c5428d5efe5c6a0bc3a3c4b63b44f91e724da826c514faf9",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-053.fig",
+      "source_sha256": "71be00fc56c12ce1c0376b347db6e063a552323b65c01d8add6c658d0e834fe1",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-054.webp",
+      "sha256": "67e347c09316f3e83ef4cd7b9ee81ea1a599d2a0afe27f736e980071e8d3f454",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-054.fig",
+      "source_sha256": "de63234174c1f2359e0fe760d8e03576af91456d1b097b1d4d0a258fe7130213",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-055.webp",
+      "sha256": "7970492c24b5eeeb9348c894c01d9020cbd88dc07b265b8749bc96117d0fe93b",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-055.fig",
+      "source_sha256": "b9b6d94fe215782ae67f2b642d22fc4e677881f0b8869ea9433a143678af26fc",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-056.webp",
+      "sha256": "533a59df0dcffe1d2067a3b8d0de439a45b93527f269bbcc6c79d2fc27cb865a",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-056.fig",
+      "source_sha256": "9eadf7b5f650c2ffad68b864dacae892211897c02db60e5fcaf1c296761ba3fe",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-057.webp",
+      "sha256": "6216a8f5b7315065c13cf5d93fbed0203a71d687a92bde46741139b2ca3d6537",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-057.fig",
+      "source_sha256": "9f6b2acab5197e6ea0c80698d090b493cf0701d77b0d0a940683013b4fd14ba8",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-058.webp",
+      "sha256": "0851e174dcadcb33e1b7036c28f155467ed0fcbdab2f1b832778e787d5a4a9da",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-058.fig",
+      "source_sha256": "2fec2671abb3eb4c4146c8b327eaf6ed1b81dac96591636e3826259770690f08",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-059.webp",
+      "sha256": "127ebd4a5a5ce5eb47c1ecbb8014a8bc96c679bcd1da4145291380f8dc82b7c1",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-059.fig",
+      "source_sha256": "0beaacacaf9b3e48ecc6494440955f4072922743dd567667748af5dd6c3df2b6",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-060.webp",
+      "sha256": "68593bac3c15519f7d1d66b286acb1e7afd8be087d6c27c76fa7c3eaf44a013c",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-060.fig",
+      "source_sha256": "f939a4bc9bfee083d66a1836728e7199fc6cab53b52bc2f326fc8780fd3bdb7b",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-061.webp",
+      "sha256": "077d17368088e20501e32e6f6c7ba8ea5a290c07cba7454e35a70679687f7fd7",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-061.fig",
+      "source_sha256": "1d25ccac6688d837b48050dc39b9ed0bac34459298593e586671e98616f118e8",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-062.webp",
+      "sha256": "6b9c65c4b1db8bf338dab74aaf45dc21bffd1c252294e1dd7d3f8513ba2294ac",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-062.fig",
+      "source_sha256": "37882119d79ac4865c0c856c6203ad574acc5ef1ef4873ec81b8f09be85b7e53",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-063.webp",
+      "sha256": "cc9a5c34a7150dc0d7ebb26424a741bf37d19346738530d228ba68aaf3304d33",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-063.fig",
+      "source_sha256": "8dbc1ab43fb18156c72ad02c584d07719b078a7abb212e273ffa12ebd5176695",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-064.webp",
+      "sha256": "d9de6a9e9985543aca98588e73e0a054bab10084bea50bd088c99325d3752fce",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-064.fig",
+      "source_sha256": "f71fdb18659fd9069ea719e1ba1cd27490ed14d54768e25d18f628c93795efa0",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-065.webp",
+      "sha256": "fc1ca7615c677aa51a88dd0aaba46394d32f6a8c5c92f32f79b65208b609761f",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-065.fig",
+      "source_sha256": "17dec10eb5d0689508d99dd7769619f97975f9c49a6aa0b939a20e4824ebdbfe",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-066.webp",
+      "sha256": "d056e957d3f5e3e08a58a59d3dc909278b22325caaba29ba2f92e5a91bb66c06",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-066.fig",
+      "source_sha256": "b80aa11aa637aff38b9d813f9b9b0a765a0f6650afdea8d976ca5dd4ba11e663",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-067.webp",
+      "sha256": "d5939ed3f4144219d7673415918caff17b10bbbde1f6ccd2f33a3890b0985dd6",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-067.fig",
+      "source_sha256": "d487e625523e78497af23f9cb227076f564d38d8a6bc10842eea2fc3819da1e7",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-068.webp",
+      "sha256": "362a7d4556becfca3740939dfa8fd5c5bec302ca748866b797d01f199b2ca68d",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-068.fig",
+      "source_sha256": "dd7afb678153042315bb8df65bf3a5dcff8cf21c9193095dd53769c50a9afce1",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-069.webp",
+      "sha256": "c79fcb112335205508e1888b03b2cb607abb00611b7321eee0be45727d8c88a7",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-069.fig",
+      "source_sha256": "a98410ac3208c30915704a1f2607bdff02dea9020eb04a8448983d00fc866de6",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-070.webp",
+      "sha256": "51dac6d7e5d71713c48564b26ef5d11497bafd5aec61ac5ad01bf4cf5ba9fbe4",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-070.fig",
+      "source_sha256": "49064885f2cd84d1b56d6530115a04249c0eb67667dfdcfb45e24357fcec839d",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-071.webp",
+      "sha256": "4006580de0a91a022226f13d898d30109ca16e6cf15004bc7416c0aa4b370765",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-071.fig",
+      "source_sha256": "39817274e2a5a0b2551c7b00eff16fd71c451351e75a6e1c8b03465def255b36",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-072.webp",
+      "sha256": "a872f458f675d3e3e3f5a17fa9558a5f4521cbc95cc92db5da9e6a9edf59881d",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-072.fig",
+      "source_sha256": "afe2e415e0ca719fc541f06ebf50d763b507775528a7b0368e47ba4654d0fc80",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-073.webp",
+      "sha256": "3450c2482be86ab470478ce98c5826a497d2e84a9ebc6635e4479af9af887c12",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-073.fig",
+      "source_sha256": "f3d1ecf993546cf30b863998544b43f946ae51ac978a1820aa27386e99f589ce",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-074.webp",
+      "sha256": "04386a4b26977b81e5684de928dd9b8de3669dbd6873e2e525ec8b86d93f2138",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-074.fig",
+      "source_sha256": "b1df055cc91a21fe60bee5a7563fbc77ff1057af9b44ae36db3989aaa069c339",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-075.webp",
+      "sha256": "9f80fcfc691aa193144880ddf8d4931ef8871cc9897ea8a9e3777d9e0af92e69",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-075.fig",
+      "source_sha256": "b70e7ed7fc3a492b6c88d52d51032b82b7e5be1bedc85fb7f12c90032c7fc03c",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-076.webp",
+      "sha256": "70e3851f4709834adfeb016a8d8084eddfb2f2a999da3e6ccc6f2b0082866c02",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-076.fig",
+      "source_sha256": "61e289da5ab3106f567be3b7a6b9b1b6ca096e62f2c1c2ea6f9240a5c557f773",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-077.webp",
+      "sha256": "79cfaa158395d8fea3fe8280c72808f6e0ce829b307968d8af7ff99be5d8fcec",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-077.fig",
+      "source_sha256": "5a7750199a1f31a864d4232550154b92ca29f317925811a38e0bfae40a7d0ae3",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-078.webp",
+      "sha256": "5fdf9805c54bdefb7d40439ad5dca0fdc50d1f34694113a4c2f17cd6e82cbd61",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-078.fig",
+      "source_sha256": "4aa35aa304cd639a55ebd5ae31e22f4e5a0fb1ba3239bfc69db573c37e6ffa59",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-079.webp",
+      "sha256": "867d4a760d78875d0e6072317833697521ed98457a4a209633d36c95f55fd5f0",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-079.fig",
+      "source_sha256": "335b9693407afeb746d6a1e8f21e89b727dc36ed698599c76ad5d6c9a2000a1d",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-080.webp",
+      "sha256": "fc4fd9ae68aad6ba5994dd807f3041e100b2ebc02666d58c18cc8d114e167026",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-080.fig",
+      "source_sha256": "55d56135a04a0a7701af57cf582b0afa724b9631414d658c4d0fb4e67efd8d38",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-081.webp",
+      "sha256": "32331a57e7c4118a5a8e1c19c081f927669029e577713ae0305728221c582a7f",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-081.fig",
+      "source_sha256": "06ebf5aee949b4b1ff1cf789b307fc21804795b845389e87117653604b91ecf1",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-082.webp",
+      "sha256": "c3166dcbc49ea10698b5848e959aa65d392e21fead61021d3a18296a74b7f99c",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-082.fig",
+      "source_sha256": "cbda1b7c248146e1152c61014cc2c3998194c0518e937b9211ecf8f4078b5ec3",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-083.webp",
+      "sha256": "161d028339ee9ea525de4dde5e3b36a25832709a505b7bdede08c0fde0fd5f03",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-083.fig",
+      "source_sha256": "2c0c84a937f9a207d04d441ace9bf27f9389d35e63bb8ba5807b6268b69df437",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    },
+    {
+      "asset": "public/assets/tasks/task-084.webp",
+      "sha256": "cb952c9e956a4cdc7d5f58f210b9c069cb81371af7254a6f5b004c6314f83b36",
+      "source": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-084.fig",
+      "source_sha256": "a361d4b90e27cc31a726ff186b7a104fb846bde674e17738c5aaed488f450423",
+      "archive_member": "thumbnail.png",
+      "meaning": "native starter task-instruction preview",
+      "conversion": "WebP quality 90; original input image retained in native archive"
+    }
+  ],
+  "agent_previews": {
+    "source": "unchanged public/assets/frames/*-opus.png and *-sol.png exports",
+    "conversion": "WebP quality 86, aspect ratio preserved, maximum 600\u00d71500"
+  },
+  "paper": {
+    "source": "https://arxiv.org/pdf/2611.32321",
+    "version": "v1",
+    "sha256": "3e7b384f3a4eaff04320cf66588333931f17489c7971a3510714ea0502e82e67"
+  },
+  "social_card": {
+    "source": "scripts/render-social-card.mjs",
+    "format": "1200\u00d7630 PNG",
+    "content": "site wordmark and actual Foodgo output previews"
+  }
+}

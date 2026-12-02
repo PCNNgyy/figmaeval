@@ -1,0 +1,40 @@
+---
+import { tasks } from '../data/paper';
+import { gallery } from '../data/research';
+const base=import.meta.env.BASE_URL;
+const asset=(n:string)=>`${base}assets/${n}`;
+const frame=(n:string)=>asset('frames/'+n);
+const preview=(n:string)=>asset('previews/'+n.replace('.png','.webp'));
+const icons={expand:'M8 3H3v5 M16 3h5v5 M21 16v5h-5 M3 16v5h5',play:'M9 5l11 7-11 7z'};
+---
+<section id="showcase" class="section showcase-section shell">
+        <div class="section-top"><div><p class="eyebrow">Examples</p><h2>Same brief. Different designs.</h2></div><p class="section-aside">Requirements and resources are fixed.<br />The design solution is up to the agent.</p></div>
+        <div class="gallery-tools"><label>Find an example<input id="gallery-search" type="search" placeholder="Search tasks…" /></label><label>View models<select id="gallery-model"><option value="all">Both models</option><option value="opus">Claude Opus 5.5</option><option value="sol">GPT-6.1 Sol</option></select></label></div><p id="gallery-empty" hidden>No matching examples. Try another task name.</p><div class="task-tabs" role="tablist" aria-label="Design task">
+          {tasks.map((task,i) => <button type="button" id={`tab-${task.id}`} role="tab" aria-selected={i === 0 ? 'true' : 'false'} aria-controls={`panel-${task.id}`} tabindex={i === 0 ? 0 : -1} data-task={i}>{task.name}</button>)}
+        </div>
+        <div class="compare-modes" role="group" aria-label="Comparison layout">
+          <button type="button" data-mode="pair" aria-pressed="true">Side by side</button>
+          <button type="button" data-mode="wipe" aria-pressed="false">Drag to compare</button>
+        </div>
+        {tasks.map((task,i) => <div id={`panel-${task.id}`} role="tabpanel" aria-labelledby={`tab-${task.id}`} class="showcase-panel" hidden={i !== 0}>
+          <div class="brief-panel">
+            <span class="label-chip">{task.category}</span><h3>{task.name}</h3><p class="screen-name">{task.screen}</p><p>{task.description}</p>
+            <div class="brief-divider"></div><span class="small-label">DESIGN DECISIONS</span><p class="focus-text">{task.focus}</p>
+            <div class="fixed-resource"><span aria-hidden="true">▤</span><div>Shared starter file<small>Brief · Foundations · Components · Media</small></div></div>
+            <p class="source-caption">Full Figma frame exports. Selected paper examples, not a complete model-output archive.</p>{gallery.find(t=>t.id===task.id)?.datasetId && <a class="text-link" href={`${base}tasks/${gallery.find(t=>t.id===task.id)!.datasetId}/`}>Read the task brief</a>}
+          </div>
+          <div class="comparison-stage" style={`--task-color:${task.color}`}>
+            {['Claude Opus 5.5','GPT-6.1 Sol'].map((model,index) => <figure class="design-result" data-model={index===0?'opus':'sol'}><figcaption><span class={`mini-swatch ${index === 0 ? 'purple' : 'coral'}`}></span>{model}</figcaption><button class="screen-open" type="button" data-zoom aria-label={`Enlarge ${model} ${task.name} design`} data-caption={`${task.name} · ${task.screen} · ${model}`}><img src={preview(task.frames[index].file)} data-original={frame(task.frames[index].file)} width={task.frames[index].width} height={task.frames[index].height} loading="lazy" alt={`${model} design for ${task.name}: ${task.screen}`} /><span class="enlarge-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icons.expand} /></svg></span></button></figure>)}
+          </div>
+          <div class="wipe-stage" hidden style={`--task-color:${task.color};--frame-aspect:${Math.max(...task.frames.map(frame => frame.width/frame.height))}`}>
+            <div class="wipe-legend"><span>Claude Opus 5.5</span><span>GPT-6.1 Sol</span></div>
+            <div class="wipe-frame">
+              <div class="wipe-layer"><img src={preview(task.frames[1].file)} width={task.frames[1].width} height={task.frames[1].height} loading="lazy" alt={`GPT-6.1 Sol · ${task.screen}`} /></div>
+              <div class="wipe-layer wipe-leading"><img src={preview(task.frames[0].file)} width={task.frames[0].width} height={task.frames[0].height} loading="lazy" alt={`Claude Opus 5.5 · ${task.screen}`} /></div>
+              <span class="wipe-line" aria-hidden="true"><b>↔</b></span>
+              <input class="wipe-input" type="range" min="0" max="100" value="50" aria-label={`Reveal the Claude Opus design for ${task.name}`} aria-valuetext="50 percent Claude Opus" />
+            </div>
+          </div>
+        </div>)}
+        <p class="under-caption">Agents decide information hierarchy, layout, components, asset composition, interaction states, and editable structure.</p>
+      </section>

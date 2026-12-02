@@ -1,0 +1,25 @@
+{
+  "conditions": "Local Astro preview servers, fresh browser contexts, 1440×1050, no network throttling, no scroll. Resource sizes are measured cold-context transfers, not Lighthouse scores or field performance.",
+  "measurements": [
+    {
+      "label": "before",
+      "navigation_bytes": 27335,
+      "initial_resource_requests": 20,
+      "initial_resource_transfer_bytes": 1461475,
+      "initial_image_bytes": 704434,
+      "initial_script_bytes": 3924,
+      "dom_content_loaded_ms": 77,
+      "document_height": 12652
+    },
+    {
+      "label": "after",
+      "navigation_bytes": 7968,
+      "initial_resource_requests": 17,
+      "initial_resource_transfer_bytes": 851139,
+      "initial_image_bytes": 186814,
+      "initial_script_bytes": 3572,
+      "dom_content_loaded_ms": 34,
+      "document_height": 5779
+    }
+  ]
+}

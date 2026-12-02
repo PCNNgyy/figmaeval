@@ -1,5 +1,7 @@
 # FigmaEval
 
+![FigmaEval: professional UI design benchmark with real agent outputs](public/assets/og-figmaeval.png)
+
 <details>
 <summary><strong>English</strong></summary>
 
@@ -21,7 +23,7 @@ The [benchmark](benchmark/README.md) includes native Figma inference, three-judg
 
 ## Project website
 
-The homepage leads with the dataset, a native starter preview, direct Figma access and native downloads. The searchable 84-task catalog links to complete task detail pages. Research examples, model comparisons, the recorded Foodgo sequence, results and paper remain below the dataset. The site builds to static files for GitHub Pages.
+The research homepage introduces the benchmark, real agent outputs and paper findings. Dedicated [Leaderboard](https://pcnngyy.github.io/figmaeval/leaderboard/), [Dataset](https://pcnngyy.github.io/figmaeval/dataset/), [Gallery](https://pcnngyy.github.io/figmaeval/gallery/), [Methodology](https://pcnngyy.github.io/figmaeval/methodology/) and [Docs](https://pcnngyy.github.io/figmaeval/docs/) pages support exploration and use. All 84 task-detail URLs and previous homepage anchors remain compatible. The site builds to static files for GitHub Pages. See [website maintenance](docs/website.md) for shared data sources, visual assets and checks.
 
 ## Website development
 
@@ -78,7 +80,7 @@ The project page is published at `https://pcnngyy.github.io/figmaeval/`. The gen
 
 ## 项目网站
 
-首页优先展示数据集、原生模板预览、Figma 访问入口和文件下载。84 道题均可搜索，并有独立的完整题目详情页。研究示例、模型对比、Foodgo 设计过程回放、评测结果和论文位于数据集之后。网站构建为静态文件，通过 GitHub Pages 发布。
+首页介绍研究定位、真实模型设计成果和论文发现；排行榜、题库、设计画廊、评测方法和文档分别提供独立页面。84 道题的详情链接与原首页锚点继续兼容，保留原生下载、公开只读 Figma 链接、模型比较和 Foodgo 回放。网站仍构建为 GitHub Pages 静态文件，维护方式见[网站开发文档](docs/website.md)。
 
 ## 网站本地开发
 

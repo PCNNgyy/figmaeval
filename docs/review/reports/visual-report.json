@@ -1,0 +1,468 @@
+{
+  "pages": [
+    {
+      "route": "home",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 653,
+      "h1": [
+        "Can AI agentsdesign likeprofessionals?"
+      ]
+    },
+    {
+      "route": "leaderboard/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 532,
+      "h1": [
+        "Look beyond the overall score."
+      ]
+    },
+    {
+      "route": "dataset/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 602,
+      "h1": [
+        "From a brief to a complete product."
+      ]
+    },
+    {
+      "route": "gallery/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 539,
+      "h1": [
+        "One specification. Many design decisions."
+      ]
+    },
+    {
+      "route": "methodology/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 556,
+      "h1": [
+        "Professional judgment, made explicit."
+      ]
+    },
+    {
+      "route": "docs/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 534,
+      "h1": [
+        "Start with a task.<br/>Then run an evaluation."
+      ]
+    },
+    {
+      "route": "tasks/task-003/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 551,
+      "h1": [
+        "Foodgo"
+      ]
+    },
+    {
+      "route": "home",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 543,
+      "h1": [
+        "Can AI agentsdesign likeprofessionals?"
+      ]
+    },
+    {
+      "route": "leaderboard/",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 526,
+      "h1": [
+        "Look beyond the overall score."
+      ]
+    },
+    {
+      "route": "dataset/",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 585,
+      "h1": [
+        "From a brief to a complete product."
+      ]
+    },
+    {
+      "route": "gallery/",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 528,
+      "h1": [
+        "One specification. Many design decisions."
+      ]
+    },
+    {
+      "route": "methodology/",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 525,
+      "h1": [
+        "Professional judgment, made explicit."
+      ]
+    },
+    {
+      "route": "docs/",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 522,
+      "h1": [
+        "Start with a task.<br/>Then run an evaluation."
+      ]
+    },
+    {
+      "route": "tasks/task-003/",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 528,
+      "h1": [
+        "Foodgo"
+      ]
+    },
+    {
+      "route": "home",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 525,
+      "h1": [
+        "Can AI agentsdesign likeprofessionals?"
+      ]
+    },
+    {
+      "route": "leaderboard/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 528,
+      "h1": [
+        "Look beyond the overall score."
+      ]
+    },
+    {
+      "route": "dataset/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 560,
+      "h1": [
+        "From a brief to a complete product."
+      ]
+    },
+    {
+      "route": "gallery/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 526,
+      "h1": [
+        "One specification. Many design decisions."
+      ]
+    },
+    {
+      "route": "methodology/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 524,
+      "h1": [
+        "Professional judgment, made explicit."
+      ]
+    },
+    {
+      "route": "docs/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 527,
+      "h1": [
+        "Start with a task.<br/>Then run an evaluation."
+      ]
+    },
+    {
+      "route": "tasks/task-003/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 525,
+      "h1": [
+        "Foodgo"
+      ]
+    },
+    {
+      "route": "home",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 531,
+      "h1": [
+        "Can AI agentsdesign likeprofessionals?"
+      ]
+    },
+    {
+      "route": "leaderboard/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 526,
+      "h1": [
+        "Look beyond the overall score."
+      ]
+    },
+    {
+      "route": "dataset/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 558,
+      "h1": [
+        "From a brief to a complete product."
+      ]
+    },
+    {
+      "route": "gallery/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 530,
+      "h1": [
+        "One specification. Many design decisions."
+      ]
+    },
+    {
+      "route": "methodology/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 525,
+      "h1": [
+        "Professional judgment, made explicit."
+      ]
+    },
+    {
+      "route": "docs/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 521,
+      "h1": [
+        "Start with a task.<br/>Then run an evaluation."
+      ]
+    },
+    {
+      "route": "tasks/task-003/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 523,
+      "h1": [
+        "Foodgo"
+      ]
+    },
+    {
+      "route": "home",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 525,
+      "h1": [
+        "Can AI agentsdesign likeprofessionals?"
+      ]
+    },
+    {
+      "route": "leaderboard/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 526,
+      "h1": [
+        "Look beyond the overall score."
+      ]
+    },
+    {
+      "route": "dataset/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 588,
+      "h1": [
+        "From a brief to a complete product."
+      ]
+    },
+    {
+      "route": "gallery/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 533,
+      "h1": [
+        "One specification. Many design decisions."
+      ]
+    },
+    {
+      "route": "methodology/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 530,
+      "h1": [
+        "Professional judgment, made explicit."
+      ]
+    },
+    {
+      "route": "docs/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 528,
+      "h1": [
+        "Start with a task.<br/>Then run an evaluation."
+      ]
+    },
+    {
+      "route": "tasks/task-003/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 530,
+      "h1": [
+        "Foodgo"
+      ]
+    },
+    {
+      "route": "home",
+      "width": 360,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 533,
+      "h1": [
+        "Can AI agentsdesign likeprofessionals?"
+      ]
+    },
+    {
+      "route": "leaderboard/",
+      "width": 360,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 528,
+      "h1": [
+        "Look beyond the overall score."
+      ]
+    },
+    {
+      "route": "dataset/",
+      "width": 360,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 559,
+      "h1": [
+        "From a brief to a complete product."
+      ]
+    },
+    {
+      "route": "gallery/",
+      "width": 360,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 525,
+      "h1": [
+        "One specification. Many design decisions."
+      ]
+    },
+    {
+      "route": "methodology/",
+      "width": 360,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 526,
+      "h1": [
+        "Professional judgment, made explicit."
+      ]
+    },
+    {
+      "route": "docs/",
+      "width": 360,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 519,
+      "h1": [
+        "Start with a task.<br/>Then run an evaluation."
+      ]
+    },
+    {
+      "route": "tasks/task-003/",
+      "width": 360,
+      "status": 200,
+      "overflow": false,
+      "offenders": [],
+      "load_ms": 528,
+      "h1": [
+        "Foodgo"
+      ]
+    }
+  ],
+  "errors": [],
+  "badResponses": []
+}
