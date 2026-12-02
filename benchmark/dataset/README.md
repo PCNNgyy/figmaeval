@@ -14,7 +14,7 @@ The JSON index provides `id`, `title`, `platform`, category, `starter_url`, `bri
 
 The briefs preserve source wording, including any inconsistent frame references. Native archives are distributed separately through GitHub Releases, with per-file SHA-256 checksums and provenance. Downloads were checked against the captured task text and for an empty or absent Workspace.
 
-An anonymous access check on 2026-12-02 found 11 original links with public-view metadata and 73 requiring access. Some original references are historical run copies. These links remain in the text corpus for traceability; the website labels access restrictions and recommends reviewed native downloads. A public sharing check does not guarantee browser rendering, and sharing settings can change. Publishing the dataset does not change source file permissions.
+All 84 original Figma links were verified as publicly viewable and read-only on 2026-12-02, after the remaining 73 files were changed from organization-only sharing to Anyone / can view. Visitors cannot edit the shared source files; sign in to work in your own copy, or import a downloaded .fig file. Some original references are historical run copies, so prefer the reviewed native downloads for clean starting templates. A public sharing check does not guarantee browser rendering, and sharing settings can change.
 
 Source artwork, fonts and UI kits retain their original terms; this release does not grant additional rights to those assets.
 

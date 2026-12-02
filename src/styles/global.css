@@ -335,6 +335,9 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 .import-steps li:before{content:counter(import-step);position:absolute;left:0;top:0;border:1px solid #b7aacd;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-weight:600;color:var(--purple)}
 .import-steps strong{font-size:20px;font-weight:600;display:block;margin-bottom:6px}
 .import-steps p{font-size:17px;color:var(--muted);line-height:1.65}
+.import-steps a{color:var(--purple);font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.import-steps a:hover{text-decoration-thickness:2px}
+.import-steps a:focus-visible{outline:2px solid var(--purple);outline-offset:3px;border-radius:2px}
 .dataset-evaluation-note{border-top:1px solid #d6cede;margin-top:34px;padding-top:24px;font-size:16px;color:var(--muted);line-height:1.7;max-width:100ch}
 .task-detail{padding-block:54px 84px}
 .task-detail-heading{max-width:1040px;padding-bottom:42px}

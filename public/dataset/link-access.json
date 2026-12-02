@@ -1,684 +1,769 @@
 {
   "schema_version": "figmaeval-link-access/v1",
-  "checked_at": "2026-12-02T10:02:30.901782+00:00",
+  "checked_at": "2026-12-02T11:52:02.379676+00:00",
   "task_count": 84,
   "counts": {
-    "public_metadata_verified": 11,
-    "access_required": 73
+    "public_metadata_verified": 84,
+    "public_read_only_verified": 84,
+    "access_required": 0
   },
-  "method": "Anonymous HTTPS GET to canonical file-key URLs, no account or cookie persistence. Public requires exact-key file metadata, public link access, no organization audience restriction and no link password. Access required requires an exact-key permission request and request_is_bot=false. This checks sharing metadata; it does not claim that all canvases were browser-rendered.",
+  "method": "Anonymous HTTPS GET to canonical file-key URLs, with no account or cookie persistence. Each exact-key file returned public view access, no organization audience or link password, and can_edit=false. This checks sharing metadata; it does not claim every canvas was browser-rendered.",
   "tasks": [
     {
       "id": "task-001",
       "url": "https://www.figma.com/design/fnULASWChHEL3I3D7Sc3I7/",
-      "checked_at": "2026-12-02T10:01:57.820294+00:00",
+      "checked_at": "2026-12-02T11:51:23.440758+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-002",
       "url": "https://www.figma.com/design/AuqY1P2MVRVdEbLBKDwPWn/",
-      "checked_at": "2026-12-02T10:01:57.821119+00:00",
+      "checked_at": "2026-12-02T11:51:23.441578+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-003",
       "url": "https://www.figma.com/design/6hoGDBVDBZzsRgxZ16ZMry/",
-      "checked_at": "2026-12-02T10:01:57.821456+00:00",
+      "checked_at": "2026-12-02T11:51:23.442089+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-004",
       "url": "https://www.figma.com/design/6dYmBM4krF7cY7597tycH1/",
-      "checked_at": "2026-12-02T10:01:57.822001+00:00",
+      "checked_at": "2026-12-02T11:51:23.442988+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-005",
       "url": "https://www.figma.com/design/weYFSS5IcozT265TIIh0H2/",
-      "checked_at": "2026-12-02T10:01:59.492882+00:00",
+      "checked_at": "2026-12-02T11:51:25.058094+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-006",
       "url": "https://www.figma.com/design/0J1ZWGCk2siHZb2mp0feAr/",
-      "checked_at": "2026-12-02T10:01:59.552064+00:00",
+      "checked_at": "2026-12-02T11:51:25.247087+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-007",
       "url": "https://www.figma.com/design/98KpwcDyXWGwrmTcr6QziU/",
-      "checked_at": "2026-12-02T10:01:59.791082+00:00",
+      "checked_at": "2026-12-02T11:51:25.385228+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-008",
       "url": "https://www.figma.com/design/B2Sbh1dTGQFUT6PZkSTqHy/",
-      "checked_at": "2026-12-02T10:02:00.158602+00:00",
+      "checked_at": "2026-12-02T11:51:26.355531+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-009",
       "url": "https://www.figma.com/design/OaDbNxIW1tqgFPCmshxmg6/",
-      "checked_at": "2026-12-02T10:02:01.017864+00:00",
+      "checked_at": "2026-12-02T11:51:26.715898+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-010",
       "url": "https://www.figma.com/design/efeLy7ogjybd9HZN6rfLbp/",
-      "checked_at": "2026-12-02T10:02:01.323472+00:00",
+      "checked_at": "2026-12-02T11:51:27.109496+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": false
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-011",
       "url": "https://www.figma.com/design/9SYZ6WViis3SYesGQnnFuw/",
-      "checked_at": "2026-12-02T10:02:01.607455+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:27.252213+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-012",
       "url": "https://www.figma.com/design/nISgchmziUh7mWv20c4JGx/",
-      "checked_at": "2026-12-02T10:02:02.301338+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:28.296033+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-013",
       "url": "https://www.figma.com/design/gpHSfBEIfxme0n5JVF5ENT/",
-      "checked_at": "2026-12-02T10:02:02.896661+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:28.782374+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-014",
       "url": "https://www.figma.com/design/Due9oPeFd4oHqHjMvF2ehH/",
-      "checked_at": "2026-12-02T10:02:03.096092+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:28.985027+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-015",
       "url": "https://www.figma.com/design/JxDq23kL46ZvP1olTycfUS/",
-      "checked_at": "2026-12-02T10:02:03.400664+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:29.135319+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-016",
       "url": "https://www.figma.com/design/xwz3EN8BuC5TToLY27zcHm/",
-      "checked_at": "2026-12-02T10:02:03.699449+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:29.804679+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-017",
       "url": "https://www.figma.com/design/MW0UgeOT43xqVhoSAzNMPH/",
-      "checked_at": "2026-12-02T10:02:04.297596+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:30.505200+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-018",
       "url": "https://www.figma.com/design/FW3jfozfyaOg9OWNXdH1Vq/",
-      "checked_at": "2026-12-02T10:02:04.509330+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:30.617447+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-019",
       "url": "https://www.figma.com/design/2y1tZHHBvy0uiRFSVBBaiH/",
-      "checked_at": "2026-12-02T10:02:04.798946+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:30.913222+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-020",
       "url": "https://www.figma.com/design/2Q0GuFJHXWFV6nKJTChfBz/",
-      "checked_at": "2026-12-02T10:02:04.904253+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:31.674114+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-021",
       "url": "https://www.figma.com/design/slpZ7oYW9ULwsgXDNjdXHA/",
-      "checked_at": "2026-12-02T10:02:06.103076+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:31.991758+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-022",
       "url": "https://www.figma.com/design/MJqW2pGKpfgozMkzULp1Ne/",
-      "checked_at": "2026-12-02T10:02:06.113913+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:32.127856+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-023",
       "url": "https://www.figma.com/design/O3xqX7yz6SWQNetHEC6PTm/",
-      "checked_at": "2026-12-02T10:02:06.300886+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:32.515134+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-024",
       "url": "https://www.figma.com/design/DVZvF4tWQF60oGtdUXqfNY/",
-      "checked_at": "2026-12-02T10:02:06.401141+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:33.211806+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-025",
       "url": "https://www.figma.com/design/ZTk0l7k9c4VHhZoZHocGuw/",
-      "checked_at": "2026-12-02T10:02:07.597592+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:33.734401+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-026",
       "url": "https://www.figma.com/design/mzZY1AgFUnNSEMjiDb01rC/",
-      "checked_at": "2026-12-02T10:02:07.801284+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:33.905823+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-027",
       "url": "https://www.figma.com/design/5q850sG5h8CieZrpvS6l8p/",
-      "checked_at": "2026-12-02T10:02:07.995541+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:34.193928+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-028",
       "url": "https://www.figma.com/design/c3zaMtiBbbSxN3JfJtE2Hu/",
-      "checked_at": "2026-12-02T10:02:08.898036+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:34.767498+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-029",
       "url": "https://www.figma.com/design/VJFMLeHGkYbNHyUaWdOGWs/",
-      "checked_at": "2026-12-02T10:02:08.996154+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:35.569251+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-030",
       "url": "https://www.figma.com/design/uGsRdNIB7b7zcDmYt6ddzL/",
-      "checked_at": "2026-12-02T10:02:09.492604+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:35.675715+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-031",
       "url": "https://www.figma.com/design/HaLzHEpBoalGec0J8bvnLn/",
-      "checked_at": "2026-12-02T10:02:09.508080+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:35.855846+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-032",
       "url": "https://www.figma.com/design/tnGLwEYdvdi7ZNVzwdn6hy/",
-      "checked_at": "2026-12-02T10:02:10.390544+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:36.589855+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-033",
       "url": "https://www.figma.com/design/5AvAPdk8B79vTcOxJ5zx2E/",
-      "checked_at": "2026-12-02T10:02:10.448118+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:37.218352+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-034",
       "url": "https://www.figma.com/design/L3MJbc8bFew67wWEXgMr3L/",
-      "checked_at": "2026-12-02T10:02:10.894687+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:37.477678+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-035",
       "url": "https://www.figma.com/design/9LREW92tFZhINpFjzbQUbL/",
-      "checked_at": "2026-12-02T10:02:11.249908+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:37.742111+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-036",
       "url": "https://www.figma.com/design/KudnpMqt0Ei7lR5FwcK4Tb/",
-      "checked_at": "2026-12-02T10:02:11.855650+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:38.493365+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-037",
       "url": "https://www.figma.com/design/bBSMC4q5qPZMy3m8AibNlt/",
-      "checked_at": "2026-12-02T10:02:12.284903+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:38.803804+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-038",
       "url": "https://www.figma.com/design/R1R8jGy3CW0tlyPlWc4PIG/",
-      "checked_at": "2026-12-02T10:02:12.306146+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:38.824032+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-039",
       "url": "https://www.figma.com/design/Hbdx20wbqkXyUsk5E5O9tj/",
-      "checked_at": "2026-12-02T10:02:12.797680+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:39.530193+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-040",
       "url": "https://www.figma.com/design/QIzfhHceo3GQ6mQHWMWYlr/",
-      "checked_at": "2026-12-02T10:02:13.291137+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:40.621834+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-041",
       "url": "https://www.figma.com/design/REaEMNTS5b1JF383okVnK8/",
-      "checked_at": "2026-12-02T10:02:13.598529+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:40.654936+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-042",
       "url": "https://www.figma.com/design/IjKL2XrCHhizrV82XaoZ3a/",
-      "checked_at": "2026-12-02T10:02:13.998738+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:40.778635+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-043",
       "url": "https://www.figma.com/design/IJCyHgeespxubq4Yq1Pvbu/",
-      "checked_at": "2026-12-02T10:02:14.096923+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:41.700912+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-044",
       "url": "https://www.figma.com/design/8zn2N4lwuF1DGp2pVphiuX/",
-      "checked_at": "2026-12-02T10:02:14.509749+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:42.065244+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-045",
       "url": "https://www.figma.com/design/YbB5NjbYnu3NkMtEl4LZMP/",
-      "checked_at": "2026-12-02T10:02:15.446310+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:42.349080+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-046",
       "url": "https://www.figma.com/design/ckeipHyiZFynfK5JmY4egm/",
-      "checked_at": "2026-12-02T10:02:15.775402+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:42.804558+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-047",
       "url": "https://www.figma.com/design/NavZ3Cv9H0kYooRtMqFTOa/",
-      "checked_at": "2026-12-02T10:02:16.072990+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:43.391192+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-048",
       "url": "https://www.figma.com/design/atFuhdt6rkpVO9O9pIzPec/",
-      "checked_at": "2026-12-02T10:02:16.084585+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:43.741137+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-049",
       "url": "https://www.figma.com/design/elu3FZGvfjGRPc5Ydv20zp/",
-      "checked_at": "2026-12-02T10:02:16.705741+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:43.996142+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-050",
       "url": "https://www.figma.com/design/oOLUJu5RmvJH8cRNJ1yiXQ/",
-      "checked_at": "2026-12-02T10:02:16.977517+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:44.703816+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-051",
       "url": "https://www.figma.com/design/OPCLeNcmrGrq03BKsWyh9L/",
-      "checked_at": "2026-12-02T10:02:17.141278+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:44.728377+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-052",
       "url": "https://www.figma.com/design/oIqtrrE4FCom2VS4WLLEUR/",
-      "checked_at": "2026-12-02T10:02:17.238027+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:45.168240+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-053",
       "url": "https://www.figma.com/design/U4ML7rfbm9uhCuvoLxIkEs/",
-      "checked_at": "2026-12-02T10:02:18.062592+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:45.736046+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-054",
       "url": "https://www.figma.com/design/jkaJhbd86yxO0eYXdRYx0K/",
-      "checked_at": "2026-12-02T10:02:18.164287+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:46.059561+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-055",
       "url": "https://www.figma.com/design/n8xw6gU3RrfBJLkmnXW4cW/",
-      "checked_at": "2026-12-02T10:02:18.460569+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:46.269671+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-056",
       "url": "https://www.figma.com/design/h0OMB8YAyddeUpZxynR9GA/",
-      "checked_at": "2026-12-02T10:02:18.990433+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:47.371230+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-057",
       "url": "https://www.figma.com/design/di491cVXyVfLQTu5cE58Yi/",
-      "checked_at": "2026-12-02T10:02:19.203094+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:47.466909+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-058",
       "url": "https://www.figma.com/design/FiQW6OGegcfSkjsA9IopL0/",
-      "checked_at": "2026-12-02T10:02:19.421368+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:47.900393+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-059",
       "url": "https://www.figma.com/design/CqkbHtNJurgreyGG2L2bUv/",
-      "checked_at": "2026-12-02T10:02:20.058539+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:48.188655+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-060",
       "url": "https://www.figma.com/design/ikMigR7USjoOfwy0LpETM8/",
-      "checked_at": "2026-12-02T10:02:20.199610+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:49.200124+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-061",
       "url": "https://www.figma.com/design/L7zkmjaK0h2yv4TTPaBp4z/",
-      "checked_at": "2026-12-02T10:02:20.463643+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:49.271789+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-062",
       "url": "https://www.figma.com/design/MDIvYhGTPRy93Q4cKXGt9z/",
-      "checked_at": "2026-12-02T10:02:20.636213+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": false
+      "checked_at": "2026-12-02T11:51:49.447109+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": false,
+      "read_only": true
     },
     {
       "id": "task-063",
       "url": "https://www.figma.com/design/YfGE0ADY7pWgFqX3Tq2s19/",
-      "checked_at": "2026-12-02T10:02:21.486382+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:50.088097+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-064",
       "url": "https://www.figma.com/design/ihO7FU3j9d4XoYuyYxCTsi/",
-      "checked_at": "2026-12-02T10:02:21.497171+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:51.314929+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-065",
       "url": "https://www.figma.com/design/UR5rWOKUTaIzDXrYwQGfAJ/",
-      "checked_at": "2026-12-02T10:02:21.768585+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:51.408630+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-066",
       "url": "https://www.figma.com/design/XR0JmtsL0GWCpa2u7SyMVx/",
-      "checked_at": "2026-12-02T10:02:22.457152+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:51.504056+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-067",
       "url": "https://www.figma.com/design/T6pjFWT4TonSgvLaMpbkPX/",
-      "checked_at": "2026-12-02T10:02:22.644142+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:51.755061+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-068",
       "url": "https://www.figma.com/design/DAmiSertYVVWckx6wfvLLJ/",
-      "checked_at": "2026-12-02T10:02:23.104612+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:52.811317+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-069",
       "url": "https://www.figma.com/design/E1V5ONPkJTHDFyg1EpHIWu/",
-      "checked_at": "2026-12-02T10:02:23.173290+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:53.393010+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-070",
       "url": "https://www.figma.com/design/h666zF72qir76J6XxPhHIz/",
-      "checked_at": "2026-12-02T10:02:23.796635+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:53.405141+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-071",
       "url": "https://www.figma.com/design/v9qb60VakDVApZaapZQVwj/",
-      "checked_at": "2026-12-02T10:02:24.418330+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:53.597859+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-072",
       "url": "https://www.figma.com/design/F42IaJgVfoNVXblYqyILyl/",
-      "checked_at": "2026-12-02T10:02:24.496704+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:54.301399+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-073",
       "url": "https://www.figma.com/design/cHuFWdNXsUbsfIVMv1xf68/",
-      "checked_at": "2026-12-02T10:02:24.633808+00:00",
+      "checked_at": "2026-12-02T11:51:55.003177+00:00",
       "access": "public",
       "http_status": 200,
-      "source_review_recommended": true
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-074",
       "url": "https://www.figma.com/design/iE1wnMzMI1TBF47oH9ivF7/",
-      "checked_at": "2026-12-02T10:02:25.020210+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:55.007549+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-075",
       "url": "https://www.figma.com/design/JddunenFxclHEonvrjGeV4/",
-      "checked_at": "2026-12-02T10:02:25.596112+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:55.503004+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-076",
       "url": "https://www.figma.com/design/Y2r0h3zbCl15nOViaXIJux/",
-      "checked_at": "2026-12-02T10:02:25.788799+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:56.405952+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-077",
       "url": "https://www.figma.com/design/tGee4IVbYPWzKLncmtz9WT/",
-      "checked_at": "2026-12-02T10:02:26.699602+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:56.416752+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-078",
       "url": "https://www.figma.com/design/vmLSWlrPUF2evLn8N1uMIQ/",
-      "checked_at": "2026-12-02T10:02:26.795493+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:57.153561+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-079",
       "url": "https://www.figma.com/design/BGJSdmu4RW0pzlKxXl7lDi/",
-      "checked_at": "2026-12-02T10:02:27.195163+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:58.223134+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-080",
       "url": "https://www.figma.com/design/KWDzBYmWZm3Ff2fy6Meuku/",
-      "checked_at": "2026-12-02T10:02:27.400517+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:58.524368+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-081",
       "url": "https://www.figma.com/design/7qpr77Mlr1OdYeOsxD3mpq/",
-      "checked_at": "2026-12-02T10:02:28.192226+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:58.575809+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-082",
       "url": "https://www.figma.com/design/Bm2aUUdn3Mp4LwhKUHrGis/",
-      "checked_at": "2026-12-02T10:02:28.287597+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:51:58.703299+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-083",
       "url": "https://www.figma.com/design/CM88DcqOgIUvQWe4H5Redg/",
-      "checked_at": "2026-12-02T10:02:28.588537+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:52:00.374883+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     },
     {
       "id": "task-084",
       "url": "https://www.figma.com/design/mjwsyLtRQxWaA47cgLUWjX/",
-      "checked_at": "2026-12-02T10:02:29.195322+00:00",
-      "access": "restricted",
-      "http_status": 403,
-      "source_review_recommended": true
+      "checked_at": "2026-12-02T11:52:00.467284+00:00",
+      "access": "public",
+      "http_status": 200,
+      "source_review_recommended": true,
+      "read_only": true
     }
   ]
 }
