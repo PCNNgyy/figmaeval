@@ -3,7 +3,7 @@ export const project = {
   title: 'FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design',
   description: 'Evaluating AI agents on open-ended, multi-screen design tasks in native Figma, with expert-grounded rubrics and professional designer preferences.',
   github: 'https://github.com/PCNNgyy/figmaeval',
-  arxiv: '',
+  arxiv: 'https://arxiv.org/abs/2611.32321',
   affiliations: ['Sun Yat-sen University', 'Southern University of Science and Technology', 'Xiamen University', 'SenseTime'],
   authors: [
     { name: 'Xinyue Huang', affiliations: [1], equalContribution: true },
