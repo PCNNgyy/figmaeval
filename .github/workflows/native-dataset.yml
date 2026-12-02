@@ -1,0 +1,72 @@
+name: Publish native Figma dataset
+on:
+  push:
+    branches: [main]
+    paths: ['dataset-release/native-v1.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: native-dataset-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and package reviewed native files
+        run: python scripts/publish-native-dataset.py --manifest dataset-release/native-v1.json --output native-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish downloadable dataset
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=$(python -c 'import json; print(json.load(open("dataset-release/native-v1.json"))["release_tag"])')
+          verify_assets() {
+            python - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          state = json.loads(Path('release-state.json').read_text())
+          directory = Path('native-release')
+          expected = {p.name: p for p in directory.iterdir() if p.suffix in {'.fig', '.zip'} or p.name in {'native-manifest.json', 'SHA256SUMS.txt'}}
+          assets = state['assets']
+          if len(assets) != len(expected) or {a['name'] for a in assets} != set(expected):
+              raise SystemExit('Release asset inventory does not match the complete reviewed dataset')
+          for asset in assets:
+              local = expected[asset['name']]
+              if asset['size'] != local.stat().st_size or asset.get('state', 'uploaded') != 'uploaded':
+                  raise SystemExit('Incomplete release asset: ' + asset['name'])
+              if asset.get('digest') and asset['digest'] != 'sha256:' + hashlib.sha256(local.read_bytes()).hexdigest():
+                  raise SystemExit('Release asset digest mismatch: ' + asset['name'])
+          PY
+          }
+          if gh release view "$tag" --json isDraft,assets > release-state.json; then
+            is_draft=$(python -c 'import json; print(str(json.load(open("release-state.json"))["isDraft"]).lower())')
+            if [ "$is_draft" = false ]; then
+              # Published versions are immutable. An identical rerun is a no-op;
+              # changed contents need a new reviewed release tag.
+              gh release download "$tag" --pattern native-manifest.json --dir previous-release
+              cmp native-release/native-manifest.json previous-release/native-manifest.json
+              verify_assets
+              echo "The complete reviewed dataset is already published."
+              exit 0
+            fi
+          else
+            gh release create "$tag" --draft --target "$GITHUB_SHA" --title "FigmaEval native task files" --notes-file dataset-release/RELEASE.md
+          fi
+          # A failed upload leaves a draft, never a publicly incomplete release.
+          # A rerun can safely replace assets in this unpublished draft.
+          gh release upload "$tag" native-release/*.fig native-release/*.zip native-release/native-manifest.json native-release/SHA256SUMS.txt --clobber
+          gh release view "$tag" --json isDraft,assets > release-state.json
+          verify_assets
+          gh release edit "$tag" --draft=false --latest=false --notes-file dataset-release/RELEASE.md
