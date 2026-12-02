@@ -1,0 +1,8 @@
+---
+import { fileSize, dataFileUrl } from '../data/dataset';
+const {task,filterable=false}=Astro.props;const base=import.meta.env.BASE_URL;
+---
+<article class="task-card" data-dataset-task={filterable ? true : undefined} data-platform={task.platform} data-category={task.category} data-screens={task.expected_screens} data-search={`${task.id} ${task.title} ${task.category} ${task.categoryLabel} ${task.subcategory} ${task.required_frames.join(' ')}`.toLowerCase()}>
+<a class="task-card-visual" href={`${base}tasks/${task.id}/`} tabindex="-1" aria-hidden="true"><img src={`${base}assets/tasks/${task.id}.webp`} alt="" loading="lazy" width="160" height="400"/><span>Native starter · task brief</span></a>
+<div class="task-card-body"><div class="card-meta"><span>{task.id}</span><span>{task.platform} · {task.expected_screens} screens</span></div><h3><a href={`${base}tasks/${task.id}/`}>{task.title}</a></h3><p>{task.categoryLabel}</p><div class="task-card-links"><a href={`${base}tasks/${task.id}/`}>View task</a>{task.availability?.native_url && <a href={dataFileUrl(task.availability.native_url,base)} aria-label={`Download ${task.title} native Figma file`}>.fig · {fileSize(task.availability.bytes)}</a>}</div></div>
+</article>

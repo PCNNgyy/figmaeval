@@ -182,7 +182,7 @@ FigmaEval 通过 `fixed-v4` 量表（22 项评分标准，满分 53 分，外加
 ```bibtex
 @misc{huang2026figmaeval,
   title         = {FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design},
-  author        = {Xinyue Huang and Yongyong Gao and Zhengyuan Pan and Xinya Liu and Zheng Ma and Lewei Lu and Dahua Lin},
+  author        = {Xinyue Huang and Yongyong Gao and Zhengyuan Pan and Zheng Wei and Xinya Liu and Duanyi Yan and Zhiyu Hang and Zheng Ma and Lewei Lu},
   year          = {2026},
   eprint        = {2611.32321},
   archivePrefix = {arXiv},

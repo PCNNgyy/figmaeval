@@ -1,0 +1,11 @@
+{
+  "dataset": "search, empty state, URL reload, 17 Web tasks, screen filter, pagination and focus passed",
+  "leaderboard": "11 models, dimension ranking, search, empty state, comparison deltas and URL persistence passed",
+  "gallery": "task deep link, model selection, two comparison modes, slider, actual-size dialog, Escape focus, and search passed",
+  "replay": "manual step, speed, play and automatic stop at final observed frame passed",
+  "task": "full task page, native download and copyable deep link passed",
+  "citation": "nine confirmed arXiv authors and copied BibTeX passed",
+  "legacy": "old #dataset link redirects to dedicated dataset route",
+  "mobile": "navigation and rubric disclosures passed",
+  "console_errors": []
+}

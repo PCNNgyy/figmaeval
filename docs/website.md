@@ -1,8 +1,6 @@
-# Project Website Development & Maintenance
+# Website development and research data
 
-This document describes how to develop, update, build, and deploy the static FigmaEval project website ([pcnngyy.github.io/figmaeval](https://pcnngyy.github.io/figmaeval/)) hosted from the repository root.
-
-The homepage prioritizes the dataset, native `.fig` starter downloads, direct Figma access, and the searchable 84-task catalog (with dedicated detail pages under `src/pages/tasks/[id].astro`). Research examples, model comparisons, the recorded Foodgo process viewer, evaluation results, and paper details follow below the dataset section. The site compiles to static assets for GitHub Pages.
+The website uses Astro 7, TypeScript and static GitHub Pages output. The project base is `/figmaeval/`; internal routes and assets must use `import.meta.env.BASE_URL`.
 
 ## Local Development
 
@@ -30,20 +28,52 @@ Run TypeScript and Astro checks without emitting build artifacts:
 npm run check
 ```
 
-## Content Configuration & Maintenance
 
-- **Project metadata, authors, results, and examples (`src/data/paper.ts`)**:
-  - Edit `src/data/paper.ts` to update project links, author names, affiliations, model scores, featured task examples, and Foodgo replay steps.
-  - Set `project.arxiv` to the official arXiv abstract URL when available; otherwise paper buttons fall back to `public/paper/figmaeval.pdf`.
-  - Model scores reproduce the 11-model main results table from the paper (`Table 2`). Overall rubric percentages normalize by the 53-point total; the six dimension percentages normalize by each dimension's respective maximum score (`8, 15, 12, 4, 10, 4`).
-  - The qualitative gallery uses standalone PNG exports of frames featured in the paper (`public/assets/frames/`). Each preview preserves the entire frame and links to the original image.
-  - The process viewer displays five selected screenshot observations from a recorded Foodgo run (`public/assets/process-*.png`) with playback controls.
-- **Dataset catalog & availability (`src/data/dataset.ts`, `public/dataset/`)**:
-  - Task metadata and briefs are read from `benchmark/dataset/tasks.json` and `benchmark/dataset/tasks/*.md`.
-  - Native `.fig` download links, checksums, bundle metadata, and public Figma link verification statuses live in `public/dataset/availability.json` and `public/dataset/link-access.json`.
-  - Native `.fig` files are distributed as GitHub Release assets (`dataset-native-2026-12-02` via `dataset-release/native-v1.json` and `scripts/publish-native-dataset.py`), so cloning the repository does not download the binary dataset.
-- **Scope exclusions**:
-  - The website includes the released task corpus, selected presentation figures, and paper-level aggregate results. It contains no Arena service, database, ballots, reviewer records, run logs, credentials, or runtime snapshots.
+## Pages
+
+- `/`: research narrative, actual outputs, findings, preview tables and selected tasks.
+- `/leaderboard/`: the paper's rubric results and separate human preferences; searchable rankings and dimension comparisons.
+- `/dataset/`: the complete task catalog, shareable filters and native downloads.
+- `/gallery/`: five selected screen comparisons from two models, plus five recorded Foodgo observations.
+- `/methodology/`: paper protocol, rubric dimensions, evidence and release limitations.
+- `/docs/`: real release commands and links to maintained benchmark documentation.
+- `/tasks/task-001/` through `/tasks/task-084/`: complete briefs, required screen inventory and resource links.
+
+Legacy homepage hashes (`#dataset`, `#downloads`, `#results`, `#showcase`, `#process`, `#evaluation`, `#benchmark`, `#overview`) redirect to dedicated pages in the browser, with static fallback links for readers without JavaScript. `#paper` remains on the homepage. `sitemap.xml` includes all canonical routes.
+
+## Shared sources
+
+`src/data/paper.ts` holds the paper metadata, original Table 2 numeric records, existing five gallery examples and five observed replay steps. Authors and affiliations follow public arXiv v1 (2611.32321), with the project author's confirmation. `public/paper/figmaeval.pdf` is that same public version.
+
+`src/data/research.ts` derives statistics, citation and verified task/gallery relationships. Only three of the five gallery examples have verified task-ID mappings. The two other historical example names remain unchanged; do not invent mappings from visual resemblance.
+
+`benchmark/dataset/tasks.json` and the 84 captured Markdown briefs are the task source of truth. Do not modify raw task text, numeric scores or original images for visual reasons. `public/dataset/availability.json` and `link-access.json` record actual native downloads and anonymous public-read-only checks, including timestamps.
+
+`npm run build` first generates `public/data/model-results.csv` from the same original numeric records. No model experiments run during website builds. The task explorer stores `q`, `platform`, `domain`, and `screens` in the URL; leaderboard and gallery selections are shareable too.
+
+## Components and styles
+
+`SiteLayout` owns navigation, metadata, footer and the accessible image dialog. `Stats`, `TaskCard`, `Pipeline`, `Citation`, `GalleryWorkspace`, `Replay`, and `PageHeading` are shared components. `platform.css` contains the new visual tokens, layouts and responsive rules; `global.css` retains the original comparison/replay primitives. `platform.ts` initializes only the controls present on each page. There is no new runtime server, database or frontend framework dependency.
+
+The primary brand accent remains purple. Model comparison A uses purple; B uses slate. Dimension bars always share a 0–100 scale, with a numerical table as an alternative. Main rubric and human preference rankings stay separate.
+
+## Visual assets
+
+All UI outputs are actual existing frame exports. `public/assets/previews/` contains smaller WebP derivatives; full original PNGs open on demand in the image dialog. `public/assets/tasks/` thumbnails come from the native starter files' embedded task-brief previews. They are instruction pages, not model outputs or reference answers. Some historical original Figma URLs point to run copies; clean `.fig` downloads remain preferred starting files.
+
+The 1200 × 630 `public/assets/og-figmaeval.png` is used for social sharing and the README teaser. It combines the real Foodgo outputs and the site's brand. To regenerate, install Playwright in your authoring environment and run `node scripts/render-social-card.mjs`. Optional `PLAYWRIGHT_MODULE` and `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` point to an existing installation. This optional authoring tool is not run during CI builds.
+
+## Validate and review
+
+```sh
+npm ci
+npm run build
+npm run preview -- --port 4362
+```
+
+Check all six main pages and a task detail at desktop and mobile widths. Verify search/filter URL persistence, ranking order, comparison controls, modal keyboard focus, replay, direct nested-route access, downloads and legacy hash redirects. Do not claim full WCAG certification from a smoke check.
+
+The Pages deployment workflow remains main-only. `.github/workflows/website-review.yml` builds PRs and redesign branches and provides a static artifact for review, without publishing them. Obtain approval before merging this redesign into main, as requested in the redesign brief.
 
 ## GitHub Pages Deployment
 
@@ -60,39 +90,34 @@ The live project website is published at `https://pcnngyy.github.io/figmaeval/`.
 
 ---
 
-## 简体中文说明（网站本地开发与维护）
+## 简体中文说明
 
-项目网站优先展示 84 道题库、原生 `.fig` 模板下载与 Figma 访问入口，并提供可搜索筛选的题目目录及独立题目详情页；研究示例、模型对比、Foodgo 设计过程回放、评测结果与论文信息位于数据集之后。
+新版官网以研究定位和真实 Agent 设计成果为首页主线；排行榜、题库、设计画廊、评测方法和文档分别使用独立页面。84 道题的详情链接与旧首页锚点继续兼容，保留原生下载、公开只读 Figma 链接、模型比较和 Foodgo 回放。
 
-### 本地开发
+### 本地开发与构建
 
-需要 **Node.js 22.23.4** 或更新版本：
+需要 Node.js 22.23.4 或更新版本，在仓库根目录运行：
 
 ```sh
 npm ci
 npm run dev
-```
-
-本地开发地址为 `http://localhost:4321/figmaeval/`。构建并预览静态网站：
-
-```sh
+npm run check
 npm run build
 npm run preview
 ```
 
+本地地址为 `http://localhost:4321/figmaeval/`。构建会先从共享分数记录生成 CSV，再输出静态网站。
+
 ### 内容维护
 
-- 项目链接、作者信息、模型结果、任务示例和回放步骤位于 `src/data/paper.ts`。有正式 arXiv 摘要页时，可将 `project.arxiv` 设为其地址；否则论文按钮会打开 `public/paper/figmaeval.pdf`。
-- 模型分数对应论文中包含 11 个模型的主要结果表：总体量表百分比以 53 分为满分，六个维度百分比分别以各维度满分计算。
-- 示例画廊使用论文界面的独立 PNG 导出图，过程回放展示一次 Foodgo 运行中选取的五个观察画面。
-- 网站不包含 Arena 服务、数据库、投票、评审者记录、运行日志、凭证或运行时快照；原生 `.fig` 文件通过 GitHub Release 附件分发，克隆仓库时不会下载二进制数据集。
+项目元数据、模型分数、示例和观察步骤位于 `src/data/paper.ts`；公开论文版本、统计、引用和已核实的任务关联位于 `src/data/research.ts`。作者与机构采用已确认的 arXiv v1。原始任务说明由 `benchmark/dataset/` 提供，下载和权限状态由 `public/dataset/` 维护。网站不包含评审者、投票、凭证或私有运行日志；原生 `.fig` 通过 GitHub Release 分发。
 
-### GitHub Pages 部署
+### 部署
 
-Pages 工作流 [`.github/workflows/astro.yml`](../.github/workflows/astro.yml) 在仓库根目录构建并部署静态输出。请在目标仓库中将 **Settings → Pages → Source** 设为 **GitHub Actions**。手动构建可通过环境变量配置站点地址与路径：
+将 Settings → Pages → Source 设为 GitHub Actions。`.github/workflows/astro.yml` 仅在主分支部署；审阅分支只生成构建产物，不替换主站。手动构建时运行：
 
 ```sh
 SITE_URL=https://pcnngyy.github.io BASE_PATH=/figmaeval/ npm run build
 ```
 
-生成的 `dist/` 目录也可部署到其他静态托管服务。本仓库不包含 Sites 托管身份或账号配置。
+静态输出位于 `dist/`，也可用于其他静态托管。本仓库不包含 Sites 托管身份或账号配置。

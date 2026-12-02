@@ -1,0 +1,7 @@
+---
+import { citation, paperURL } from '../data/research';
+import { project } from '../data/paper';
+---
+<section id="paper" class="paper-record shell section"><div class="section-top"><div><p class="eyebrow">The paper</p><h2>FigmaEval</h2><p class="paper-full-title">A Benchmark for Evaluating AI Agents in Professional UI Design</p></div><a class="button button-primary" href={paperURL}>Read on arXiv</a></div>
+<p class="author-line">{project.authors.map((a,i)=><span>{a.name}<sup>{a.affiliations.join(',')}{a.equalContribution?'*':''}</sup>{i<project.authors.length-1?', ':''}</span>)}</p><p class="institution-line">{project.affiliations.map((name,i)=><span><sup>{i+1}</sup>{name} </span>)}</p><p class="metadata">* Equal contribution · Zhengyuan Pan: project lead · Zheng Ma and Lewei Lu: corresponding authors. Author information follows arXiv v1.</p>
+<div class="citation-block"><div><h3>Cite this work</h3><button id="copy-citation" type="button">Copy BibTeX</button></div><pre><code id="citation">{citation}</code></pre><p id="copy-status" aria-live="polite"></p></div></section>

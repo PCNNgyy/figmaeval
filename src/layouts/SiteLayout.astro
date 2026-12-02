@@ -1,0 +1,25 @@
+---
+import { project, models, dimensions, tasks, steps } from '../data/paper';
+import { paperURL } from '../data/research';
+import '../styles/global.css';
+import '../styles/platform.css';
+const { title, description = project.description, active = '', schema } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const nav = [['leaderboard','Leaderboard'],['dataset','Dataset'],['gallery','Gallery'],['methodology','Methodology'],['docs','Docs']];
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>{title ? `${title} · FigmaEval` : project.title}</title><meta name="description" content={description}/><meta name="theme-color" content="#f8f9fb"/>
+<link rel="canonical" href={canonical}/><link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml"/>
+<meta property="og:title" content={title ? `${title} · FigmaEval` : project.title}/><meta property="og:description" content={description}/><meta property="og:type" content="website"/><meta property="og:url" content={canonical}/><meta property="og:image" content={new URL(`${base}assets/og-figmaeval.png`,Astro.site).href}/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+{schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g,'\\u003c')}/>}
+</head><body class="research-platform">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="platform-header"><div class="shell header-inner"><a href={base} class="brand" aria-label="FigmaEval home"><img src={`${base}favicon.svg`} width="29" height="29" alt=""/>FigmaEval<span class="brand-tag">Research</span></a><nav class="desktop-nav" aria-label="Main navigation">{nav.map(([slug,label])=><a href={`${base}${slug}/`} aria-current={active===slug?'page':undefined}>{label}</a>)}<a href={paperURL}>Paper</a><a href={project.github}>GitHub</a></nav><details class="mobile-nav"><summary>Menu</summary><nav aria-label="Mobile navigation">{nav.map(([slug,label])=><a href={`${base}${slug}/`} aria-current={active===slug?'page':undefined}>{label}</a>)}<a href={paperURL}>Paper</a><a href={project.github}>GitHub</a></nav></details></div></header>
+<main id="main"><slot/></main>
+<footer class="platform-footer"><div class="shell footer-top"><a class="brand" href={base}>FigmaEval<span class="brand-period">.</span></a><p>Evaluating professional UI design<br/>through native, editable artifacts.</p><nav aria-label="Footer navigation">{nav.map(([slug,label])=><a href={`${base}${slug}/`}>{label}</a>)}</nav></div><div class="shell footer-bottom"><span>An independent research benchmark. Not affiliated with Figma.</span><a href={`${base}docs/#licensing`}>Licensing & acknowledgements</a><a href={project.github}>Source on GitHub</a></div></footer>
+<dialog id="image-dialog" aria-labelledby="dialog-caption"><div class="dialog-toolbar"><p id="dialog-caption"></p><button id="image-scale" type="button" aria-pressed="false">Actual size</button><a id="original-image" target="_blank" rel="noopener noreferrer">Open original</a><button id="close-dialog" type="button" aria-label="Close enlarged image">Close</button></div><div id="dialog-content"></div></dialog>
+<script type="application/json" id="page-data" set:html={JSON.stringify({models,dimensions,tasks,steps,base}).replace(/</g,'\\u003c')}/>
+<script>import '../scripts/platform';</script>
+</body></html>

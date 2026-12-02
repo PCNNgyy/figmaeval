@@ -1,0 +1,14 @@
+---
+import { steps } from '../data/paper';
+const base=import.meta.env.BASE_URL;
+const asset=(n:string)=>`${base}assets/${n}`;
+const icons={play:'M9 5l11 7-11 7z'};
+---
+<section id="process" class="section shell">
+        <div class="section-top"><div><p class="eyebrow">Process</p><h2>Designing Foodgo in Figma</h2></div><p class="section-aside">A recorded Foodgo example.<br />Five selected screenshot observations; not a complete tool-call trace.</p></div>
+        <div class="process-viewer">
+          <div class="process-sidebar"><span class="small-label">CLAUDE OPUS 5.5 · FOODGO</span><div class="process-steps">{steps.map((step,i) => <button type="button" class={`process-step ${i===0?'active':''}`} data-step={i} aria-pressed={i===0?'true':'false'}><span class="step-marker">{i===0?'✓':'◇'}</span><span><strong>{step.title}</strong><small>{step.tool}</small></span></button>)}</div><label class="replay-speed">Playback speed<select id="replay-speed"><option value="3000">1×</option><option value="1500">2×</option></select></label><button id="replay" class="button button-dark" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icons.play} /></svg><span>Play sequence</span></button></div>
+          <div class="process-preview"><div class="preview-toolbar"><span>Figma screenshot observation</span><span id="step-count">1 / {steps.length}</span></div><div class="process-image"><img id="process-image" src={asset(steps[0].image)} alt={steps[0].title} loading="lazy" width="667" height="1024" /></div><div class="process-description" aria-live="polite"><strong id="step-title">{steps[0].title}</strong><p id="step-description">{steps[0].description}</p></div></div>
+        </div>
+        <p class="under-caption">All eleven models use the same Claude Code harness with four Figma MCP tools: <code>whoami</code>, <code>get_metadata</code>, <code>get_screenshot</code>, and <code>use_figma</code>.</p>
+      </section>

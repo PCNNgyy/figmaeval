@@ -1,0 +1,4 @@
+---
+import { stats } from '../data/research';
+---
+<dl class="benchmark-stats shell">{[[stats.tasks,'Design tasks'],[stats.screens,'Required screens'],[stats.rubrics,'Design rubrics'],[stats.dimensions,'Dimensions'],[stats.models,'Evaluated models']].map(([n,label])=><div><dd>{n}</dd><dt>{label}</dt></div>)}</dl>
