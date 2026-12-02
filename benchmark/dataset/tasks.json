@@ -1,0 +1,6805 @@
+{
+  "schema_version": "figmaeval-tasks/v1",
+  "task_count": 84,
+  "required_screen_count": 783,
+  "tasks": [
+    {
+      "id": "task-001",
+      "title": "Balance",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "个人财务与账单",
+      "starter_url": "https://www.figma.com/design/fnULASWChHEL3I3D7Sc3I7/",
+      "brief": "tasks/task-001.md",
+      "brief_sha256": "50730847c96c3d8a7d41f96f7c9885db594e83e6d4b6a99dc26d07e7c34c9b2b",
+      "expected_screens": 11,
+      "required_frames": [
+        "01_Sign_Up",
+        "02_OTP",
+        "03_Home_My_Balance",
+        "04_Home_Upcoming_Bills",
+        "05_Home_Transactions",
+        "06_Discussion_Forum",
+        "07_Cards",
+        "08_Profile",
+        "09_Analytics",
+        "10_Markets",
+        "11_Send"
+      ],
+      "screens": [
+        {
+          "name": "01_Sign_Up",
+          "goal": "Start registration with a phone number.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "02_OTP",
+          "goal": "Verify the phone number with a 4-digit code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Home_My_Balance",
+          "goal": "See the total balance at a glance and start money actions.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "04_Home_Upcoming_Bills",
+          "goal": "Review upcoming subscription bills and pay one.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "05_Home_Transactions",
+          "goal": "Scan recent money movement.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "06_Discussion_Forum",
+          "goal": "Browse community finance discussions.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "07_Cards",
+          "goal": "See the primary card and crypto assets.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "08_Profile",
+          "goal": "See account identity, all cards and recent activity.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "09_Analytics",
+          "goal": "Understand income vs expenses and where income comes from.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "10_Markets",
+          "goal": "Check a coin's price and trade it.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "11_Send",
+          "goal": "Send money to a contact.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 110
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-002",
+      "title": "Paradise Invest",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "投资与资产管理",
+      "starter_url": "https://www.figma.com/design/AuqY1P2MVRVdEbLBKDwPWn/",
+      "brief": "tasks/task-002.md",
+      "brief_sha256": "ee776cae55b8c832b91e865a6866e557e531f7cc5ac1668ea54635eca7aa50c6",
+      "expected_screens": 11,
+      "required_frames": [
+        "01_Splash",
+        "02_Welcome",
+        "03_Create_Account_Empty",
+        "03_Create_Account_Filled",
+        "03_Create_Account_Error",
+        "04_Home",
+        "05_My_Asset_Overlay",
+        "06_Notification",
+        "07_Profile",
+        "08_Contact_Info",
+        "09_Bank_Account_Info"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "brand recognition while the app loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Welcome",
+          "goal": "explain the value and start sign-up.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Create_Account_Empty",
+          "goal": "create an account with minimum effort and clear validation.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Create_Account_Filled",
+          "goal": "create an account with minimum effort and clear validation.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Create_Account_Error",
+          "goal": "create an account with minimum effort and clear validation.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Home",
+          "goal": "see total wealth and today’s change at a glance, then explore plans and learning content.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "05_My_Asset_Overlay",
+          "goal": "inspect holdings and recent activity without leaving Home.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "06_Notification",
+          "goal": "scan recent updates quickly.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "07_Profile",
+          "goal": "identify the account and reach account settings.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "08_Contact_Info",
+          "goal": "review personal details and see what is missing.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "09_Bank_Account_Info",
+          "goal": "review linked bank accounts and add a new one.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 69
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 16
+        }
+      ]
+    },
+    {
+      "id": "task-003",
+      "title": "Foodgo",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "汉堡点餐外送",
+      "starter_url": "https://www.figma.com/design/6hoGDBVDBZzsRgxZ16ZMry/",
+      "brief": "tasks/task-003.md",
+      "brief_sha256": "8750f33ac59a6109d3b2396b848bd59b0ae2b812737586212dc14468b0e2680d",
+      "expected_screens": 11,
+      "required_frames": [
+        "01_Splash",
+        "02_Home",
+        "03_Product_Cheeseburger",
+        "04_Product_Veggie",
+        "05_Product_Chicken",
+        "06_Product_Fried_Chicken",
+        "07_Customize",
+        "08_Payment",
+        "09_Payment_Success_Overlay",
+        "10_Profile",
+        "11_Support_Chat"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "brand recognition while the app loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "find a burger fast — by search, category or browsing.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Product_Cheeseburger",
+          "goal": "judge a burger and choose spice level and portions before ordering.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Product_Veggie",
+          "goal": "judge a burger and choose spice level and portions before ordering.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "05_Product_Chicken",
+          "goal": "judge a burger and choose spice level and portions before ordering.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "06_Product_Fried_Chicken",
+          "goal": "judge a burger and choose spice level and portions before ordering.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "07_Customize",
+          "goal": "personalize the Cheeseburger Wendy’s Burger and see the total before paying.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "08_Payment",
+          "goal": "verify the order cost and pay with a saved card.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "09_Payment_Success_Overlay",
+          "goal": "brand recognition while the app loads.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Profile",
+          "goal": "review account details and reach account actions.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "11_Support_Chat",
+          "goal": "brand recognition while the app loads.",
+          "type": "沟通与消息"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 67
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 19
+        }
+      ]
+    },
+    {
+      "id": "task-004",
+      "title": "StockWave",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "股票交易与投资组合",
+      "starter_url": "https://www.figma.com/design/6dYmBM4krF7cY7597tycH1/",
+      "brief": "tasks/task-004.md",
+      "brief_sha256": "8bdece8f7f81388b35430c721e65f03c669bf429baa938de4efd341d0322564a",
+      "expected_screens": 12,
+      "required_frames": [
+        "01_Splash",
+        "02_Onboarding",
+        "03_Sign_Up_Empty",
+        "03_Sign_Up_Filled",
+        "04_Verify_Phone",
+        "05_Verify_Code",
+        "06_Welcome",
+        "07_Home",
+        "08_Portfolio",
+        "09_Stock_Detail",
+        "10_Confirm_Order",
+        "11_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Brand recognition while the app loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Onboarding",
+          "goal": "Introduce StockWave and start sign-up or sign-in.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Sign_Up_Empty",
+          "goal": "Create an account with minimum effort.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Sign_Up_Filled",
+          "goal": "Create an account with minimum effort.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Verify_Phone",
+          "goal": "Enter a phone number to receive a code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Verify_Code",
+          "goal": "Confirm the phone with a 4-digit code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "06_Welcome",
+          "goal": "Greet the new investor.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "07_Home",
+          "goal": "See portfolio value, markets and watched stocks at a glance.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "08_Portfolio",
+          "goal": "Understand portfolio value and today’s gain and loss.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "09_Stock_Detail",
+          "goal": "Check one stock and start buying.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "10_Confirm_Order",
+          "goal": "Review a buy order and choose how to pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "11_Profile",
+          "goal": "Identify the account and reach settings.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 106
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 12
+        }
+      ]
+    },
+    {
+      "id": "task-005",
+      "title": "Nectar",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "生鲜杂货电商",
+      "starter_url": "https://www.figma.com/design/weYFSS5IcozT265TIIh0H2/",
+      "brief": "tasks/task-005.md",
+      "brief_sha256": "2e89dd8e813df5ca7dc27af48855360360eb15393ae9975d68896e1a6da03826",
+      "expected_screens": 12,
+      "required_frames": [
+        "01_Splash",
+        "02_Onboarding",
+        "03_Sign_In",
+        "04_Verification",
+        "05_Home",
+        "06_Product_Detail",
+        "07_Explore",
+        "08_Beverages",
+        "09_My_Cart",
+        "10_Checkout_Overlay",
+        "11_Order_Accepted",
+        "12_Account"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Brand recognition while the app loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Onboarding",
+          "goal": "Welcome a new shopper and get started.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Sign_In",
+          "goal": "Start sign-in with a phone number or a social account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Verification",
+          "goal": "Verify the phone number with a 4-digit code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Home",
+          "goal": "Find groceries fast — by search, offer or category.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "06_Product_Detail",
+          "goal": "Judge a product and add it to the basket.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "07_Explore",
+          "goal": "Browse the store by category.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Beverages",
+          "goal": "Pick drinks from one category.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "09_My_Cart",
+          "goal": "Review the basket and go to checkout.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Checkout_Overlay",
+          "goal": "Confirm delivery, payment and cost, then place the order.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "11_Order_Accepted",
+          "goal": "Confirm the order unambiguously.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "12_Account",
+          "goal": "Identify the account and reach account settings.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 112
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 12
+        }
+      ]
+    },
+    {
+      "id": "task-006",
+      "title": "Stylish",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "时尚服装电商",
+      "starter_url": "https://www.figma.com/design/0J1ZWGCk2siHZb2mp0feAr/",
+      "brief": "tasks/task-006.md",
+      "brief_sha256": "7c646fb1b38fb226a3b3b4d26dda2eab9be95d9698732ce6258d7b956215e18b",
+      "expected_screens": 15,
+      "required_frames": [
+        "01_Splash",
+        "02_Onboarding_Choose_Products",
+        "03_Onboarding_Make_Payment",
+        "04_Onboarding_Get_Your_Order",
+        "05_Sign_In",
+        "06_Sign_Up",
+        "07_Forgot_Password",
+        "08_Get_Started",
+        "09_Home",
+        "10_Product_List",
+        "11_Product_Detail",
+        "12_Shopping_Bag",
+        "13_Payment",
+        "14_Payment_Success_Overlay",
+        "15_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Recognise the brand while the app loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Onboarding_Choose_Products",
+          "goal": "Learn what the app offers (step 1).",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Onboarding_Make_Payment",
+          "goal": "Learn how paying works (step 2).",
+          "type": "启动与引导"
+        },
+        {
+          "name": "04_Onboarding_Get_Your_Order",
+          "goal": "Learn how delivery works (step 3).",
+          "type": "启动与引导"
+        },
+        {
+          "name": "05_Sign_In",
+          "goal": "Sign in to an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "06_Sign_Up",
+          "goal": "Create an account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "07_Forgot_Password",
+          "goal": "Request a password reset.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "08_Get_Started",
+          "goal": "Enter the store.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "09_Home",
+          "goal": "Discover deals, categories and trending products.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "10_Product_List",
+          "goal": "Browse every item in the store.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "11_Product_Detail",
+          "goal": "Judge a product and add it to the bag.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "12_Shopping_Bag",
+          "goal": "Review the bag before paying.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "13_Payment",
+          "goal": "Choose how to pay and confirm.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "14_Payment_Success_Overlay",
+          "goal": "Know the payment went through.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "15_Profile",
+          "goal": "Review and edit account details.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 132
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-007",
+      "title": "Chat Bot AI",
+      "platform": "Phone",
+      "category": "效率与工具",
+      "subcategory": "AI 聊天、图像与导出",
+      "starter_url": "https://www.figma.com/design/98KpwcDyXWGwrmTcr6QziU/",
+      "brief": "tasks/task-007.md",
+      "brief_sha256": "dc25a1957a33f095d9dd83da6111d6b7432a7b5cd6832eb2929f073d61f79b9b",
+      "expected_screens": 12,
+      "required_frames": [
+        "01_Login",
+        "02_Home_Chats",
+        "03_Home_Images",
+        "04_Home_Exports",
+        "05_Chat_New",
+        "06_Chat_Conversation",
+        "07_Export_PDF_Sheet",
+        "08_Profile_Settings",
+        "09_Account_Actions_Sheet",
+        "10_Theme_Sheet",
+        "11_Cloud_Space",
+        "12_Clear_Cache_Dialog"
+      ],
+      "screens": [
+        {
+          "name": "01_Login",
+          "goal": "Sign in to the account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "02_Home_Chats",
+          "goal": "Find a past conversation or start a new one.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Home_Images",
+          "goal": "Browse every image the assistant generated.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "04_Home_Exports",
+          "goal": "Find a PDF export.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "05_Chat_New",
+          "goal": "Start a conversation from a blank chat.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "06_Chat_Conversation",
+          "goal": "Read the conversation and act on messages.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "07_Export_PDF_Sheet",
+          "goal": "Name and export the conversation as PDF.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "08_Profile_Settings",
+          "goal": "Check the account and reach settings.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "09_Account_Actions_Sheet",
+          "goal": "Leave or remove the account.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "10_Theme_Sheet",
+          "goal": "Choose the app theme.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "11_Cloud_Space",
+          "goal": "See what uses storage and free some up.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "12_Clear_Cache_Dialog",
+          "goal": "Confirm clearing the cache.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 108
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-008",
+      "title": "FinX",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "数字银行与证券交易",
+      "starter_url": "https://www.figma.com/design/B2Sbh1dTGQFUT6PZkSTqHy/",
+      "brief": "tasks/task-008.md",
+      "brief_sha256": "ca6ac534e7995de64e417b0864f7fee2607abc5236ab11d6c0649bb8fe76be2b",
+      "expected_screens": 10,
+      "required_frames": [
+        "01_Welcome",
+        "02_Photo_ID",
+        "03_Bank_Home",
+        "04_Bank_Transactions",
+        "05_Profile",
+        "06_XTrade_Welcome",
+        "07_Trade_Home",
+        "08_Market",
+        "09_Exchange_Stock",
+        "10_Exchange_Crypto"
+      ],
+      "screens": [
+        {
+          "name": "01_Welcome",
+          "goal": "Start using FinX or log in.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Photo_ID",
+          "goal": "Verify identity by scanning an ID card.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Bank_Home",
+          "goal": "See payment cards, exchange rates and recent transactions.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "04_Bank_Transactions",
+          "goal": "Understand this week’s spending against the monthly budget.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "05_Profile",
+          "goal": "Review the account and reach settings.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_XTrade_Welcome",
+          "goal": "Introduce XTrade, the FinX trading area.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "07_Trade_Home",
+          "goal": "See portfolio value and jump into trading.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "08_Market",
+          "goal": "Scan coin prices and pick one to trade.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "09_Exchange_Stock",
+          "goal": "Swap one stock for another.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Exchange_Crypto",
+          "goal": "Place a limit order for BTC.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 104
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-009",
+      "title": "Fruit Hub",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "水果生鲜电商",
+      "starter_url": "https://www.figma.com/design/OaDbNxIW1tqgFPCmshxmg6/",
+      "brief": "tasks/task-009.md",
+      "brief_sha256": "d8b955e20321923bab33652dc45c0d01155d19876181fca063b7423c518f46d6",
+      "expected_screens": 10,
+      "required_frames": [
+        "01_Splash",
+        "02_Welcome",
+        "03_Name",
+        "04_Home",
+        "05_Product_Quinoa",
+        "06_Basket",
+        "07_Checkout_Delivery",
+        "08_Checkout_Card",
+        "09_Order_Complete",
+        "10_Track_Order"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Brand recognition while the app loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Welcome",
+          "goal": "Explain the offer and start.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Name",
+          "goal": "Tell the app your first name.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "04_Home",
+          "goal": "Find a fruit salad combo.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "05_Product_Quinoa",
+          "goal": "Choose a quantity and add the combo to the basket.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "06_Basket",
+          "goal": "Review the basket and check out.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "07_Checkout_Delivery",
+          "goal": "Give delivery details and choose how to pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "08_Checkout_Card",
+          "goal": "Pay by card.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "09_Order_Complete",
+          "goal": "Confirm the order was placed.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Track_Order",
+          "goal": "Follow the delivery.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 98
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-010",
+      "title": "Investment Wallet",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "投资策略与钱包",
+      "starter_url": "https://www.figma.com/design/efeLy7ogjybd9HZN6rfLbp/",
+      "brief": "tasks/task-010.md",
+      "brief_sha256": "3c2287a0e67ff3a2497257abb9d153cab9b7574ba0dcf31da786d139216fa8df",
+      "expected_screens": 5,
+      "required_frames": [
+        "01_Wallet",
+        "02_Discovery",
+        "03_Strategy",
+        "04_Invest_Amount",
+        "05_Invest_Success"
+      ],
+      "screens": [
+        {
+          "name": "01_Wallet",
+          "goal": "See total balance, assets and savings pockets.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Discovery",
+          "goal": "Discover strategies and coins worth investing in.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Strategy",
+          "goal": "Understand the Aggressive Growth strategy before investing.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Invest_Amount",
+          "goal": "Enter how much DAI to invest.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Invest_Success",
+          "goal": "Confirm the investment.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 68
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-011",
+      "title": "Travelin",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "旅行发现",
+      "starter_url": "https://www.figma.com/design/9SYZ6WViis3SYesGQnnFuw/",
+      "brief": "tasks/task-011.md",
+      "brief_sha256": "c702cac5cfb895077161b76646a7923d13791941d4f017bedaeba10394daa39d",
+      "expected_screens": 4,
+      "required_frames": [
+        "01_Splash",
+        "02_Get_Started",
+        "03_Sign_In",
+        "04_Home"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Brand moment while the app opens.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Get_Started",
+          "goal": "Invite the traveller to start.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Sign_In",
+          "goal": "Sign in with email / phone or a social account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Home",
+          "goal": "See the upcoming trip and find the next journey.",
+          "type": "首页与综合工作台"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 56
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-012",
+      "title": "Stock Trading",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "股票行情与充值",
+      "starter_url": "https://www.figma.com/design/nISgchmziUh7mWv20c4JGx/",
+      "brief": "tasks/task-012.md",
+      "brief_sha256": "a7c922723b3e58c74f9e4025e062c3c73034932331a56a13593d77ae316aefdd",
+      "expected_screens": 6,
+      "required_frames": [
+        "01_Aktivitas",
+        "02_Trending",
+        "03_Detail_Saham",
+        "04_Top_Up_Metode",
+        "05_Top_Up_Nominal",
+        "06_Top_Up_Pembayaran"
+      ],
+      "screens": [
+        {
+          "name": "01_Aktivitas",
+          "goal": "See my balance, today’s trending tickers and my watchlist.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Trending",
+          "goal": "Browse what is trending in global and regional markets.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Detail_Saham",
+          "goal": "Understand how GOTO is doing before buying or selling.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Top_Up_Metode",
+          "goal": "Choose how to top up my balance.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Top_Up_Nominal",
+          "goal": "Pick the top-up amount for Alfamart.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "06_Top_Up_Pembayaran",
+          "goal": "Know exactly how and by when to pay at the store.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 78
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-013",
+      "title": "Meet",
+      "platform": "Phone",
+      "category": "社交与娱乐",
+      "subcategory": "社交交友与短视频",
+      "starter_url": "https://www.figma.com/design/gpHSfBEIfxme0n5JVF5ENT/",
+      "brief": "tasks/task-013.md",
+      "brief_sha256": "7298e6a104ef7035d462c30254d9273fbdd9d4f4259e85a087ac47c7095183fa",
+      "expected_screens": 8,
+      "required_frames": [
+        "01_Welcome",
+        "02_Apple_ID_Sheet",
+        "03_Explore",
+        "04_Find_Partner",
+        "05_Friend_Profile",
+        "06_Short_Video",
+        "07_Profile",
+        "08_Menu"
+      ],
+      "screens": [
+        {
+          "name": "01_Welcome",
+          "goal": "Choose how to get started.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Apple_ID_Sheet",
+          "goal": "Confirm signing in with an Apple ID.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Explore",
+          "goal": "Catch up on stories and posts from people.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_Find_Partner",
+          "goal": "Decide on the next suggested partner.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Friend_Profile",
+          "goal": "See who Claire is and connect.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "06_Short_Video",
+          "goal": "Watch a short and react to it.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "07_Profile",
+          "goal": "See and manage my own profile.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "08_Menu",
+          "goal": "Reach account areas from the profile.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 84
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-014",
+      "title": "Expenio",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "记账、钱包与付款",
+      "starter_url": "https://www.figma.com/design/Due9oPeFd4oHqHjMvF2ehH/",
+      "brief": "tasks/task-014.md",
+      "brief_sha256": "aed0c97a24db14fcdbf651607c8768cb2ea3b420d4847aa50a75684b66da3772",
+      "expected_screens": 6,
+      "required_frames": [
+        "01_Get_Started",
+        "02_Home",
+        "03_Wallet",
+        "04_Add_Card",
+        "05_Payment",
+        "06_Receipt"
+      ],
+      "screens": [
+        {
+          "name": "01_Get_Started",
+          "goal": "Understand what Expenio is and start.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "See my balance, spending trend and latest transactions.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Wallet",
+          "goal": "Review my card, an offer and my transactions.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "04_Add_Card",
+          "goal": "Add a new payment card.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Payment",
+          "goal": "Pay Robert $50.00 with my card.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "06_Receipt",
+          "goal": "Confirm what I paid.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 74
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-015",
+      "title": "Payment Wallet",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "移动支付钱包",
+      "starter_url": "https://www.figma.com/design/JxDq23kL46ZvP1olTycfUS/",
+      "brief": "tasks/task-015.md",
+      "brief_sha256": "90db2fd1494f07f1a6161c714a08c8b80e6b1890b8ba913c730cbbce16596e42",
+      "expected_screens": 4,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Phone_Number",
+        "03_Home",
+        "04_Menu"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Understand the app and choose to start.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Phone_Number",
+          "goal": "Enter a phone number to get started.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Home",
+          "goal": "Check my balances, move money and see recent transactions.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "04_Menu",
+          "goal": "Reach the main areas of the app.",
+          "type": "首页与综合工作台"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 58
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-016",
+      "title": "Vulcan Invest",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "股票投资与交易",
+      "starter_url": "https://www.figma.com/design/xwz3EN8BuC5TToLY27zcHm/",
+      "brief": "tasks/task-016.md",
+      "brief_sha256": "ca8c2fbcc4223703b777aa7fb156ce1d7157e4faceb4bf613ecea0c7a37f3506",
+      "expected_screens": 7,
+      "required_frames": [
+        "01_Home",
+        "02_About_Investment",
+        "03_Create_PIN",
+        "04_Portfolio",
+        "05_Trading",
+        "06_Stock_Transaction",
+        "07_Confirm_Purchase"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "See my balance, act on my money and review today’s history.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_About_Investment",
+          "goal": "Learn what investing offers and start.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Create_PIN",
+          "goal": "Create a 4-digit PIN for the brokerage account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Portfolio",
+          "goal": "See how my investments perform.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "05_Trading",
+          "goal": "Study Apple’s price before deciding.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "06_Stock_Transaction",
+          "goal": "Set up the purchase of one Apple share.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "07_Confirm_Purchase",
+          "goal": "Confirm or cancel the purchase.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 78
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-017",
+      "title": "Fitness App",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "健身训练与数据",
+      "starter_url": "https://www.figma.com/design/MW0UgeOT43xqVhoSAzNMPH/",
+      "brief": "tasks/task-017.md",
+      "brief_sha256": "0e9b25ffa415e61e194635f100115926b35bd5d7eb32dd812388aa067b0d6e76",
+      "expected_screens": 5,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Home",
+        "03_Explore",
+        "04_Workout",
+        "05_Analytics"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Feel motivated and start.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "Pick a popular workout or continue today’s plan.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Explore",
+          "goal": "Discover programs and challenges.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_Workout",
+          "goal": "Understand a workout and start it.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "05_Analytics",
+          "goal": "Review today’s activity.",
+          "type": "数据分析与记录"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 66
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-018",
+      "title": "Workout Class",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "健身课程与运动",
+      "starter_url": "https://www.figma.com/design/FW3jfozfyaOg9OWNXdH1Vq/",
+      "brief": "tasks/task-018.md",
+      "brief_sha256": "a609b5ef527e2c8daa4de50ba0dfa1d9b3c21a251f818dbfd1532fd4f661321b",
+      "expected_screens": 4,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Home",
+        "03_Warm_Up",
+        "04_Activity"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Understand what the app offers and start.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "Find a workout class.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Warm_Up",
+          "goal": "Understand the Warm up session and pick an exercise.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Activity",
+          "goal": "Review the calories and activities of a day this week.",
+          "type": "数据分析与记录"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 60
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-019",
+      "title": "Budget",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "预算、账单与信用",
+      "starter_url": "https://www.figma.com/design/2y1tZHHBvy0uiRFSVBBaiH/",
+      "brief": "tasks/task-019.md",
+      "brief_sha256": "2f06c757167f6ceed2bdccda3449acbc9b5cbf08f2f20a860ca01a39840262e5",
+      "expected_screens": 3,
+      "required_frames": [
+        "01_Expenses",
+        "02_Bill",
+        "03_Credit_Score"
+      ],
+      "screens": [
+        {
+          "name": "01_Expenses",
+          "goal": "See how much of this month’s budget is spent, by category.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "02_Bill",
+          "goal": "See what I pay for subscriptions each month.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "03_Credit_Score",
+          "goal": "Understand my credit score and what drives it.",
+          "type": "数据分析与记录"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 50
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-020",
+      "title": "Furniro",
+      "platform": "Web",
+      "category": "电商与餐饮",
+      "subcategory": "家具电商",
+      "starter_url": "https://www.figma.com/design/2Q0GuFJHXWFV6nKJTChfBz/",
+      "brief": "tasks/task-020.md",
+      "brief_sha256": "0908314745fa4ec1dcf88dd8bb61aba7d90b980426dc6205abc6a53b579e76bf",
+      "expected_screens": 9,
+      "required_frames": [
+        "01_Home",
+        "02_Shop",
+        "03_Product",
+        "04_Cart_Drawer",
+        "05_Comparison",
+        "06_Cart",
+        "07_Checkout",
+        "08_Contact",
+        "09_Blog"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Get a feel for the store and find products.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Shop",
+          "goal": "Browse the full catalog.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Product",
+          "goal": "Decide on the Asgaard sofa and add it to the cart.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Cart_Drawer",
+          "goal": "Confirm what was just added and move on.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Comparison",
+          "goal": "Compare two sofas side by side.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "06_Cart",
+          "goal": "Review the cart before checking out.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "07_Checkout",
+          "goal": "Enter billing details and place the order.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "08_Contact",
+          "goal": "Find the store’s details and send a message.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "09_Blog",
+          "goal": "Browse the store’s blog posts.",
+          "type": "浏览与检索"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 100
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-021",
+      "title": "Foodieland",
+      "platform": "Web",
+      "category": "内容与教育",
+      "subcategory": "菜谱与美食博客",
+      "starter_url": "https://www.figma.com/design/slpZ7oYW9ULwsgXDNjdXHA/",
+      "brief": "tasks/task-021.md",
+      "brief_sha256": "b70e740185d30e922688ad37ecc158d7acd27ad6f6e2f373fcb6d6796157dbfc",
+      "expected_screens": 5,
+      "required_frames": [
+        "01_Home",
+        "02_Recipe",
+        "03_Blog",
+        "04_Blog_Post",
+        "05_Contact"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Find something to cook today.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Recipe",
+          "goal": "Follow the recipe for Healthy Japanese Fried Rice with Asparagus.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "03_Blog",
+          "goal": "Find an article to read.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_Blog_Post",
+          "goal": "Read the article “Full Guide to Becoming a Professional Chef”.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "05_Contact",
+          "goal": "Send the team a message.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 74
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-022",
+      "title": "Fasco",
+      "platform": "Web",
+      "category": "电商与餐饮",
+      "subcategory": "时尚服装电商",
+      "starter_url": "https://www.figma.com/design/MJqW2pGKpfgozMkzULp1Ne/",
+      "brief": "tasks/task-022.md",
+      "brief_sha256": "a8bd744796f55a889940056eb9691befe39ee29d343d397908b44eae03dff1cd",
+      "expected_screens": 11,
+      "required_frames": [
+        "01_Home",
+        "02_Shop",
+        "03_Product",
+        "04_Mini_Cart",
+        "05_Cart",
+        "06_Checkout",
+        "07_Sign_Up",
+        "08_Sign_In",
+        "09_Forgot_Password",
+        "10_Confirmation_Code",
+        "11_New_Password"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Discover deals, new arrivals and the brand.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Shop",
+          "goal": "Filter the catalog and pick a product.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Product",
+          "goal": "Choose size and color for the Denim Jacket and add it to the cart.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Mini_Cart",
+          "goal": "Confirm the jacket is in the cart and move on.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Cart",
+          "goal": "Review the cart before checking out.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "06_Checkout",
+          "goal": "Enter contact, delivery and payment details and pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "07_Sign_Up",
+          "goal": "Create a FASCO account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "08_Sign_In",
+          "goal": "Sign in to FASCO.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "09_Forgot_Password",
+          "goal": "Request a confirmation code to recover the account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "10_Confirmation_Code",
+          "goal": "Enter the code that was e-mailed.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "11_New_Password",
+          "goal": "Set a new password.",
+          "type": "身份认证与权限"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 104
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-023",
+      "title": "Shop.co",
+      "platform": "Web",
+      "category": "电商与餐饮",
+      "subcategory": "时尚服装电商",
+      "starter_url": "https://www.figma.com/design/O3xqX7yz6SWQNetHEC6PTm/",
+      "brief": "tasks/task-023.md",
+      "brief_sha256": "b03625f1f4b522d591b734ce437b542154d4c950ea1dd7de7fea6392e302900b",
+      "expected_screens": 4,
+      "required_frames": [
+        "01_Home",
+        "02_Category",
+        "03_Product",
+        "04_Cart"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Get inspired and find something to buy.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Category",
+          "goal": "Filter the Casual category and pick a product.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Product",
+          "goal": "Choose color and size, read reviews and add the T-shirt to the cart.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Cart",
+          "goal": "Review the cart and its order summary.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 64
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-024",
+      "title": "Northgate Homes",
+      "platform": "Web",
+      "category": "旅行与本地服务",
+      "subcategory": "房产展示网站",
+      "starter_url": "https://www.figma.com/design/DVZvF4tWQF60oGtdUXqfNY/",
+      "brief": "tasks/task-024.md",
+      "brief_sha256": "b82bd0526e11320a3f7912c53ac70c005d973ef0ffd350d8cc95642e10e02887",
+      "expected_screens": 2,
+      "required_frames": [
+        "01_Home",
+        "02_Property"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Get to know the agency and find a home to view.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Property",
+          "goal": "Decide whether to contact the agent about Modern House.",
+          "type": "对象详情与比较"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 48
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-025",
+      "title": "Octom",
+      "platform": "Web",
+      "category": "效率与工具",
+      "subcategory": "团队项目管理",
+      "starter_url": "https://www.figma.com/design/ZTk0l7k9c4VHhZoZHocGuw/",
+      "brief": "tasks/task-025.md",
+      "brief_sha256": "9766a0cb5e84cb0c95c7cda17a4ddbcc3e94d978177a0d2d6a8cfe693b806091",
+      "expected_screens": 6,
+      "required_frames": [
+        "01_Dashboard",
+        "02_Timeline",
+        "03_Task_Board",
+        "04_Files",
+        "05_Settings",
+        "06_Messages"
+      ],
+      "screens": [
+        {
+          "name": "01_Dashboard",
+          "goal": "See today’s workload, schedule and messages at a glance.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Timeline",
+          "goal": "Plan the project phases on a day-by-day timeline.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "03_Task_Board",
+          "goal": "Track tasks across the four board columns and chat with the group.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "04_Files",
+          "goal": "Find a folder or a recent file and check storage.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Settings",
+          "goal": "Update your personal details.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_Messages",
+          "goal": "Read and reply in the Design Team conversation.",
+          "type": "沟通与消息"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 74
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-026",
+      "title": "Foodwagon",
+      "platform": "Web",
+      "category": "电商与餐饮",
+      "subcategory": "外卖平台宣传首页",
+      "starter_url": "https://www.figma.com/design/mzZY1AgFUnNSEMjiDb01rC/",
+      "brief": "tasks/task-026.md",
+      "brief_sha256": "15ac6e90068f4da3aefaeaa5cb0ca4c6ec59dcebcd60b820ddba5d42a67c243a",
+      "expected_screens": 1,
+      "required_frames": [
+        "01_Home"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Find food near you and decide where to order from.",
+          "type": "首页与综合工作台"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 38
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-027",
+      "title": "MAC Agency",
+      "platform": "Web",
+      "category": "品牌与作品集",
+      "subcategory": "创意机构官网",
+      "starter_url": "https://www.figma.com/design/5q850sG5h8CieZrpvS6l8p/",
+      "brief": "tasks/task-027.md",
+      "brief_sha256": "dbf452fba6d9d6de6340c56e4daf22e0ecb5f479f23818d1039347149c2ca7e9",
+      "expected_screens": 1,
+      "required_frames": [
+        "01_Home"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Understand what the agency does, trust it, and get in touch.",
+          "type": "首页与综合工作台"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 34
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-028",
+      "title": "Deniz Arslan 3D Portfolio",
+      "platform": "Web",
+      "category": "品牌与作品集",
+      "subcategory": "3D 设计师作品集",
+      "starter_url": "https://www.figma.com/design/c3zaMtiBbbSxN3JfJtE2Hu/",
+      "brief": "tasks/task-028.md",
+      "brief_sha256": "8f9f02354584495cce70a7ee14e3ecbbc33ded7ff1b80a2b26f72bbee1fa6de6",
+      "expected_screens": 2,
+      "required_frames": [
+        "01_Work",
+        "02_About"
+      ],
+      "screens": [
+        {
+          "name": "01_Work",
+          "goal": "See who the artist is and browse three projects.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_About",
+          "goal": "Learn about the artist’s background and skills, and get in touch.",
+          "type": "内容阅读与播放"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 38
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-029",
+      "title": "ABM Developer Portfolio",
+      "platform": "Web",
+      "category": "品牌与作品集",
+      "subcategory": "开发者作品集",
+      "starter_url": "https://www.figma.com/design/VJFMLeHGkYbNHyUaWdOGWs/",
+      "brief": "tasks/task-029.md",
+      "brief_sha256": "2a2bed43ac26af1947171e255f9b034fe4fee2af499e95f285105ad0e2d7196c",
+      "expected_screens": 1,
+      "required_frames": [
+        "01_Home"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Understand who the engineer is, see their work and get in touch.",
+          "type": "首页与综合工作台"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 30
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 13
+        }
+      ]
+    },
+    {
+      "id": "task-030",
+      "title": "Audio Shop",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "耳机及音频设备电商",
+      "starter_url": "https://www.figma.com/design/uGsRdNIB7b7zcDmYt6ddzL",
+      "brief": "tasks/task-030.md",
+      "brief_sha256": "eec982bacecb84291cfbb56d58af46f43b2e4961b8c7c1eaf9d68fb2b33e1b37",
+      "expected_screens": 10,
+      "required_frames": [
+        "01_Sign_In",
+        "02_Sign_Up",
+        "03_Home",
+        "04_Search",
+        "05_Explore_Products",
+        "06_Filter",
+        "07_Product_Overview",
+        "08_Product_Features",
+        "09_Shopping_Cart",
+        "10_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Sign_In",
+          "goal": "Sign in to the shop.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "02_Sign_Up",
+          "goal": "Create an account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Home",
+          "goal": "Find something to buy.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "04_Search",
+          "goal": "Search and pick a popular product.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Explore_Products",
+          "goal": "Browse a category and sort it.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "06_Filter",
+          "goal": "Narrow the list.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "07_Product_Overview",
+          "goal": "Decide whether to buy the MOD-2 HD Wireless.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "08_Product_Features",
+          "goal": "Read what makes the product special.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "09_Shopping_Cart",
+          "goal": "Review the cart before checkout.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Profile",
+          "goal": "Reach account settings.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 92
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-031",
+      "title": "Cyber Phone Store",
+      "platform": "Web",
+      "category": "电商与餐饮",
+      "subcategory": "手机及电子产品电商",
+      "starter_url": "https://www.figma.com/design/HaLzHEpBoalGec0J8bvnLn",
+      "brief": "tasks/task-031.md",
+      "brief_sha256": "6c9ac16721b3df25d36619dffc8e1dd2bb4dfae246d795c6c65f34a37c7c5e14",
+      "expected_screens": 7,
+      "required_frames": [
+        "01_Home",
+        "02_Products",
+        "03_Product_Details",
+        "04_Shopping_Cart",
+        "05_Checkout_Address",
+        "06_Checkout_Shipping",
+        "07_Checkout_Payment"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Promote flagship products and lead shoppers into the catalog.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Products",
+          "goal": "Find a smartphone with filters.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Product_Details",
+          "goal": "Decide to buy the Pomelo One 14 Pro Max.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Shopping_Cart",
+          "goal": "Review the cart and start checkout.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Checkout_Address",
+          "goal": "Choose the delivery address.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "06_Checkout_Shipping",
+          "goal": "Choose how the order is shipped.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "07_Checkout_Payment",
+          "goal": "Pay for the order.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 80
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-032",
+      "title": "Fyrre Magazine",
+      "platform": "Web",
+      "category": "内容与教育",
+      "subcategory": "杂志与播客",
+      "starter_url": "https://www.figma.com/design/tnGLwEYdvdi7ZNVzwdn6hy",
+      "brief": "tasks/task-032.md",
+      "brief_sha256": "a91f886136f985fc47b49f60219d7c205dc104ec39bb1e9a65d7fac64495841c",
+      "expected_screens": 7,
+      "required_frames": [
+        "01_Frontpage",
+        "02_Magazine",
+        "03_Magazine_Post",
+        "04_Podcast",
+        "05_Podcast_Post",
+        "06_Authors",
+        "07_Author_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Frontpage",
+          "goal": "Show the latest issue of the magazine, the podcast and the authors.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Magazine",
+          "goal": "Browse all articles and filter by category.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Magazine_Post",
+          "goal": "Read an article.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "04_Podcast",
+          "goal": "Browse all podcast episodes.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Podcast_Post",
+          "goal": "Listen to an episode and read its notes.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "06_Authors",
+          "goal": "Meet the writers.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "07_Author_Profile",
+          "goal": "Learn about one author and read their articles.",
+          "type": "对象详情与比较"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 72
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-033",
+      "title": "Hawkeye Travel",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "旅行发现与行程规划",
+      "starter_url": "https://www.figma.com/design/5AvAPdk8B79vTcOxJ5zx2E",
+      "brief": "tasks/task-033.md",
+      "brief_sha256": "2937ff65ee0643cbdeecd20f0df6b685659c9daa4b4682cae90f12a4f95ad921",
+      "expected_screens": 18,
+      "required_frames": [
+        "01_Splash",
+        "02_Onboarding_1",
+        "03_Onboarding_2",
+        "04_Onboarding_3",
+        "05_Sign_In",
+        "06_Sign_Up",
+        "07_Home",
+        "08_Nordic_Cottage",
+        "09_Map",
+        "10_Cottage_Info",
+        "11_New_Plan",
+        "12_Add_Itinerary",
+        "13_Travel_Plan",
+        "14_Trip_Home",
+        "15_Itinerary_Form",
+        "16_Partners",
+        "17_Social_Links",
+        "18_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Show the brand while the app opens.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Onboarding_1",
+          "goal": "Introduce private trip planning.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Onboarding_2",
+          "goal": "Introduce high-end travel.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "04_Onboarding_3",
+          "goal": "Introduce leisure projects.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "05_Sign_In",
+          "goal": "Sign in with email or a provider.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "06_Sign_Up",
+          "goal": "Create a free account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "07_Home",
+          "goal": "Find the next trip.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "08_Nordic_Cottage",
+          "goal": "Get inspired by a place.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "09_Map",
+          "goal": "Find a place on the map.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "10_Cottage_Info",
+          "goal": "See details and pricing before planning.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "11_New_Plan",
+          "goal": "Pick travel dates.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "12_Add_Itinerary",
+          "goal": "Plan each day’s activities.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "13_Travel_Plan",
+          "goal": "Review hotel, flights and cost.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "14_Trip_Home",
+          "goal": "See today’s trip at a glance.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "15_Itinerary_Form",
+          "goal": "Read the itinerary day by day.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "16_Partners",
+          "goal": "See travel partners.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "17_Social_Links",
+          "goal": "Connect social channels.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "18_Profile",
+          "goal": "Edit account settings.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 140
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 12
+        }
+      ]
+    },
+    {
+      "id": "task-034",
+      "title": "Inkline Blog",
+      "platform": "Web",
+      "category": "内容与教育",
+      "subcategory": "博客与作者平台",
+      "starter_url": "https://www.figma.com/design/L3MJbc8bFew67wWEXgMr3L",
+      "brief": "tasks/task-034.md",
+      "brief_sha256": "d8b54b297fd464403ae638bfc7fabcfe1cac476731c18aae701a04a77977d856",
+      "expected_screens": 8,
+      "required_frames": [
+        "01_Home",
+        "02_Blog",
+        "03_Blog_Post",
+        "04_About_Us",
+        "05_Category_Business",
+        "06_Author",
+        "07_Contact",
+        "08_Privacy_Policy"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Show what the blog is about and lead readers into posts.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Blog",
+          "goal": "Browse all posts.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Blog_Post",
+          "goal": "Read an article.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "04_About_Us",
+          "goal": "Introduce the team and its mission.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "05_Category_Business",
+          "goal": "Browse one category.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "06_Author",
+          "goal": "Meet an author and see their posts.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "07_Contact",
+          "goal": "Get in touch.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "08_Privacy_Policy",
+          "goal": "Read the privacy policy.",
+          "type": "内容阅读与播放"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 82
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 14
+        }
+      ]
+    },
+    {
+      "id": "task-035",
+      "title": "Magic Coffee",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "咖啡点单与会员积分",
+      "starter_url": "https://www.figma.com/design/9LREW92tFZhINpFjzbQUbL",
+      "brief": "tasks/task-035.md",
+      "brief_sha256": "a4106394c9be7757df7610cfbb3d768c1c7b17d97361f31363284d347f10c0b0",
+      "expected_screens": 20,
+      "required_frames": [
+        "01_Welcome",
+        "02_Sign_In",
+        "03_Sign_Up",
+        "04_Verification",
+        "05_Select_Store",
+        "06_Menu",
+        "07_Order_Options",
+        "08_Milk_Picker",
+        "09_Assemblage",
+        "10_Select_Barista",
+        "11_Coffee_Country",
+        "12_Coffee_Sort",
+        "13_Additives",
+        "14_My_Order",
+        "15_Order_Payment",
+        "16_Order_Confirmed",
+        "17_Profile",
+        "18_Rewards",
+        "19_Redeem",
+        "20_My_Orders"
+      ],
+      "screens": [
+        {
+          "name": "01_Welcome",
+          "goal": "Introduce Magic Coffee.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Sign_In",
+          "goal": "Sign in with email and password.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Sign_Up",
+          "goal": "Create an account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Verification",
+          "goal": "Enter the one-time code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Select_Store",
+          "goal": "Pick a Magic Coffee store.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "06_Menu",
+          "goal": "Choose a drink.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "07_Order_Options",
+          "goal": "Set options for a Cappuccino.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "08_Milk_Picker",
+          "goal": "Pick a milk type (sheet over the assemblage).",
+          "type": "交易与预约"
+        },
+        {
+          "name": "09_Assemblage",
+          "goal": "Build a custom coffee.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Select_Barista",
+          "goal": "Choose who makes the coffee.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "11_Coffee_Country",
+          "goal": "Choose the coffee’s origin.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "12_Coffee_Sort",
+          "goal": "Choose the sort for Brazil.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "13_Additives",
+          "goal": "Add extras.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "14_My_Order",
+          "goal": "Review the cart.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "15_Order_Payment",
+          "goal": "Choose how to pay (sheet over the cart).",
+          "type": "交易与预约"
+        },
+        {
+          "name": "16_Order_Confirmed",
+          "goal": "Confirm the order and show the pickup code.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "17_Profile",
+          "goal": "View and edit personal data.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "18_Rewards",
+          "goal": "Track loyalty stamps and points.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "19_Redeem",
+          "goal": "Redeem points for drinks.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "20_My_Orders",
+          "goal": "See current orders.",
+          "type": "浏览与检索"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 156
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 12
+        }
+      ]
+    },
+    {
+      "id": "task-036",
+      "title": "MindfulMentor",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "学生心理健康与专注",
+      "starter_url": "https://www.figma.com/design/KudnpMqt0Ei7lR5FwcK4Tb",
+      "brief": "tasks/task-036.md",
+      "brief_sha256": "0691f1ea31ab653867d23a06b60da427dca2639fde98ad5e6793fe5477d5cda7",
+      "expected_screens": 12,
+      "required_frames": [
+        "01_Check_In",
+        "02_Stress_Sources",
+        "03_Today",
+        "04_Focus_Session",
+        "05_Reflect",
+        "06_Growth_Insights",
+        "07_Your_Routine",
+        "08_Campus_Support",
+        "09_Exam_Mode",
+        "10_Immediate_Support",
+        "11_Your_Journey",
+        "12_Micro_Exercises"
+      ],
+      "screens": [
+        {
+          "name": "01_Check_In",
+          "goal": "Let a student say how they feel right now.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "02_Stress_Sources",
+          "goal": "Learn what causes stress to personalise exercises.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "03_Today",
+          "goal": "Start the day: check mood, get a recommendation, see progress.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "04_Focus_Session",
+          "goal": "Follow a guided breathing session.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "05_Reflect",
+          "goal": "Capture how the session helped.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_Growth_Insights",
+          "goal": "See how stress changed this week and what helped.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "07_Your_Routine",
+          "goal": "Tune routine, frequency and reminders.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "08_Campus_Support",
+          "goal": "Reach a campus counselor or peer mentor.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "09_Exam_Mode",
+          "goal": "Stay calm in the run-up to an exam.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "10_Immediate_Support",
+          "goal": "Calm down fast and find help in a crisis.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "11_Your_Journey",
+          "goal": "Look back at mood entries over time.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "12_Micro_Exercises",
+          "goal": "Find a quick exercise for how you feel.",
+          "type": "浏览与检索"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 100
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-037",
+      "title": "Musium",
+      "platform": "Phone",
+      "category": "社交与娱乐",
+      "subcategory": "音乐播放与收藏",
+      "starter_url": "https://www.figma.com/design/bBSMC4q5qPZMy3m8AibNlt",
+      "brief": "tasks/task-037.md",
+      "brief_sha256": "15d1fdeb24243568da642174c86046de4eed3b3e46166a58a6c243c27c69b51e",
+      "expected_screens": 17,
+      "required_frames": [
+        "01_Welcome",
+        "02_Sign_In_Options",
+        "03_Log_In",
+        "04_Home",
+        "05_Explore",
+        "06_Library",
+        "07_Library_Folders",
+        "08_Folder_Moods",
+        "09_Playlist",
+        "10_Now_Playing",
+        "11_Queue",
+        "12_Equalizer",
+        "13_Sleep_Timer",
+        "14_Song_Menu",
+        "15_Add_To_Playlist",
+        "16_New_Playlist",
+        "17_Stats"
+      ],
+      "screens": [
+        {
+          "name": "01_Welcome",
+          "goal": "Invite a new listener in.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Sign_In_Options",
+          "goal": "Choose how to sign in.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Log_In",
+          "goal": "Log in with email and password.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Home",
+          "goal": "Pick up listening and discover mixes.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "05_Explore",
+          "goal": "Search and browse genres.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "06_Library",
+          "goal": "See the library and recent items.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "07_Library_Folders",
+          "goal": "Browse playlist folders.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Folder_Moods",
+          "goal": "Open the “Moods” folder.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "09_Playlist",
+          "goal": "View a playlist’s tracks.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "10_Now_Playing",
+          "goal": "Play a track with lyrics.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "11_Queue",
+          "goal": "Review what plays next.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "12_Equalizer",
+          "goal": "Tune the sound.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "13_Sleep_Timer",
+          "goal": "Stop audio after a while (sheet).",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "14_Song_Menu",
+          "goal": "Act on a song.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "15_Add_To_Playlist",
+          "goal": "Add the song to a playlist.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "16_New_Playlist",
+          "goal": "Create a playlist (dialog).",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "17_Stats",
+          "goal": "See top tracks for a period.",
+          "type": "数据分析与记录"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 136
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-038",
+      "title": "Nikle",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "运动鞋服电商与会员",
+      "starter_url": "https://www.figma.com/design/R1R8jGy3CW0tlyPlWc4PIG",
+      "brief": "tasks/task-038.md",
+      "brief_sha256": "86d26e56772ce895444cd926b348cb441f3c18344edcf7fae0d9cdb9cbed383c",
+      "expected_screens": 18,
+      "required_frames": [
+        "01_Welcome",
+        "02_Email_Sign_In",
+        "03_Create_Member",
+        "04_Personalize_Intro",
+        "05_Products_You_Use",
+        "06_Shoe_Size",
+        "07_Interests",
+        "08_Notifications",
+        "09_Welcome_To_App",
+        "10_Home",
+        "11_Discover",
+        "12_Shop",
+        "13_Best_Sellers",
+        "14_Jordan_Flight_Essentials",
+        "15_Product_Detail",
+        "16_Style_Matching",
+        "17_Stores",
+        "18_Playlist_Story"
+      ],
+      "screens": [
+        {
+          "name": "01_Welcome",
+          "goal": "Welcome a visitor and offer to join or sign in.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Email_Sign_In",
+          "goal": "Enter an email to join or sign in — invalid email shown.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Create_Member",
+          "goal": "Finish creating a Nike Member account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Personalize_Intro",
+          "goal": "Explain the personalisation questions (dark).",
+          "type": "启动与引导"
+        },
+        {
+          "name": "05_Products_You_Use",
+          "goal": "Pick which product ranges are used (dark).",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_Shoe_Size",
+          "goal": "Choose a shoe size (dark).",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "07_Interests",
+          "goal": "Choose sport interests (dark).",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "08_Notifications",
+          "goal": "Ask for notifications (dark).",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "09_Welcome_To_App",
+          "goal": "Welcome the new member into the app.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "10_Home",
+          "goal": "Show the latest arrivals.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "11_Discover",
+          "goal": "Feature today’s editorial story.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "12_Shop",
+          "goal": "Browse the shop by gender.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "13_Best_Sellers",
+          "goal": "List best-selling products.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "14_Jordan_Flight_Essentials",
+          "goal": "List the Jordan Flight Essentials collection.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "15_Product_Detail",
+          "goal": "Show a product’s gallery and colours.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "16_Style_Matching",
+          "goal": "List matching shoes with availability.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "17_Stores",
+          "goal": "Find a nearby Nike store.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "18_Playlist_Story",
+          "goal": "Read a Nike Playlist story for kids.",
+          "type": "内容阅读与播放"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 142
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-039",
+      "title": "Open Fashion",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "时尚电商与品牌内容",
+      "starter_url": "https://www.figma.com/design/Hbdx20wbqkXyUsk5E5O9tj",
+      "brief": "tasks/task-039.md",
+      "brief_sha256": "fe864c06b1191e51cc6d9aba769e0fec6f562d4ab3b95b6212fc90edc3092cc4",
+      "expected_screens": 20,
+      "required_frames": [
+        "01_Home",
+        "02_Menu",
+        "03_Search",
+        "04_Search_Results",
+        "05_Category_Grid",
+        "06_Product_Detail",
+        "07_Collections",
+        "08_Collection_Detail",
+        "09_Cart_Empty",
+        "10_Cart",
+        "11_Checkout",
+        "12_Checkout_Shipping",
+        "13_Add_Address",
+        "14_Add_Card",
+        "15_Payment_Success",
+        "16_Blog",
+        "17_Blog_Post",
+        "18_Our_Story",
+        "19_Contact",
+        "20_Page_Not_Found"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Inspire and lead into the catalog.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Menu",
+          "goal": "Browse departments.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Search",
+          "goal": "Start a search.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_Search_Results",
+          "goal": "See results for “Dress”.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Category_Grid",
+          "goal": "Browse apparel in a grid.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "06_Product_Detail",
+          "goal": "Choose options and add to basket.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "07_Collections",
+          "goal": "Browse collections (dark page).",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Collection_Detail",
+          "goal": "Shop one collection (dark page).",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "09_Cart_Empty",
+          "goal": "Show an empty bag.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Cart",
+          "goal": "Review the bag.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "11_Checkout",
+          "goal": "Confirm items and delivery.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "12_Checkout_Shipping",
+          "goal": "Set shipping and payment.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "13_Add_Address",
+          "goal": "Add a shipping address.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "14_Add_Card",
+          "goal": "Add a payment card.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "15_Payment_Success",
+          "goal": "Confirm payment and ask for a rating.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "16_Blog",
+          "goal": "Read fashion stories.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "17_Blog_Post",
+          "goal": "Read one story.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "18_Our_Story",
+          "goal": "Tell the brand story and collect sign-ups.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "19_Contact",
+          "goal": "Offer ways to get help.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "20_Page_Not_Found",
+          "goal": "Recover from a missing page.",
+          "type": "浏览与检索"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 160
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 14
+        }
+      ]
+    },
+    {
+      "id": "task-040",
+      "title": "Placoo Rental",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "租房与预约",
+      "starter_url": "https://www.figma.com/design/QIzfhHceo3GQ6mQHWMWYlr",
+      "brief": "tasks/task-040.md",
+      "brief_sha256": "a1b6a240c25f6d31ae8a8f70a98db2084436a2cef296b50f7e4fa0fc5e0e98de",
+      "expected_screens": 14,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Log_In",
+        "03_Sign_Up",
+        "04_Home",
+        "05_Explore",
+        "06_Property_Details",
+        "07_Filter",
+        "08_Search_Results",
+        "09_Search_Pin_Selected",
+        "10_Rent_Booking",
+        "11_Chat",
+        "12_Chat_Room",
+        "13_Saved",
+        "14_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Welcome a new user and send them to log in or sign up.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Log_In",
+          "goal": "Log in with an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Sign_Up",
+          "goal": "Create a new account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Home",
+          "goal": "See properties near you and top-rated places, get trip ideas and tips.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "05_Explore",
+          "goal": "Browse destinations, living styles and experiences.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "06_Property_Details",
+          "goal": "Decide whether to rent the Bromo cabin.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "07_Filter",
+          "goal": "Narrow the search before showing results.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Search_Results",
+          "goal": "Compare results on a map and in a list.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "09_Search_Pin_Selected",
+          "goal": "Preview the property behind a selected map pin.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "10_Rent_Booking",
+          "goal": "Review the booking and choose how to pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "11_Chat",
+          "goal": "See conversations with hosts.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "12_Chat_Room",
+          "goal": "Talk to a host.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "13_Saved",
+          "goal": "Return to saved places.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "14_Profile",
+          "goal": "Reach account settings.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 124
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-041",
+      "title": "Run & Earn",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "步行奖励与积分商城",
+      "starter_url": "https://www.figma.com/design/REaEMNTS5b1JF383okVnK8",
+      "brief": "tasks/task-041.md",
+      "brief_sha256": "f98c7c2389f05300a119244d7784748365ec46f6fa5b5f5bc2fc23389c02598f",
+      "expected_screens": 10,
+      "required_frames": [
+        "01_Get_Started",
+        "02_Onboarding",
+        "03_Log_In",
+        "04_Verify_Email",
+        "05_Home",
+        "06_History",
+        "07_Store",
+        "08_Address_Empty",
+        "09_New_Wallet",
+        "10_Account_Updated"
+      ],
+      "screens": [
+        {
+          "name": "01_Get_Started",
+          "goal": "Introduce the app on first launch.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Onboarding",
+          "goal": "Explain the idea before sign-in.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Log_In",
+          "goal": "Sign in to an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Verify_Email",
+          "goal": "Confirm the email address of a new account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Home",
+          "goal": "See today’s progress and recent runs at a glance.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "06_History",
+          "goal": "Review past days.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "07_Store",
+          "goal": "Spend points on gear.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Address_Empty",
+          "goal": "Tell the user a delivery address is needed.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "09_New_Wallet",
+          "goal": "Choose how to withdraw points.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Account_Updated",
+          "goal": "Confirm that the bank account details were saved.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 88
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 10
+        }
+      ]
+    },
+    {
+      "id": "task-042",
+      "title": "Self Care Clinic",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "在线问诊与医疗预约",
+      "starter_url": "https://www.figma.com/design/IjKL2XrCHhizrV82XaoZ3a",
+      "brief": "tasks/task-042.md",
+      "brief_sha256": "bb79fd76c91f6f4f1e4acf5005d5c55acd4222ba78f222500edb52de36394b7e",
+      "expected_screens": 17,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Choose_Role",
+        "03_About_You",
+        "04_Sign_In",
+        "05_Sign_Up",
+        "06_Sign_Up_Error",
+        "07_Verify_Code",
+        "08_Home",
+        "09_Visit",
+        "10_Doctors",
+        "11_Doctor_Profile",
+        "12_Booking_Confirmed",
+        "13_Payment",
+        "14_Chats",
+        "15_Chat",
+        "16_Prescriptions",
+        "17_Video_Call"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Introduce the app.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Choose_Role",
+          "goal": "Choose patient or doctor.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_About_You",
+          "goal": "Tell the app a little about yourself.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "04_Sign_In",
+          "goal": "Sign in.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Sign_Up",
+          "goal": "Create an account (filled in).",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "06_Sign_Up_Error",
+          "goal": "Show sign-up validation errors.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "07_Verify_Code",
+          "goal": "Enter the emailed code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "08_Home",
+          "goal": "See recent visits, categories and popular doctors.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "09_Visit",
+          "goal": "Review an upcoming visit.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Doctors",
+          "goal": "Browse doctors by specialty.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "11_Doctor_Profile",
+          "goal": "Book a visit with a doctor.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "12_Booking_Confirmed",
+          "goal": "Confirm the reservation.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "13_Payment",
+          "goal": "Choose a payment option.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "14_Chats",
+          "goal": "See conversations with doctors.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "15_Chat",
+          "goal": "Message a doctor.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "16_Prescriptions",
+          "goal": "See prescribed medicines and advice.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "17_Video_Call",
+          "goal": "Talk to a doctor on video.",
+          "type": "沟通与消息"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 134
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 14
+        }
+      ]
+    },
+    {
+      "id": "task-043",
+      "title": "Autoshield",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "汽车保险与保单升级",
+      "starter_url": "https://www.figma.com/design/IJCyHgeespxubq4Yq1Pvbu/",
+      "brief": "tasks/task-043.md",
+      "brief_sha256": "0d9d2a611e68e59f896d6b49d3564b3b5346c6a55f72a94bb0753e1cecfdfa0a",
+      "expected_screens": 4,
+      "required_frames": [
+        "01_Home",
+        "02_Upgrade_Sheet",
+        "03_Personal_Info",
+        "04_ID_Vehicle_Details"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "See the insured cars, the upgrade offer and recent claims.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Upgrade_Sheet",
+          "goal": "Choose who is upgrading and start the form.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "03_Personal_Info",
+          "goal": "Fill in the personal details, step 1 of 3.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "04_ID_Vehicle_Details",
+          "goal": "Upload the licence and confirm the vehicle, step 2 of 3.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 119
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-044",
+      "title": "Bloom",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "植物养护与识别",
+      "starter_url": "https://www.figma.com/design/8zn2N4lwuF1DGp2pVphiuX/",
+      "brief": "tasks/task-044.md",
+      "brief_sha256": "c74ae73ccbdaf421e77b11d27ff1fde70f2b5f589c4906a8219392eef8c3e9ef",
+      "expected_screens": 6,
+      "required_frames": [
+        "01_Sign_In",
+        "02_Home",
+        "03_My_Garden_Plants",
+        "04_Plant_Details",
+        "05_My_Garden_Schedule",
+        "06_Camera_Detector"
+      ],
+      "screens": [
+        {
+          "name": "01_Sign_In",
+          "goal": "Sign in to Bloom with an email address.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "02_Home",
+          "goal": "See local conditions and start a plant check.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_My_Garden_Plants",
+          "goal": "Review the plants in my garden and their status.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_Plant_Details",
+          "goal": "Read a plant’s description and favored conditions, and add it to the garden.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "05_My_Garden_Schedule",
+          "goal": "Follow the day’s plant-care schedule.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "06_Camera_Detector",
+          "goal": "Point the camera at a plant and open what was detected.",
+          "type": "专用创作与工具"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 150
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-045",
+      "title": "Bloveed",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "献血者匹配与求助",
+      "starter_url": "https://www.figma.com/design/YbB5NjbYnu3NkMtEl4LZMP/",
+      "brief": "tasks/task-045.md",
+      "brief_sha256": "4324f1c5d76ced69adec3828e9bd10d3735c0ede7ff857e24272be2d1c97ee00",
+      "expected_screens": 14,
+      "required_frames": [
+        "01_Splash",
+        "02_Onboarding_Find",
+        "03_Onboarding_Request",
+        "04_Onboarding_Start",
+        "05_Log_In",
+        "06_Register",
+        "07_Home",
+        "08_Find_Donors",
+        "09_Donor_Details",
+        "10_Donation_Requests",
+        "11_Search_Filters",
+        "12_Create_Request",
+        "13_Request_Sent",
+        "14_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Recognize the app while it loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Onboarding_Find",
+          "goal": "Learn what the app does in two steps.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Onboarding_Request",
+          "goal": "Learn what the app does in two steps.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "04_Onboarding_Start",
+          "goal": "Choose to log in or register.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "05_Log_In",
+          "goal": "Sign in to an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "06_Register",
+          "goal": "Create a donor account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "07_Home",
+          "goal": "Reach every service and the newest requests.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "08_Find_Donors",
+          "goal": "Browse donors nearby.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "09_Donor_Details",
+          "goal": "Read one donor and ask for blood.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "10_Donation_Requests",
+          "goal": "See every open request.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "11_Search_Filters",
+          "goal": "Filter the donor list.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "12_Create_Request",
+          "goal": "Post a request for blood, and confirm it was posted.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "13_Request_Sent",
+          "goal": "Post a request for blood, and confirm it was posted.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "14_Profile",
+          "goal": "Keep the donor profile up to date.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 102
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-046",
+      "title": "Book Vault",
+      "platform": "Phone",
+      "category": "内容与教育",
+      "subcategory": "图书发现与阅读",
+      "starter_url": "https://www.figma.com/design/ckeipHyiZFynfK5JmY4egm/",
+      "brief": "tasks/task-046.md",
+      "brief_sha256": "eaec7dcb0923bfd82da6d370c8d10878121e066381828da8a1f5b6b8ba1fc686",
+      "expected_screens": 7,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Explore",
+        "03_Search",
+        "04_Search_Results",
+        "05_Book_Detail",
+        "06_Reader",
+        "07_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Introduce Book Vault and get the reader in.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Explore",
+          "goal": "Browse recommended books.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Search",
+          "goal": "Browse top writers and top publications.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_Search_Results",
+          "goal": "Read the results for one writer.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Book_Detail",
+          "goal": "Read a book’s details and its reviews.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "06_Reader",
+          "goal": "Read a chapter of the book.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "07_Profile",
+          "goal": "See a reader’s profile and their collection.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 160
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-047",
+      "title": "Booker",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "酒店及客房预订",
+      "starter_url": "https://www.figma.com/design/NavZ3Cv9H0kYooRtMqFTOa/",
+      "brief": "tasks/task-047.md",
+      "brief_sha256": "c4975819625a815a3bf683cde675ca18d529f9df576f847f4589bb8bf7850ed4",
+      "expected_screens": 19,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Register",
+        "03_Sign_In",
+        "04_Home",
+        "05_Search",
+        "06_Notifications",
+        "07_Notifications_Empty",
+        "08_Hotel_Detail",
+        "09_Room_Tour",
+        "10_Booking_Detail",
+        "11_Personal_Data",
+        "12_Dates",
+        "13_Room_Quantity",
+        "14_Payment",
+        "15_Add_Card",
+        "16_Confirm_Card",
+        "17_PIN",
+        "18_Card_Added",
+        "19_Payment_Updated"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Understand what Booker offers and get started.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Register",
+          "goal": "Create a Booker account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Sign_In",
+          "goal": "Sign in to an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Home",
+          "goal": "Discover hotels and places around Jakarta.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "05_Search",
+          "goal": "Search for a hotel and browse suggestions.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "06_Notifications",
+          "goal": "Check payment notifications, or see that there are none.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "07_Notifications_Empty",
+          "goal": "Check payment notifications, or see that there are none.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "08_Hotel_Detail",
+          "goal": "Learn about Emerald Hotel and start a booking.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "09_Room_Tour",
+          "goal": "Look around the room in 360°.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "10_Booking_Detail",
+          "goal": "Review the whole booking and pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "11_Personal_Data",
+          "goal": "Check the guest’s personal and contact data.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "12_Dates",
+          "goal": "Choose the check-in and check-out dates.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "13_Room_Quantity",
+          "goal": "Set the room type and the number of guests.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "14_Payment",
+          "goal": "Choose how to pay — before and after adding the new card.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "15_Add_Card",
+          "goal": "Enter the new bank card, then confirm it.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "16_Confirm_Card",
+          "goal": "Enter the new bank card, then confirm it.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "17_PIN",
+          "goal": "Authorize the new card with the account PIN.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "18_Card_Added",
+          "goal": "Confirm the card was added.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "19_Payment_Updated",
+          "goal": "Choose how to pay — before and after adding the new card.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 130
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-048",
+      "title": "Brew",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "饮料与酒类配送",
+      "starter_url": "https://www.figma.com/design/atFuhdt6rkpVO9O9pIzPec/",
+      "brief": "tasks/task-048.md",
+      "brief_sha256": "dc6366a5e5aebc709caf9b64cdcf2fb1bdf334685d1f49c0df02b8a2b994fe08",
+      "expected_screens": 27,
+      "required_frames": [
+        "01_Splash",
+        "02_Onboarding_Choose",
+        "03_Onboarding_Refresh",
+        "04_Onboarding_Delivery",
+        "05_Phone_Number",
+        "06_Verify_Code",
+        "07_Personal_Details",
+        "08_Age_Check",
+        "09_Welcome",
+        "10_Home",
+        "11_Search",
+        "12_Manage_Address",
+        "13_Add_Address",
+        "14_Category_Beer",
+        "15_Product",
+        "16_Quick_Order",
+        "17_Quick_Order_Confirm",
+        "18_Cart",
+        "19_Order_Summary",
+        "20_Payment",
+        "21_Add_Card",
+        "22_Order_Tracking",
+        "23_Support_Chat",
+        "24_Rider_Chat",
+        "25_Profile",
+        "26_My_Orders",
+        "27_My_Information"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Recognize the app while it loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Onboarding_Choose",
+          "goal": "Learn what the app does in three steps.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Onboarding_Refresh",
+          "goal": "Learn what the app does in three steps.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "04_Onboarding_Delivery",
+          "goal": "Learn what the app does in three steps.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "05_Phone_Number",
+          "goal": "Enter a phone number to sign in or sign up.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "06_Verify_Code",
+          "goal": "Verify the phone number with the code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "07_Personal_Details",
+          "goal": "Complete the account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "08_Age_Check",
+          "goal": "Confirm the customer is 21 or older.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "09_Welcome",
+          "goal": "Welcome the new customer.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "10_Home",
+          "goal": "Find a drink from the home screen.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "11_Search",
+          "goal": "Search for a drink.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "12_Manage_Address",
+          "goal": "Pick the delivery address.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "13_Add_Address",
+          "goal": "Add a new delivery address.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "14_Category_Beer",
+          "goal": "Browse the beer category.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "15_Product",
+          "goal": "Read about one drink and add it to the cart.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "16_Quick_Order",
+          "goal": "Order a favorite drink in one step.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "17_Quick_Order_Confirm",
+          "goal": "Confirm the one-step order.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "18_Cart",
+          "goal": "Review the cart before ordering.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "19_Order_Summary",
+          "goal": "Check the totals before paying.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "20_Payment",
+          "goal": "Choose how to pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "21_Add_Card",
+          "goal": "Add a new card.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "22_Order_Tracking",
+          "goal": "Follow the order on the map.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "23_Support_Chat",
+          "goal": "Write to support, or to the rider.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "24_Rider_Chat",
+          "goal": "Write to support, or to the rider.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "25_Profile",
+          "goal": "Reach the account settings.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "26_My_Orders",
+          "goal": "Look through past orders.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "27_My_Information",
+          "goal": "Check the account details.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 184
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-049",
+      "title": "Habify",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "习惯养成与打卡",
+      "starter_url": "https://www.figma.com/design/elu3FZGvfjGRPc5Ydv20zp/",
+      "brief": "tasks/task-049.md",
+      "brief_sha256": "f0336edab2a98a02c5ecf3c420887b68202c180e89f26f0a6bb676c56e209ac4",
+      "expected_screens": 6,
+      "required_frames": [
+        "01_Intro",
+        "02_Setup_Habits",
+        "03_Home",
+        "04_Habit_Detail",
+        "05_Add_Habit",
+        "06_Streak"
+      ],
+      "screens": [
+        {
+          "name": "01_Intro",
+          "goal": "Welcome the user and start the setup.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Setup_Habits",
+          "goal": "Pick the first habits, step 2 of 2.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "03_Home",
+          "goal": "See today’s habits and the running streak.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "04_Habit_Detail",
+          "goal": "Read one habit’s statistics.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "05_Add_Habit",
+          "goal": "Create a new habit.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_Streak",
+          "goal": "Review the monthly streak.",
+          "type": "数据分析与记录"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 151
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 14
+        }
+      ]
+    },
+    {
+      "id": "task-050",
+      "title": "Helios",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "力量训练与运动数据",
+      "starter_url": "https://www.figma.com/design/oOLUJu5RmvJH8cRNJ1yiXQ/",
+      "brief": "tasks/task-050.md",
+      "brief_sha256": "dbd000e1faa5b5d918d0d400818ef73649df8a0324dc2816198fd8c25285348d",
+      "expected_screens": 8,
+      "required_frames": [
+        "01_Splash",
+        "02_Home",
+        "03_Workout",
+        "04_Workout_Complete",
+        "05_Calories",
+        "06_Time_Under_Tension",
+        "07_Body_Weight",
+        "08_Calendar"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Open the app on the brand screen.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "See the next and last workout and jump into training.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Workout",
+          "goal": "Run the current set of the workout.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "04_Workout_Complete",
+          "goal": "Read the summary after finishing the workout.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "05_Calories",
+          "goal": "Track calories burned per exercise.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "06_Time_Under_Tension",
+          "goal": "Compare time under tension against the targets.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "07_Body_Weight",
+          "goal": "Track body weight against the goal.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "08_Calendar",
+          "goal": "See the training calendar for the month.",
+          "type": "空间与时间操作"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 176
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-051",
+      "title": "Hireview",
+      "platform": "Web",
+      "category": "效率与工具",
+      "subcategory": "招聘视频面试",
+      "starter_url": "https://www.figma.com/design/OPCLeNcmrGrq03BKsWyh9L/",
+      "brief": "tasks/task-051.md",
+      "brief_sha256": "8cb407080bbfe43861cf5be916c0972e165b695b7378b7d960e95f6b90271a1e",
+      "expected_screens": 5,
+      "required_frames": [
+        "01_Welcome",
+        "02_Basic_Details",
+        "03_Tutorial",
+        "04_Connection_Check",
+        "05_Coding_Question"
+      ],
+      "screens": [
+        {
+          "name": "01_Welcome",
+          "goal": "Accept the interview invitation.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Basic_Details",
+          "goal": "Fill in the candidate’s contact details.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "03_Tutorial",
+          "goal": "Watch how the interview works.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "04_Connection_Check",
+          "goal": "Confirm the camera, microphone and connection are ready.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "05_Coding_Question",
+          "goal": "Answer the coding question on camera.",
+          "type": "专用创作与工具"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 131
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-052",
+      "title": "Listodo",
+      "platform": "Phone",
+      "category": "效率与工具",
+      "subcategory": "个人待办管理",
+      "starter_url": "https://www.figma.com/design/oIqtrrE4FCom2VS4WLLEUR/",
+      "brief": "tasks/task-052.md",
+      "brief_sha256": "f515101bd5d43f523e279769907ba8aaa1b95c222bfc21708857312833f7b9fd",
+      "expected_screens": 7,
+      "required_frames": [
+        "01_Get_Start",
+        "02_Home",
+        "03_Create_Task",
+        "04_Daily_Task",
+        "05_Category",
+        "06_Search",
+        "07_Profile_Settings"
+      ],
+      "screens": [
+        {
+          "name": "01_Get_Start",
+          "goal": "Introduce Listodo and start using it.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "See today’s, future and previous tasks.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Create_Task",
+          "goal": "Write a new task with the sheet and the keyboard open.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "04_Daily_Task",
+          "goal": "Pick a day in the month and read that day’s tasks.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "05_Category",
+          "goal": "Manage the task categories.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_Search",
+          "goal": "Search tasks with the keyboard open.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "07_Profile_Settings",
+          "goal": "Open settings and the account card.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 159
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-053",
+      "title": "MBooking",
+      "platform": "Phone",
+      "category": "社交与娱乐",
+      "subcategory": "电影票预订",
+      "starter_url": "https://www.figma.com/design/U4ML7rfbm9uhCuvoLxIkEs/",
+      "brief": "tasks/task-053.md",
+      "brief_sha256": "ed05fbcad7e765662f2bdc3aeb88db4b0015d79e7c2abdbcac62fb2d9a64f954",
+      "expected_screens": 13,
+      "required_frames": [
+        "01_Sign_In_Sign_Up",
+        "02_Sign_Up",
+        "03_Confirm_OTP",
+        "04_Enter_Username",
+        "05_Home",
+        "06_Movie_Detail",
+        "07_Select_Seat",
+        "08_Payment",
+        "09_Movies_Now_Playing",
+        "10_Movies_Coming_Soon",
+        "11_My_Tickets",
+        "12_Ticket_Detail",
+        "13_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Sign_In_Sign_Up",
+          "goal": "Enter the app.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "02_Sign_Up",
+          "goal": "Register with a phone number.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Confirm_OTP",
+          "goal": "Confirm the code sent by SMS.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Enter_Username",
+          "goal": "Choose a display name.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Home",
+          "goal": "Find something to watch.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "06_Movie_Detail",
+          "goal": "Decide on a film and a cinema.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "07_Select_Seat",
+          "goal": "Pick seats, date and time.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "08_Payment",
+          "goal": "Pay for the booking.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "09_Movies_Now_Playing",
+          "goal": "Browse the catalogue.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "10_Movies_Coming_Soon",
+          "goal": "Browse the catalogue.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "11_My_Tickets",
+          "goal": "See every booked ticket.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "12_Ticket_Detail",
+          "goal": "Show the ticket at the counter.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "13_Profile",
+          "goal": "Manage the account.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 106
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 12
+        }
+      ]
+    },
+    {
+      "id": "task-054",
+      "title": "Mibet",
+      "platform": "Web",
+      "category": "社交与娱乐",
+      "subcategory": "在线游戏平台",
+      "starter_url": "https://www.figma.com/design/jkaJhbd86yxO0eYXdRYx0K/",
+      "brief": "tasks/task-054.md",
+      "brief_sha256": "f4689e08ce4ee31e3712c291cea00fb8e035077a2b0f8d9b1b219c89a5a15e73",
+      "expected_screens": 5,
+      "required_frames": [
+        "01_Dashboard",
+        "02_Case_Battles",
+        "03_Slide",
+        "04_21",
+        "05_Mines"
+      ],
+      "screens": [
+        {
+          "name": "01_Dashboard",
+          "goal": "Land on Mibet and pick a game.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Case_Battles",
+          "goal": "Browse the open case battles and start one.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Slide",
+          "goal": "Set a play amount on Slide and read the round history.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "04_21",
+          "goal": "Set the plays for a hand of 21.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "05_Mines",
+          "goal": "Set up a round of Mines.",
+          "type": "专用创作与工具"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 160
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-055",
+      "title": "Mono",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "收支记账与账单",
+      "starter_url": "https://www.figma.com/design/n8xw6gU3RrfBJLkmnXW4cW/",
+      "brief": "tasks/task-055.md",
+      "brief_sha256": "83d7d7c86a65e816777be44f252b06e459e9e3cfeb38dc6c25a297c3ba9bc889",
+      "expected_screens": 12,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Home",
+        "03_Statistics",
+        "04_Wallet_Transactions",
+        "05_Wallet_Bills",
+        "06_Profile",
+        "07_Transaction_Income",
+        "08_Transaction_Expense",
+        "09_Add_Expense",
+        "10_Bill_Details",
+        "11_Bill_Payment_Confirm",
+        "12_Bill_Payment_Success"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Understand what Mono does.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "See the balance and recent activity.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Statistics",
+          "goal": "Read the spending trend.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "04_Wallet_Transactions",
+          "goal": "Switch between recent money and upcoming bills.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "05_Wallet_Bills",
+          "goal": "Switch between recent money and upcoming bills.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "06_Profile",
+          "goal": "Reach the account settings.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "07_Transaction_Income",
+          "goal": "Check one transaction in detail.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "08_Transaction_Expense",
+          "goal": "Check one transaction in detail.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "09_Add_Expense",
+          "goal": "Log a new expense.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "10_Bill_Details",
+          "goal": "Review a bill before paying.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "11_Bill_Payment_Confirm",
+          "goal": "Confirm the payment.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "12_Bill_Payment_Success",
+          "goal": "Confirm the bill is paid.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 92
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-056",
+      "title": "Nimbus",
+      "platform": "Phone",
+      "category": "效率与工具",
+      "subcategory": "城市天气",
+      "starter_url": "https://www.figma.com/design/h0OMB8YAyddeUpZxynR9GA/",
+      "brief": "tasks/task-056.md",
+      "brief_sha256": "ddb175f5f50182f5be81f59487f77bf31c37ea009b869887912ccbb1978f6b22",
+      "expected_screens": 5,
+      "required_frames": [
+        "01_Home_Semarang",
+        "02_Home_Surabaya",
+        "03_Notifications",
+        "04_Search",
+        "05_Detail"
+      ],
+      "screens": [
+        {
+          "name": "01_Home_Semarang",
+          "goal": "Read today’s weather for the current city.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Home_Surabaya",
+          "goal": "Read today’s weather for the second saved city.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Notifications",
+          "goal": "Read the weather notifications.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "04_Search",
+          "goal": "Search for a place and pick one of the recent ones.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Detail",
+          "goal": "Read the hourly and the eight-day forecast.",
+          "type": "数据分析与记录"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 137
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-057",
+      "title": "Parkly",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "停车导航与计时",
+      "starter_url": "https://www.figma.com/design/di491cVXyVfLQTu5cE58Yi/",
+      "brief": "tasks/task-057.md",
+      "brief_sha256": "16c85a6662db853475257b73366a1e3db0158d52387f24b186328b2e93994488",
+      "expected_screens": 7,
+      "required_frames": [
+        "01_About",
+        "02_Home",
+        "03_Checkout",
+        "04_Map",
+        "05_Direction",
+        "06_Previous_Parking",
+        "07_Timer"
+      ],
+      "screens": [
+        {
+          "name": "01_About",
+          "goal": "Explain what Parkly does and start using it.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "See the active reservation, recent parkings and saved cars.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Checkout",
+          "goal": "Review a parking area and reserve a slot.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "04_Map",
+          "goal": "Find parking nearby on the map.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "05_Direction",
+          "goal": "Follow the route to the chosen parking.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "06_Previous_Parking",
+          "goal": "Look back at past parkings.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "07_Timer",
+          "goal": "Watch the time left on a running parking session.",
+          "type": "专用创作与工具"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 162
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-058",
+      "title": "Pharma One",
+      "platform": "Web",
+      "category": "健康与生活",
+      "subcategory": "药房运营后台",
+      "starter_url": "https://www.figma.com/design/FiQW6OGegcfSkjsA9IopL0/",
+      "brief": "tasks/task-058.md",
+      "brief_sha256": "83ee3a112812ec9093a6a1c0b838088ef2ca4f0ada88f400bb9d7082a3c0a793",
+      "expected_screens": 4,
+      "required_frames": [
+        "01_Dashboard",
+        "02_Sales_Report",
+        "03_Medicine_Group_Details",
+        "04_Configuration"
+      ],
+      "screens": [
+        {
+          "name": "01_Dashboard",
+          "goal": "Read a quick overview of the whole inventory.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Sales_Report",
+          "goal": "Review the pharmacy’s sales over a date range.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "03_Medicine_Group_Details",
+          "goal": "Review the medicines inside one group.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Configuration",
+          "goal": "Configure the branding, the pages and the owner account.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 136
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-059",
+      "title": "Recipeo",
+      "platform": "Phone",
+      "category": "内容与教育",
+      "subcategory": "菜谱社区与发布",
+      "starter_url": "https://www.figma.com/design/CqkbHtNJurgreyGG2L2bUv/",
+      "brief": "tasks/task-059.md",
+      "brief_sha256": "d5165d3c7ee4864b58446e664d7e8bfd3030152fc66d200bfa689e7fa30a3a54",
+      "expected_screens": 12,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Sign_In",
+        "03_Sign_Up",
+        "04_Verification_Code",
+        "05_Home",
+        "06_Search",
+        "07_Search_Results",
+        "08_Recipe_Detail",
+        "09_Upload_Step_1",
+        "10_Upload_Step_2",
+        "11_Upload_Success",
+        "12_My_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Understand what Recipeo is for.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Sign_In",
+          "goal": "Sign in to an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Sign_Up",
+          "goal": "Create an account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Verification_Code",
+          "goal": "Confirm the emailed code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Home",
+          "goal": "Browse recipes.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "06_Search",
+          "goal": "Look for a recipe.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "07_Search_Results",
+          "goal": "Read the results for one search.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Recipe_Detail",
+          "goal": "Cook from a recipe.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "09_Upload_Step_1",
+          "goal": "Upload a recipe in two steps.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "10_Upload_Step_2",
+          "goal": "Upload a recipe in two steps.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "11_Upload_Success",
+          "goal": "Confirm the recipe is published.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "12_My_Profile",
+          "goal": "See your own recipes.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 98
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-060",
+      "title": "Room Finder",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "租房搜索",
+      "starter_url": "https://www.figma.com/design/ikMigR7USjoOfwy0LpETM8/",
+      "brief": "tasks/task-060.md",
+      "brief_sha256": "ee458a783c21b09104fe10434ee2dbed825a75c716dd39991893edc604c7433f",
+      "expected_screens": 12,
+      "required_frames": [
+        "01_Splash",
+        "02_Sign_In",
+        "03_Sign_Up",
+        "04_Sign_In_Error",
+        "05_Home",
+        "06_Advanced_Search",
+        "07_Search_Results",
+        "08_Location",
+        "09_Property_Detail",
+        "10_Notifications",
+        "11_Account",
+        "12_Settings"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Recognize the app while it loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Sign_In",
+          "goal": "Sign in, and see the error when the password is wrong.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Sign_Up",
+          "goal": "Create an account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Sign_In_Error",
+          "goal": "Sign in, and see the error when the password is wrong.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Home",
+          "goal": "Find a property from the home screen.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "06_Advanced_Search",
+          "goal": "Narrow the search down.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "07_Search_Results",
+          "goal": "Read the matching properties.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Location",
+          "goal": "Browse one area on the map.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "09_Property_Detail",
+          "goal": "Read the whole listing and book it.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "10_Notifications",
+          "goal": "Catch up on alerts.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "11_Account",
+          "goal": "See the account and saved properties.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "12_Settings",
+          "goal": "Reach the account settings.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 98
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 12
+        }
+      ]
+    },
+    {
+      "id": "task-061",
+      "title": "Si-sehat",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "医疗预约与线下签到",
+      "starter_url": "https://www.figma.com/design/L7zkmjaK0h2yv4TTPaBp4z/",
+      "brief": "tasks/task-061.md",
+      "brief_sha256": "801b63c7a1e0af1618505c0e6386e1945b36da64a371af059ecacc21701bd90b",
+      "expected_screens": 26,
+      "required_frames": [
+        "01_Splash",
+        "02_Onboarding_Welcome",
+        "03_Onboarding_Specialization",
+        "04_Onboarding_Schedule",
+        "05_Get_Started",
+        "06_Register_Phone_Empty",
+        "07_Register_Phone_Filled",
+        "08_OTP_Empty",
+        "09_OTP_Filled",
+        "10_Register_Details_Empty",
+        "11_Register_Details_Filled",
+        "12_Welcome",
+        "13_Sign_In_Empty",
+        "14_Sign_In_Filled",
+        "15_Home",
+        "16_Specialties",
+        "17_Doctors",
+        "18_Doctor_Detail",
+        "19_Select_Schedule",
+        "20_Payment",
+        "21_Appointment_Confirmed",
+        "22_Home_Appointment",
+        "23_QR_Appointment",
+        "24_Scan_QR",
+        "25_Queue_Number",
+        "26_Home_Queue"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Recognize the app while it loads.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Onboarding_Welcome",
+          "goal": "Learn what the app does in three steps.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Onboarding_Specialization",
+          "goal": "Learn what the app does in three steps.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "04_Onboarding_Schedule",
+          "goal": "Learn what the app does in three steps.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "05_Get_Started",
+          "goal": "Choose how to enter the app.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "06_Register_Phone_Empty",
+          "goal": "Enter a phone number to start registration.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "07_Register_Phone_Filled",
+          "goal": "Enter a phone number to start registration.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "08_OTP_Empty",
+          "goal": "Verify the phone number with a 6-digit code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "09_OTP_Filled",
+          "goal": "Verify the phone number with a 6-digit code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "10_Register_Details_Empty",
+          "goal": "Complete the account with a name, email and password.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "11_Register_Details_Filled",
+          "goal": "Complete the account with a name, email and password.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "12_Welcome",
+          "goal": "Confirm the account is ready.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "13_Sign_In_Empty",
+          "goal": "Sign in to an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "14_Sign_In_Filled",
+          "goal": "Sign in to an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "15_Home",
+          "goal": "Reach every service from Home and see the current appointment or queue.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "16_Specialties",
+          "goal": "Pick a medical specialty.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "17_Doctors",
+          "goal": "Compare ear, nose and throat specialists and choose one.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "18_Doctor_Detail",
+          "goal": "Check the doctor’s details and start booking.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "19_Select_Schedule",
+          "goal": "Choose a visit date and time.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "20_Payment",
+          "goal": "Review the appointment and pay the fee.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "21_Appointment_Confirmed",
+          "goal": "Confirm the appointment was booked.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "22_Home_Appointment",
+          "goal": "Reach every service from Home and see the current appointment or queue.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "23_QR_Appointment",
+          "goal": "Describe the visit before scanning the clinic’s QR code.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "24_Scan_QR",
+          "goal": "Scan the clinic’s QR code.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "25_Queue_Number",
+          "goal": "See the queue number and the expected turn.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "26_Home_Queue",
+          "goal": "Reach every service from Home and see the current appointment or queue.",
+          "type": "首页与综合工作台"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 144
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-062",
+      "title": "Speaker",
+      "platform": "Phone",
+      "category": "内容与教育",
+      "subcategory": "英语学习与对话练习",
+      "starter_url": "https://www.figma.com/design/MDIvYhGTPRy93Q4cKXGt9z/",
+      "brief": "tasks/task-062.md",
+      "brief_sha256": "77cdad4b8350b6082d1c3310f65c06f5ad011d714cefdc492cd9e58e5a387252",
+      "expected_screens": 7,
+      "required_frames": [
+        "01_Start",
+        "02_Lessons",
+        "03_Vocabulary",
+        "04_Chat_Tasks",
+        "05_Chat_Empty",
+        "06_Profile",
+        "07_Settings"
+      ],
+      "screens": [
+        {
+          "name": "01_Start",
+          "goal": "Open the app and begin the first lesson.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Lessons",
+          "goal": "Pick a lesson inside the current level.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Vocabulary",
+          "goal": "Review vocabulary sets and saved words.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_Chat_Tasks",
+          "goal": "Do today’s speaking tasks and check corrections from other learners.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "05_Chat_Empty",
+          "goal": "Show the empty state before the learner has any friends.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "06_Profile",
+          "goal": "See learning progress, study days and rating.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "07_Settings",
+          "goal": "Manage the account and the app.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 170
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-063",
+      "title": "Bako",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "心理健康与专家咨询",
+      "starter_url": "https://www.figma.com/design/YfGE0ADY7pWgFqX3Tq2s19",
+      "brief": "tasks/task-063.md",
+      "brief_sha256": "87d6313b8a6422da1484e31285973ad25e7bf6d9c9c5da93ebcf31a0886132a1",
+      "expected_screens": 8,
+      "required_frames": [
+        "01_Splash",
+        "02_Home",
+        "03_Experts",
+        "04_Expert_Profile",
+        "05_Booking_Date",
+        "06_Payment",
+        "07_Booking_Confirmed",
+        "08_Mood_Check_In"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Open the app and set the tone.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "See today's check-in and what is coming up.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Experts",
+          "goal": "Browse specialists and see them by price.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_Expert_Profile",
+          "goal": "Decide on one specialist.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "05_Booking_Date",
+          "goal": "Pick a date, a duration and a time.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "06_Payment",
+          "goal": "Review the session and pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "07_Booking_Confirmed",
+          "goal": "Reassure the user after paying.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "08_Mood_Check_In",
+          "goal": "Record how the user feels right now.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 186
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-064",
+      "title": "Bay Nine",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "机场租车与取车",
+      "starter_url": "https://www.figma.com/design/ihO7FU3j9d4XoYuyYxCTsi",
+      "brief": "tasks/task-064.md",
+      "brief_sha256": "8f9e8971bcb0a6056b733638a335c2030f155e54fe93746deb5415de51ca09a7",
+      "expected_screens": 6,
+      "required_frames": [
+        "01_Welcome",
+        "04_Results",
+        "05_Car_Detail",
+        "06_Protection",
+        "09_Pickup_Day",
+        "10_Trips"
+      ],
+      "screens": [
+        {
+          "name": "01_Welcome",
+          "goal": "Open the app and choose how to enter.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "04_Results",
+          "goal": "Compare cars and pick one.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Car_Detail",
+          "goal": "Read one car in full and continue.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "06_Protection",
+          "goal": "Choose protection and extras.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "09_Pickup_Day",
+          "goal": "Find the car at the airport.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "10_Trips",
+          "goal": "See this trip and past rentals.",
+          "type": "数据分析与记录"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 189
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-065",
+      "title": "Flut",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "本地活动与票务",
+      "starter_url": "https://www.figma.com/design/UR5rWOKUTaIzDXrYwQGfAJ",
+      "brief": "tasks/task-065.md",
+      "brief_sha256": "c9c3c64e21a3d51010fb06f4ef35e13021b5e2ee6e3a0a5d6cf319e96180255c",
+      "expected_screens": 8,
+      "required_frames": [
+        "01_Splash",
+        "02_Home",
+        "03_Event",
+        "04_Buy_Ticket",
+        "05_Checkout",
+        "06_Tickets",
+        "07_Favourites",
+        "08_Favourites_Empty"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Open the app on the brand screen.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "Browse what is popular in the chosen city.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Event",
+          "goal": "Read one event and go to tickets.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Buy_Ticket",
+          "goal": "Choose ticket tiers and quantities.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Checkout",
+          "goal": "Enter contact details and pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "06_Tickets",
+          "goal": "Review bought tickets by year.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "07_Favourites",
+          "goal": "See the saved events.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Favourites_Empty",
+          "goal": "Show the empty state before anything is saved.",
+          "type": "浏览与检索"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here",
+          "text_blocks": 173
+        },
+        {
+          "name": "01 · Foundations",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-066",
+      "title": "Lustre",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "美发沙龙预约",
+      "starter_url": "https://www.figma.com/design/XR0JmtsL0GWCpa2u7SyMVx",
+      "brief": "tasks/task-066.md",
+      "brief_sha256": "6207a0bdc4c1a02b9a7349ae36ebf97f1ebe1c5b5dd5bf8365ac163d1e522f4f",
+      "expected_screens": 6,
+      "required_frames": [
+        "01_Splash",
+        "02_Home",
+        "03_Booking",
+        "04_Payment",
+        "05_Settings",
+        "06_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Open the app on the brand screen.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Home",
+          "goal": "Browse categories and stylists, then start a booking.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Booking",
+          "goal": "Choose a date, a time and a service.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "04_Payment",
+          "goal": "Review the order and pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Settings",
+          "goal": "Manage account preferences.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_Profile",
+          "goal": "See the client's past appointments.",
+          "type": "数据分析与记录"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 164
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-067",
+      "title": "Oloha Event",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "城市活动与票务",
+      "starter_url": "https://www.figma.com/design/T6pjFWT4TonSgvLaMpbkPX",
+      "brief": "tasks/task-067.md",
+      "brief_sha256": "3db236c984759964d6de2f5b39fddf140cd7d7eab63d97f20995502a5889522a",
+      "expected_screens": 5,
+      "required_frames": [
+        "01_Event_Detail",
+        "02_Calendar",
+        "03_Select_Ticket",
+        "04_Payment",
+        "05_Ticket"
+      ],
+      "screens": [
+        {
+          "name": "01_Event_Detail",
+          "goal": "Open one event and decide to buy.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "02_Calendar",
+          "goal": "See what is on today and browse by category.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "03_Select_Ticket",
+          "goal": "Choose the ticket type and quantity.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "04_Payment",
+          "goal": "Enter the receiver and pay.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Ticket",
+          "goal": "Show the paid ticket to be scanned.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 157
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-068",
+      "title": "Oloha Local",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "本地导游与会员社区",
+      "starter_url": "https://www.figma.com/design/DAmiSertYVVWckx6wfvLLJ",
+      "brief": "tasks/task-068.md",
+      "brief_sha256": "1e53076c25b3aeae42525bb09f859d9c58fa7bb023acf4a26339e55aa58f5c39",
+      "expected_screens": 7,
+      "required_frames": [
+        "01_Call",
+        "02_Localguide_Detail",
+        "03_VIP_Mission",
+        "04_VIP_Achievements",
+        "05_Profile",
+        "06_VIP_Achievement_Popup",
+        "07_Filter"
+      ],
+      "screens": [
+        {
+          "name": "01_Call",
+          "goal": "Show an in-progress video call with a local guide.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "02_Localguide_Detail",
+          "goal": "Read a local guide’s profile and contact them.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "03_VIP_Mission",
+          "goal": "Browse the missions that earn points.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_VIP_Achievements",
+          "goal": "Browse the achievement badges.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "05_Profile",
+          "goal": "Manage the signed-in account.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_VIP_Achievement_Popup",
+          "goal": "Celebrate a completed achievement and share it.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "07_Filter",
+          "goal": "Narrow the guide search by price, language and activity.",
+          "type": "浏览与检索"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 176
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-069",
+      "title": "Oloha Map Detail",
+      "platform": "Phone",
+      "category": "旅行与本地服务",
+      "subcategory": "旅行目的地与地图发现",
+      "starter_url": "https://www.figma.com/design/E1V5ONPkJTHDFyg1EpHIWu",
+      "brief": "tasks/task-069.md",
+      "brief_sha256": "8399ca52581b359d29b9180cf7518ffa84aeddfdf944c4d0612e1c6172811d9c",
+      "expected_screens": 5,
+      "required_frames": [
+        "01_Welcome",
+        "02_Map",
+        "03_Destination",
+        "04_Place_Detail",
+        "05_Place_Review"
+      ],
+      "screens": [
+        {
+          "name": "01_Welcome",
+          "goal": "Open the app and choose how to sign in.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Map",
+          "goal": "Find coffee places on the map.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "03_Destination",
+          "goal": "Browse a city feed by category.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "04_Place_Detail",
+          "goal": "Read one place’s overview.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "05_Place_Review",
+          "goal": "Read and give reviews for the place.",
+          "type": "浏览与检索"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 162
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-070",
+      "title": "Pawcare",
+      "platform": "Web",
+      "category": "健康与生活",
+      "subcategory": "宠物诊所与就诊预约",
+      "starter_url": "https://www.figma.com/design/h666zF72qir76J6XxPhHIz",
+      "brief": "tasks/task-070.md",
+      "brief_sha256": "e63358ff3ac290d1213e4cd0be46f13691f92a88f07f98b599461d00f4fe41a3",
+      "expected_screens": 5,
+      "required_frames": [
+        "01_Home",
+        "02_Services",
+        "03_Book_A_Visit",
+        "04_Booking_Form_Details",
+        "05_Booking_Form_Schedule"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Understand what Pawcare is and get into the booking flow.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Services",
+          "goal": "Compare the two kinds of consultation and pick one.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "03_Book_A_Visit",
+          "goal": "Choose a clinic, answer the common questions, and start the booking form.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "04_Booking_Form_Details",
+          "goal": "Fill in the owner and pet details, step 1 of 3.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Booking_Form_Schedule",
+          "goal": "Pick the date, time, clinic and vet, step 2 of 3.",
+          "type": "空间与时间操作"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 66
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-071",
+      "title": "Pitchside",
+      "platform": "Phone",
+      "category": "内容与教育",
+      "subcategory": "足球赛况与比赛内容",
+      "starter_url": "https://www.figma.com/design/v9qb60VakDVApZaapZQVwj",
+      "brief": "tasks/task-071.md",
+      "brief_sha256": "4b681539bf58bc7ea012f9be7a1c5ce5df3c9f4eef9f56bc3d34097417a8b0a6",
+      "expected_screens": 4,
+      "required_frames": [
+        "04_Overview",
+        "05_Stats",
+        "06_Playing_XI",
+        "07_Video"
+      ],
+      "screens": [
+        {
+          "name": "04_Overview",
+          "goal": "Read the match report at a glance.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "05_Stats",
+          "goal": "Read the match statistics.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "06_Playing_XI",
+          "goal": "Read the line-up.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "07_Video",
+          "goal": "Watch the match videos.",
+          "type": "内容阅读与播放"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 121
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 14
+        }
+      ]
+    },
+    {
+      "id": "task-072",
+      "title": "Restaurant Booking",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "餐厅发现与门店详情",
+      "starter_url": "https://www.figma.com/design/F42IaJgVfoNVXblYqyILyl",
+      "brief": "tasks/task-072.md",
+      "brief_sha256": "da2d790c3c0229bd093156394f426a6c242894a6b0b2c7b7b9db550e5923bf29",
+      "expected_screens": 4,
+      "required_frames": [
+        "01_Home",
+        "02_Explore",
+        "03_Map",
+        "04_Details"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Open the app on the home feed.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Explore",
+          "goal": "Browse the full list of restaurants nearby.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "03_Map",
+          "goal": "See the restaurants around the current location.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "04_Details",
+          "goal": "Read one restaurant and book it.",
+          "type": "对象详情与比较"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 143
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-073",
+      "title": "Routiner",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "习惯养成与群组挑战",
+      "starter_url": "https://www.figma.com/design/cHuFWdNXsUbsfIVMv1xf68",
+      "brief": "tasks/task-073.md",
+      "brief_sha256": "b75ebde19cd1c2bd634155712cb04bc47e0505f6190bfde8837ea2bbb22419fd",
+      "expected_screens": 6,
+      "required_frames": [
+        "01_Create_Account",
+        "02_Home",
+        "03_Challenge_Detail",
+        "04_Create_Custom_Habit",
+        "05_Activity",
+        "06_Leaderboard"
+      ],
+      "screens": [
+        {
+          "name": "01_Create_Account",
+          "goal": "Pick the first habits during onboarding.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "02_Home",
+          "goal": "Run the daily check-in and see goals at a glance.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03_Challenge_Detail",
+          "goal": "Read a group challenge and join it.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "04_Create_Custom_Habit",
+          "goal": "Define a new habit with its goal and reminder.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "05_Activity",
+          "goal": "Review the weekly report for all habits.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "06_Leaderboard",
+          "goal": "See where the user ranks this week.",
+          "type": "数据分析与记录"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 181
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-074",
+      "title": "Sideline",
+      "platform": "Phone",
+      "category": "内容与教育",
+      "subcategory": "篮球赛程与比赛内容",
+      "starter_url": "https://www.figma.com/design/iE1wnMzMI1TBF47oH9ivF7",
+      "brief": "tasks/task-074.md",
+      "brief_sha256": "318c2f122e252fea45e10dc7ca5ae70be8ee6729acd1d7b7dbcf7c3e03fe5baf",
+      "expected_screens": 5,
+      "required_frames": [
+        "04_Matches",
+        "05_Overview",
+        "06_Stats",
+        "07_Playing_XI",
+        "08_Video"
+      ],
+      "screens": [
+        {
+          "name": "04_Matches",
+          "goal": "Browse the fixtures and pick a match.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Overview",
+          "goal": "Read one match at a glance.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "06_Stats",
+          "goal": "Read the box score.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "07_Playing_XI",
+          "goal": "Read the line-up.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Video",
+          "goal": "Watch the match videos.",
+          "type": "内容阅读与播放"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 147
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 14
+        }
+      ]
+    },
+    {
+      "id": "task-075",
+      "title": "Spare",
+      "platform": "Phone",
+      "category": "金融理财",
+      "subcategory": "移动钱包与转账",
+      "starter_url": "https://www.figma.com/design/JddunenFxclHEonvrjGeV4",
+      "brief": "tasks/task-075.md",
+      "brief_sha256": "9ed9d3f14f26be61938acaa86bbb29e55405227d2c0bab1fa084b8b00b6d30a4",
+      "expected_screens": 6,
+      "required_frames": [
+        "01_Home",
+        "02_Wallet",
+        "03_Transfer",
+        "04_Send",
+        "05_Messages",
+        "06_Success"
+      ],
+      "screens": [
+        {
+          "name": "01_Home",
+          "goal": "Show the balance and this week’s money in and out.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "02_Wallet",
+          "goal": "Browse the spare cards and the full transaction history.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "03_Transfer",
+          "goal": "Enter an amount and send it to a recipient.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "04_Send",
+          "goal": "Pick who to send money to.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "05_Messages",
+          "goal": "Show the empty inbox and offer to start a message.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "06_Success",
+          "goal": "Confirm the transfer in a receipt sheet.",
+          "type": "交易与预约"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 173
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 11
+        }
+      ]
+    },
+    {
+      "id": "task-076",
+      "title": "Touchline",
+      "platform": "Phone",
+      "category": "内容与教育",
+      "subcategory": "体育新闻与资讯",
+      "starter_url": "https://www.figma.com/design/Y2r0h3zbCl15nOViaXIJux",
+      "brief": "tasks/task-076.md",
+      "brief_sha256": "932dcb0b11aed4c3244fff2bf35627830fefb732c9158dc0608af4006b5deb5d",
+      "expected_screens": 2,
+      "required_frames": [
+        "04_Feed",
+        "05_Story"
+      ],
+      "screens": [
+        {
+          "name": "04_Feed",
+          "goal": "Read the stories of the day and filter them.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Story",
+          "goal": "Read one story in full.",
+          "type": "内容阅读与播放"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 103
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 14
+        }
+      ]
+    },
+    {
+      "id": "task-077",
+      "title": "VogueAI",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "AI 衣橱管理与穿搭规划",
+      "starter_url": "https://www.figma.com/design/tGee4IVbYPWzKLncmtz9WT",
+      "brief": "tasks/task-077.md",
+      "brief_sha256": "54066f672c11045e667776d2897655241520674e7e859184e70db4b2319e5f28",
+      "expected_screens": 21,
+      "required_frames": [
+        "01_Splash",
+        "02_Style_Preferences",
+        "03_Usage_Context",
+        "04_Access_Permissions",
+        "05_Home",
+        "06_Outfit_Detail",
+        "07_Outfit_Alternatives",
+        "08_Wardrobe",
+        "09_Tops",
+        "10_Scan_Item",
+        "11_Item_Detail",
+        "12_Saved_Outfits",
+        "13_Weekly_Planner",
+        "14_Weather_Forecast",
+        "15_Hidden_Gems",
+        "16_Missing_Pieces",
+        "17_Notifications",
+        "18_Style_Evolution",
+        "19_Settings",
+        "20_Help_and_Tips",
+        "21_Empty_Wardrobe"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Recognize the brand while the app starts.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Style_Preferences",
+          "goal": "Tell VogueAI which clothing styles suit you.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "03_Usage_Context",
+          "goal": "Tell VogueAI where you spend your time.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "04_Access_Permissions",
+          "goal": "Understand why access is requested and choose whether to continue.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Home",
+          "goal": "See today’s outfit, check wardrobe usage and reach common actions.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "06_Outfit_Detail",
+          "goal": "Understand the suggested outfit and its color match.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "07_Outfit_Alternatives",
+          "goal": "Compare three alternatives for the same weather.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "08_Wardrobe",
+          "goal": "Find clothes in the wardrobe.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "09_Tops",
+          "goal": "Browse tops and find a piece to use or add.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "10_Scan_Item",
+          "goal": "Scan an item and review the detected details.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "11_Item_Detail",
+          "goal": "Review an item’s usage and a suggested pairing.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "12_Saved_Outfits",
+          "goal": "Find a previously saved outfit.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "13_Weekly_Planner",
+          "goal": "See what is planned for the week and which days are open.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "14_Weather_Forecast",
+          "goal": "Find clothing suitable for rain in a separate weather example.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "15_Hidden_Gems",
+          "goal": "Rediscover pieces that have not been worn in over a month.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "16_Missing_Pieces",
+          "goal": "Identify additions that expand the wardrobe’s outfit options.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "17_Notifications",
+          "goal": "Understand and adjust which reminders are enabled.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "18_Style_Evolution",
+          "goal": "Review how personal style has changed over six months.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "19_Settings",
+          "goal": "Find account, personalization and notification settings.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "20_Help_and_Tips",
+          "goal": "Find practical tips and common questions about the wardrobe.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "21_Empty_Wardrobe",
+          "goal": "Understand the empty wardrobe and start the first scan.",
+          "type": "浏览与检索"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 166
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 6
+        }
+      ]
+    },
+    {
+      "id": "task-078",
+      "title": "VCLIP",
+      "platform": "Phone",
+      "category": "效率与工具",
+      "subcategory": "手机视频剪辑",
+      "starter_url": "https://www.figma.com/design/vmLSWlrPUF2evLn8N1uMIQ",
+      "brief": "tasks/task-078.md",
+      "brief_sha256": "2874dd9ebc7a1c22e98920bd9e2e27dd43cf3732c050d2ba89c96d4fad37b555",
+      "expected_screens": 8,
+      "required_frames": [
+        "01_Sign_In",
+        "02_Go_Pro",
+        "03_Media",
+        "04_Templates",
+        "05_Timeline",
+        "06_Alignment",
+        "07_Music",
+        "08_Filters"
+      ],
+      "screens": [
+        {
+          "name": "01_Sign_In",
+          "goal": "Offer the free-access sign-in choices.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "02_Go_Pro",
+          "goal": "Present the upgrade screen from the Free set.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "03_Media",
+          "goal": "Choose a source for the project.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "04_Templates",
+          "goal": "Browse the template cards and enter the editor.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "05_Timeline",
+          "goal": "Review the sample composition and open an editing tool.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "06_Alignment",
+          "goal": "Adjust the selected text while the project stays visible.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "07_Music",
+          "goal": "Browse music with Sunday already playing.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "08_Filters",
+          "goal": "Choose a filter with the clip and filmstrip still visible.",
+          "type": "专用创作与工具"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here",
+          "text_blocks": 87
+        },
+        {
+          "name": "01 · Foundations",
+          "text_blocks": 3
+        }
+      ]
+    },
+    {
+      "id": "task-079",
+      "title": "Silent Moon",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "冥想课程与助眠音频",
+      "starter_url": "https://www.figma.com/design/BGJSdmu4RW0pzlKxXl7lDi",
+      "brief": "tasks/task-079.md",
+      "brief_sha256": "0a755c89ddd5effdd553250b885318a8762551ce51906529c9fa4264ef01af1c",
+      "expected_screens": 15,
+      "required_frames": [
+        "01_Welcome",
+        "02_Sign_Up",
+        "03_Sign_In",
+        "04_Personal_Welcome",
+        "05_Choose_Topic",
+        "06_Reminders",
+        "07_Home",
+        "08_Meditate",
+        "09_Course",
+        "10_Meditation_Player",
+        "11_Sleep_Welcome",
+        "12_Sleep_Stories",
+        "13_Sleep_Music",
+        "14_Sleep_Detail",
+        "15_Sleep_Player"
+      ],
+      "screens": [
+        {
+          "name": "01_Welcome",
+          "goal": "Introduce Silent Moon and choose an account path.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Sign_Up",
+          "goal": "Create a Silent Moon account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Sign_In",
+          "goal": "Sign into an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Personal_Welcome",
+          "goal": "Welcome Afsar after signup.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "05_Choose_Topic",
+          "goal": "Choose a topic for personalized practice.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_Reminders",
+          "goal": "Set a meditation schedule or skip.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "07_Home",
+          "goal": "Start a recommended practice from home.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "08_Meditate",
+          "goal": "Browse meditation by topic.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "09_Course",
+          "goal": "Choose narrator and session for a course.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "10_Meditation_Player",
+          "goal": "Play Focus Attention.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "11_Sleep_Welcome",
+          "goal": "Introduce the sleep area.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "12_Sleep_Stories",
+          "goal": "Browse sleep stories and audio.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "13_Sleep_Music",
+          "goal": "Browse the sleep-music catalog.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "14_Sleep_Detail",
+          "goal": "Review Night Island and related tracks.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "15_Sleep_Player",
+          "goal": "Play the Night Island sleep track.",
+          "type": "内容阅读与播放"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here",
+          "text_blocks": 131
+        },
+        {
+          "name": "01 · Foundations",
+          "text_blocks": 4
+        }
+      ]
+    },
+    {
+      "id": "task-080",
+      "title": "Medical Store",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "药品与健康用品电商",
+      "starter_url": "https://www.figma.com/design/KWDzBYmWZm3Ff2fy6Meuku",
+      "brief": "tasks/task-080.md",
+      "brief_sha256": "8db1968446eb4edc0dddaf0943a5778a4e971df1f2b0e3570ff46460885c8d5e",
+      "expected_screens": 15,
+      "required_frames": [
+        "01_Splash",
+        "02_Walkthrough",
+        "03_Phone_Login",
+        "04_Verify_Code",
+        "05_Phone_Verified",
+        "06_Home",
+        "07_Diabetes_Care",
+        "08_Product_Detail",
+        "09_Cart",
+        "10_Checkout",
+        "11_Order_Success",
+        "12_Notifications",
+        "13_Profile",
+        "14_Empty_Cart",
+        "15_Offline"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Recognize the store on launch.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Walkthrough",
+          "goal": "Understand what the store offers.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Phone_Login",
+          "goal": "Enter a phone number to sign in or register.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Verify_Code",
+          "goal": "Confirm the phone number using a six-digit code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Phone_Verified",
+          "goal": "Recognize that phone verification succeeded.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "06_Home",
+          "goal": "Browse offers and find a product category.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "07_Diabetes_Care",
+          "goal": "Compare the sample products within Diabetes Care.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Product_Detail",
+          "goal": "Check package choices and add a sweetener to the cart.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "09_Cart",
+          "goal": "Review two items and check the payable total.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "10_Checkout",
+          "goal": "Confirm the delivery address and payment method.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "11_Order_Success",
+          "goal": "Confirm the order and identify the invoice.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "12_Notifications",
+          "goal": "Review and clear store updates.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "13_Profile",
+          "goal": "Find the account and order services.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "14_Empty_Cart",
+          "goal": "Recognize that the cart has no items.",
+          "type": "交易与预约"
+        },
+        {
+          "name": "15_Offline",
+          "goal": "Understand why the app cannot load and retry.",
+          "type": "首页与综合工作台"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here",
+          "text_blocks": 117
+        },
+        {
+          "name": "01 · Foundations",
+          "text_blocks": 4
+        }
+      ]
+    },
+    {
+      "id": "task-081",
+      "title": "Careerplace",
+      "platform": "Phone",
+      "category": "内容与教育",
+      "subcategory": "职业学习与求职",
+      "starter_url": "https://www.figma.com/design/7qpr77Mlr1OdYeOsxD3mpq",
+      "brief": "tasks/task-081.md",
+      "brief_sha256": "662ae8afb494195973b934aa73c3ddcb2b524193a18c97b38f839513e7c56682",
+      "expected_screens": 13,
+      "required_frames": [
+        "00_Splash",
+        "01_Welcome",
+        "02_Create_Account",
+        "02B_Sign_In",
+        "03_Home",
+        "03B_Notifications",
+        "04_Learning_Calendar",
+        "05_Lesson_Detail",
+        "06_Search",
+        "07_Career",
+        "08_Favorites",
+        "09_Profile",
+        "10_Profile_Settings"
+      ],
+      "screens": [
+        {
+          "name": "00_Splash",
+          "goal": "Recognize Careerplace at launch.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "01_Welcome",
+          "goal": "Understand the app’s purpose and begin account creation.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Create_Account",
+          "goal": "Review the account details and enter the app.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "02B_Sign_In",
+          "goal": "Enter the app as a returning learner.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Home",
+          "goal": "Browse courses and reach the learning schedule.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "03B_Notifications",
+          "goal": "Review learning reminders, messages and awards.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "04_Learning_Calendar",
+          "goal": "See the selected day’s online work and open the first lesson.",
+          "type": "空间与时间操作"
+        },
+        {
+          "name": "05_Lesson_Detail",
+          "goal": "Review the Interface Design lesson and locate the homework entry.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "06_Search",
+          "goal": "Find subjects and reach available category entries.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "07_Career",
+          "goal": "Browse jobs and find saved openings.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Favorites",
+          "goal": "Review saved items across jobs and learning.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "09_Profile",
+          "goal": "Check profile activity and locate account settings.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "10_Profile_Settings",
+          "goal": "Locate account management and support.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here 设计任务",
+          "text_blocks": 113
+        },
+        {
+          "name": "01 · Foundations 视觉规范",
+          "text_blocks": 7
+        }
+      ]
+    },
+    {
+      "id": "task-082",
+      "title": "Dating",
+      "platform": "Phone",
+      "category": "社交与娱乐",
+      "subcategory": "交友匹配与聊天",
+      "starter_url": "https://www.figma.com/design/Bm2aUUdn3Mp4LwhKUHrGis",
+      "brief": "tasks/task-082.md",
+      "brief_sha256": "b9686712d579bb8b4eb4d147a4d1cf912d4cac4627f18dad02e062eba59e35a6",
+      "expected_screens": 21,
+      "required_frames": [
+        "01_Onboarding",
+        "02_Sign_Up",
+        "03_Phone",
+        "04_Verification",
+        "05_Profile_Details",
+        "06_Birthday",
+        "07_Identity",
+        "08_Interests",
+        "09_Contacts",
+        "10_Push_Notifications",
+        "11_Discover",
+        "12_Messages",
+        "13_Matches",
+        "14_Story",
+        "15_Grace_Chat",
+        "16_Swipe_Right",
+        "17_Swipe_Left",
+        "18_Mutual_Match",
+        "19_Jessica_Profile",
+        "20_Gallery",
+        "21_Filters"
+      ],
+      "screens": [
+        {
+          "name": "01_Onboarding",
+          "goal": "Understand the introduction and start an account.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Sign_Up",
+          "goal": "Choose a sign-up method.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Phone",
+          "goal": "Enter a number to receive a verification code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Verification",
+          "goal": "Verify the number with a one-time code.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Profile_Details",
+          "goal": "Add the basic information for your profile.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_Birthday",
+          "goal": "Choose and save a birth date.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "07_Identity",
+          "goal": "Choose how to identify yourself.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "08_Interests",
+          "goal": "Pick interests to show other people.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "09_Contacts",
+          "goal": "Decide whether to look for friends from contacts.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "10_Push_Notifications",
+          "goal": "Choose whether to receive match and message alerts.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "11_Discover",
+          "goal": "Browse nearby people and express interest.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "12_Messages",
+          "goal": "Find a conversation or check recent activity.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "13_Matches",
+          "goal": "Review likes and matches by day.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "14_Story",
+          "goal": "View Annabelle’s story and reply.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "15_Grace_Chat",
+          "goal": "Read and reply to an existing conversation.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "16_Swipe_Right",
+          "goal": "Show the result of liking the next profile.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "17_Swipe_Left",
+          "goal": "Show the result of passing on a profile.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "18_Mutual_Match",
+          "goal": "Celebrate a mutual match and choose what to do next.",
+          "type": "沟通与消息"
+        },
+        {
+          "name": "19_Jessica_Profile",
+          "goal": "Learn more about Jessica and inspect her photos.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "20_Gallery",
+          "goal": "Inspect a profile photo at full size.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "21_Filters",
+          "goal": "Set discovery preferences.",
+          "type": "浏览与检索"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here",
+          "text_blocks": 153
+        },
+        {
+          "name": "01 · Foundations",
+          "text_blocks": 5
+        }
+      ]
+    },
+    {
+      "id": "task-083",
+      "title": "Free Bunny",
+      "platform": "Phone",
+      "category": "电商与餐饮",
+      "subcategory": "环保与零残忍购物指南",
+      "starter_url": "https://www.figma.com/design/CM88DcqOgIUvQWe4H5Redg",
+      "brief": "tasks/task-083.md",
+      "brief_sha256": "8a2bd1e52b952905bbab12fc96af0ca4db40e40a5e6d927e34cb66c7ab9754d0",
+      "expected_screens": 20,
+      "required_frames": [
+        "01_Start",
+        "02_Login",
+        "03_Sign_Up",
+        "04_Diet",
+        "05_Shopping_Preferences",
+        "06_Home",
+        "07_Scan",
+        "08_Categories",
+        "09_Brands",
+        "10_Brand_Profile",
+        "11_Makeup",
+        "12_Friends",
+        "13_Articles",
+        "14_Stats",
+        "15_Profile",
+        "16_Search",
+        "17_Product_Positive",
+        "18_Product_Alternative",
+        "19_Nearby_Stores",
+        "20_Notifications"
+      ],
+      "screens": [
+        {
+          "name": "01_Start",
+          "goal": "Understand the app and pick an account path.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Login",
+          "goal": "Return to an existing account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "03_Sign_Up",
+          "goal": "Create an account and accept the terms.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Diet",
+          "goal": "Choose one dietary preference.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "05_Shopping_Preferences",
+          "goal": "Choose the kinds of products you buy.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "06_Home",
+          "goal": "Start shopping research or scanning.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "07_Scan",
+          "goal": "Scan a product to identify its ingredients.",
+          "type": "专用创作与工具"
+        },
+        {
+          "name": "08_Categories",
+          "goal": "Choose how to browse the catalogue.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "09_Brands",
+          "goal": "Browse brands alphabetically.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "10_Brand_Profile",
+          "goal": "Understand a brand’s sample assessment.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "11_Makeup",
+          "goal": "Browse makeup with brand and product names.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "12_Friends",
+          "goal": "See friends’ latest shopping activity.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "13_Articles",
+          "goal": "Browse ethical-shopping reading and updates.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "14_Stats",
+          "goal": "Check shopping progress and points.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "15_Profile",
+          "goal": "Review your profile and find account options.",
+          "type": "信息录入与配置"
+        },
+        {
+          "name": "16_Search",
+          "goal": "Find primers by name and brand.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "17_Product_Positive",
+          "goal": "Decide whether the featured primer fits your preferences.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "18_Product_Alternative",
+          "goal": "Recognize a product that fails the sample assessment.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "19_Nearby_Stores",
+          "goal": "Find a shop that carries the featured primer.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "20_Notifications",
+          "goal": "Review offers and a new follower.",
+          "type": "沟通与消息"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here",
+          "text_blocks": 142
+        },
+        {
+          "name": "01 · Foundations",
+          "text_blocks": 5
+        }
+      ]
+    },
+    {
+      "id": "task-084",
+      "title": "Medic",
+      "platform": "Phone",
+      "category": "健康与生活",
+      "subcategory": "冥想与身心健康",
+      "starter_url": "https://www.figma.com/design/mjwsyLtRQxWaA47cgLUWjX",
+      "brief": "tasks/task-084.md",
+      "brief_sha256": "7188c723706f00dbfbeaf7562518e318d4bb2de60714f86b71c67c001cd79196",
+      "expected_screens": 11,
+      "required_frames": [
+        "01_Splash",
+        "02_Welcome",
+        "03_Sign_Up",
+        "04_Sign_In",
+        "05_Home",
+        "06_Sleep",
+        "07_Tools",
+        "08_Meditation",
+        "09_Sounds",
+        "10_Sound_Player",
+        "11_Profile"
+      ],
+      "screens": [
+        {
+          "name": "01_Splash",
+          "goal": "Recognize Medic while it starts.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "02_Welcome",
+          "goal": "Choose how to enter Medic.",
+          "type": "启动与引导"
+        },
+        {
+          "name": "03_Sign_Up",
+          "goal": "Create a Medic account.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "04_Sign_In",
+          "goal": "Return to your exercises and saved music.",
+          "type": "身份认证与权限"
+        },
+        {
+          "name": "05_Home",
+          "goal": "Check in and find something to watch.",
+          "type": "首页与综合工作台"
+        },
+        {
+          "name": "06_Sleep",
+          "goal": "Review the latest sleep session and its trend.",
+          "type": "数据分析与记录"
+        },
+        {
+          "name": "07_Tools",
+          "goal": "Find a tool for a specific wellbeing goal.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "08_Meditation",
+          "goal": "Find a guided introductory meditation.",
+          "type": "对象详情与比较"
+        },
+        {
+          "name": "09_Sounds",
+          "goal": "Discover relaxing audio and choose a track.",
+          "type": "浏览与检索"
+        },
+        {
+          "name": "10_Sound_Player",
+          "goal": "Control playback of Painting Forest.",
+          "type": "内容阅读与播放"
+        },
+        {
+          "name": "11_Profile",
+          "goal": "Check activity and manage your account.",
+          "type": "信息录入与配置"
+        }
+      ],
+      "captured_pages": [
+        {
+          "name": "00 · Start Here",
+          "text_blocks": 84
+        },
+        {
+          "name": "01 · Foundations",
+          "text_blocks": 7
+        }
+      ]
+    }
+  ]
+}

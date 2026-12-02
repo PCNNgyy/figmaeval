@@ -2,14 +2,16 @@
 
 Code for **FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design**. The release implements the paper's core native Figma inference and rubric-judging workflow under `figmaeval-cvpr2027/v1`, and provides a configurable Arena framework for blinded human comparisons.
 
-**This benchmark directory is framework-only. No benchmark task files, design outputs, screenshots, trajectories, reviewer identities, ballots, scores, credentials, production account settings or internal server paths are distributed.** Examples and tests use placeholders or synthetic fixtures. Demo PNGs are generated locally when requested; no generated demo assets are committed.
+**The complete task set is now included:** [84 full design briefs, 783 required screens, and read-only Figma starter references](dataset/README.md), with a [machine-readable index](dataset/tasks.json). See [evaluation evidence and layer verification](docs/evaluation.md) for naming, hierarchy, visual layout and Auto Layout coverage.
+
+Task briefs and captured Foundations text are published; native component/media assets remain in the linked Figma starters under their original terms. Design outputs, trajectories, reviewer identities, ballots, per-run scores, credentials and production account settings remain private. Runnable configuration examples and tests use placeholders or synthetic fixtures.
 
 ## Alignment with the paper
 
 | Paper requirement | Implementation and use |
 |---|---|
 | Constrained specifications, open design solutions | Read the brief, branding, components and media; independently design native editable Figma screens. Original reference layouts are withheld. |
-| 84 tasks, 783 required screens, eleven generation models | `scope: full` validates the complete 924-artifact matrix; `scope: subset` is explicitly partial. Actual task resources are separate private inputs. |
+| 84 tasks, 783 required screens, eleven generation models | `scope: full` validates the complete 924-artifact matrix; `scope: subset` is explicitly partial. Full briefs and screen inventory are in `dataset/`; native assets are referenced through the linked Figma starters. |
 | One Claude Code agent harness | `scripts/claude_code_harness.py` runs every generation model through the same CLI/tool loop; no direct SGLang loop is used by this entry point. |
 | Four Figma MCP tools | Only `whoami`, `get_metadata`, `get_screenshot` and `use_figma`; iterative screenshots and repairs remain enabled. |
 | 22 criteria, six dimensions, 53 points | Frozen `fixed_v4` definitions; the judge sees every product screen and its matching Figma layer summary. |
@@ -69,7 +71,7 @@ Claude Code owns every model/tool loop. The harness schedules isolated CLI proce
 
 Configure `paper_model`, `cli_model`, the Anthropic-compatible `base_url`, `api_key_env`, and `returned_model_prefixes` per route. Optional `route_model` starts a loopback routing proxy; it does not translate OpenAI Responses into Anthropic messages. Configured and returned model labels are recorded for each invocation.
 
-`scope: subset` is for local smoke tests or explicitly scoped comparisons. `scope: full` requires 84 tasks, 783 required screens and all eleven generation models, yielding 924 task/model jobs. The dataset itself is not included.
+`scope: subset` is for local smoke tests or explicitly scoped comparisons. `scope: full` requires 84 tasks, 783 required screens and all eleven generation models, yielding 924 task/model jobs. The task set is included in `dataset/`; assign a separate writable copy of each linked source starter for execution.
 
 ## Three-judge scoring
 
@@ -136,7 +138,7 @@ npm run arena -- --directory private/arena-round \
 
 The bridge verifies the batch's frozen configuration, rubric, seeded repetitions, successful image reads and exact screenshot hashes. Incomplete judge blocks remain absent. It writes only to the specified local private directory and does not publish data.
 
-## Framework-only publication
+## Publication checks
 
 ```bash
 npm run release:check:working
@@ -144,4 +146,4 @@ npm run release:check
 python scripts/check-release.py --tree HEAD --history
 ```
 
-The release check allows framework text, documented placeholder examples and the rubric; it rejects runtime manifests, binary media, datasets, archives, credentials and detected private identifiers. The active GitHub Actions workflow runs this check plus offline Node/Python tests. It does not upload runtime artifacts.
+The release check allows framework text, documented placeholder examples, the rubric and the reviewed task release. Task bytes are pinned by the manifest and its checksum in `scripts/check-release.py`; only that exact reviewed corpus can contain starter references and original task-copy email strings. Credentials, internal paths, runtime manifests, binary media, archives and unreviewed datasets remain rejected. The active GitHub Actions workflow runs this check plus offline Node/Python tests. It does not upload runtime artifacts.

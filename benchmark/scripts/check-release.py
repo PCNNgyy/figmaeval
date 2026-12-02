@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import ipaddress
+import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import re
@@ -13,6 +14,7 @@ CODE_EXTENSIONS = {'server': {'.mjs', '.py'}, 'scripts': {'.mjs', '.py'},
                    'arena': {'.html', '.js', '.css'}, 'tests': {'.mjs', '.py'}}
 EXAMPLES = {'inference.example.json', 'judges.example.json', 'layer-summary.example.json',
             'task-query.txt', 'ci-workflow.example.yml'}
+REVIEWED_TASK_MANIFEST_SHA256 = '83ec88b0b0cd9351a082fcb10311da5e8782a62e948332a53c9086de44abc7b2'
 MAX_FILE_BYTES = 1024 * 1024
 PATTERNS = {
     'credential': re.compile(r'(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-(?:ant-|proj-)?[A-Za-z0-9_-]{20,}|(?:AKIA|ASIA)[A-Z0-9]{16})'),
@@ -30,7 +32,9 @@ def allowed_path(name):
     parts = path.parts
     if path.is_absolute() or '..' in parts:
         return False
-    if name in ROOT_FILES or name == 'benchmarks/rubrics/fixed-v4.json':
+    if name in ROOT_FILES or name in {'benchmarks/rubrics/fixed-v4.json', 'dataset/tasks.json', 'dataset/README.md'}:
+        return True
+    if len(parts) == 3 and parts[:2] == ('dataset', 'tasks') and re.fullmatch(r'task-0(?:0[1-9]|[1-7][0-9]|8[0-4])\.md', parts[2]):
         return True
     if len(parts) == 2 and parts[0] == 'examples' and parts[1] in EXAMPLES:
         return True
@@ -43,7 +47,7 @@ def allowed_path(name):
     return False
 
 
-def scan_content(data):
+def scan_content(data, reviewed_task=False):
     if len(data) > MAX_FILE_BYTES:
         return [{'kind': 'oversized-file', 'line': None}]
     try:
@@ -60,11 +64,11 @@ def scan_content(data):
     for kind, pattern in PATTERNS.items():
         for match in pattern.finditer(text):
             record(kind, match.start())
-    for match in EMAIL.finditer(text):
+    for match in ([] if reviewed_task else EMAIL.finditer(text)):
         domain = match[1].lower()
         if not (domain.endswith(('.invalid', '.test', '.example')) or domain in {'example.com', 'example.org', 'example.net'}):
             record('non-placeholder-email', match.start())
-    for match in FIGMA.finditer(text):
+    for match in ([] if reviewed_task else FIGMA.finditer(text)):
         if not match[1].lower().startswith(('demo', 'synthetic', 'replace', 'sourcestarter', 'assignedcopy')):
             record('non-placeholder-figma-file', match.start())
     for match in IPV4.finditer(text):
@@ -101,16 +105,34 @@ def entries(tree=None, working_tree=False):
         yield name.decode('utf-8'), mode, git('cat-file', 'blob', oid) if mode != '160000' else b'\0'
 
 
+def reviewed_task_files(files):
+    data = files.get('dataset/tasks.json', b'')
+    if hashlib.sha256(data).hexdigest() != REVIEWED_TASK_MANIFEST_SHA256:
+        return set()
+    manifest = json.loads(data)
+    trusted = {'dataset/tasks.json'}
+    for task in manifest['tasks']:
+        name = 'dataset/' + task['brief']
+        if hashlib.sha256(files.get(name, b'')).hexdigest() != task['brief_sha256']:
+            return set()
+        trusted.add(name)
+    return trusted
+
+
 def audit(tree=None, working_tree=False):
     problems = []
     count = 0
-    for name, mode, data in entries(tree, working_tree):
+    collected = list(entries(tree, working_tree))
+    trusted = reviewed_task_files({name: data for name, mode, data in collected})
+    for name, mode, data in collected:
         count += 1
         if not allowed_path(name):
             problems.append({'file': name, 'kind': 'not-framework-source', 'line': None})
         if mode not in {'100644', '100755'}:
             problems.append({'file': name, 'kind': 'symlink-or-submodule', 'line': None})
-        problems.extend({'file': name, **problem} for problem in scan_content(data))
+        if (name == 'dataset/tasks.json' or name.startswith('dataset/tasks/')) and name not in trusted:
+            problems.append({'file': name, 'kind': 'unreviewed-task-content', 'line': None})
+        problems.extend({'file': name, **problem} for problem in scan_content(data, name in trusted))
     return {'target': tree or ('working-tree' if working_tree else 'index'), 'files': count, 'problems': problems}
 
 
@@ -125,7 +147,7 @@ def main():
     if args.history:
         for commit in git('rev-list', '--all').decode().splitlines():
             reports.append(audit(commit))
-    print(json.dumps({'framework_only': not any(r['problems'] for r in reports), 'reports': reports}, indent=2))
+    print(json.dumps({'release_safe': not any(r['problems'] for r in reports), 'reports': reports}, indent=2))
     if any(r['problems'] for r in reports):
         raise SystemExit(1)
 
