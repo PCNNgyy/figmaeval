@@ -2,6 +2,33 @@
 
 The website uses Astro 7, TypeScript and static GitHub Pages output. The project base is `/figmaeval/`; internal routes and assets must use `import.meta.env.BASE_URL`.
 
+## Local Development
+
+Requires **Node.js 22.23.4** or later.
+
+Install dependencies and start the local development server:
+
+```sh
+npm ci
+npm run dev
+```
+
+Local development is served at `http://localhost:4321/figmaeval/`.
+
+Build and preview the production static site:
+
+```sh
+npm run build
+npm run preview
+```
+
+Run TypeScript and Astro checks without emitting build artifacts:
+
+```sh
+npm run check
+```
+
+
 ## Pages
 
 - `/`: research narrative, actual outputs, findings, preview tables and selected tasks.
@@ -47,3 +74,50 @@ npm run preview -- --port 4362
 Check all six main pages and a task detail at desktop and mobile widths. Verify search/filter URL persistence, ranking order, comparison controls, modal keyboard focus, replay, direct nested-route access, downloads and legacy hash redirects. Do not claim full WCAG certification from a smoke check.
 
 The Pages deployment workflow remains main-only. `.github/workflows/website-review.yml` builds PRs and redesign branches and provides a static artifact for review, without publishing them. Obtain approval before merging this redesign into main, as requested in the redesign brief.
+
+## GitHub Pages Deployment
+
+The GitHub Actions workflow [`.github/workflows/astro.yml`](../.github/workflows/astro.yml) builds the website at the repository root and deploys its static output on pushes to `main`.
+
+1. In the target repository, set **Settings → Pages → Source** to **GitHub Actions**.
+2. For manual builds targeting a custom origin or base path, set `SITE_URL` and `BASE_PATH`:
+
+```sh
+SITE_URL=https://pcnngyy.github.io BASE_PATH=/figmaeval/ npm run build
+```
+
+The live project website is published at `https://pcnngyy.github.io/figmaeval/`. The generated `dist/` directory can also be served by any static file host. This repository contains no Sites hosting identity or account configuration.
+
+---
+
+## 简体中文说明
+
+新版官网以研究定位和真实 Agent 设计成果为首页主线；排行榜、题库、设计画廊、评测方法和文档分别使用独立页面。84 道题的详情链接与旧首页锚点继续兼容，保留原生下载、公开只读 Figma 链接、模型比较和 Foodgo 回放。
+
+### 本地开发与构建
+
+需要 Node.js 22.23.4 或更新版本，在仓库根目录运行：
+
+```sh
+npm ci
+npm run dev
+npm run check
+npm run build
+npm run preview
+```
+
+本地地址为 `http://localhost:4321/figmaeval/`。构建会先从共享分数记录生成 CSV，再输出静态网站。
+
+### 内容维护
+
+项目元数据、模型分数、示例和观察步骤位于 `src/data/paper.ts`；公开论文版本、统计、引用和已核实的任务关联位于 `src/data/research.ts`。作者与机构采用已确认的 arXiv v1。原始任务说明由 `benchmark/dataset/` 提供，下载和权限状态由 `public/dataset/` 维护。网站不包含评审者、投票、凭证或私有运行日志；原生 `.fig` 通过 GitHub Release 分发。
+
+### 部署
+
+将 Settings → Pages → Source 设为 GitHub Actions。`.github/workflows/astro.yml` 仅在主分支部署；审阅分支只生成构建产物，不替换主站。手动构建时运行：
+
+```sh
+SITE_URL=https://pcnngyy.github.io BASE_PATH=/figmaeval/ npm run build
+```
+
+静态输出位于 `dist/`，也可用于其他静态托管。本仓库不包含 Sites 托管身份或账号配置。
