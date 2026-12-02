@@ -11,7 +11,7 @@ if(mode==='inference') {
 } else if(mode==='judge') {
   const def=getScaleMethod('fixed_v4');
   let prompt=buildFixed20Prompt(def.prompt_template,{query:input.query,
-    imageBlock:input.images.map((p,i)=>`第 ${i+1} 屏：${p}`).join('\n'),
+    imageBlock:input.images.map((p,i)=>`Screen ${i+1}: ${p}`).join('\n'),
     layerSummary:input.layer_summary,questions:def.questions,layerLabel:def.layer_label,layerHints:def.layer_hints});
   if(input.gate_policy!=='required')throw Error('The paper rubric supplement requires G0');
   console.log(JSON.stringify({prompt:'Use Read to open EVERY image listed below before scoring. Text summaries are not substitutes for reading images.\n'+prompt}));

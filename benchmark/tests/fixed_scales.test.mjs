@@ -3,7 +3,7 @@ import test from "node:test";
 import crypto from "node:crypto";
 
 import {
-  DEFAULT_FIXED20_PROMPT, FIXED20_QUESTIONS, LAYER_ONLY_KEYS, REQUIRED_FIXED20_BLANKS,
+  DEFAULT_FIXED20_PROMPT, FIXED20_QUESTIONS, LAYER_ONLY_KEYS, missingFixed20Blanks,
   buildDefaultScalePrompt, buildFixed20Prompt, fixed20Total, mergeHumanValues,
   normalizeFixed20Config, parseFixed20Result, renderLayerBlock, renderQuestionBlock, summarizeLayerTree
 } from "../server/fixed20_scale.mjs";
@@ -20,7 +20,7 @@ test("注册表：键唯一、满分 = 各题满分之和、默认模板占位�
     assert.equal(new Set(keys).size, keys.length, `${def.key} 题号重复`);
     assert.ok(!keys.includes(def.gate.key), `${def.key} 把 G0 混进了计分题`);
     assert.equal(def.max, def.questions.reduce((sum, question) => sum + (question.max ?? 2), 0));
-    for (const blank of REQUIRED_FIXED20_BLANKS) assert.ok(def.prompt_template.includes(blank), `${def.key} 缺 ${blank}`);
+    assert.deepEqual(missingFixed20Blanks(def.prompt_template), [], `${def.key} placeholders`);
     assert.ok(Object.isFrozen(def));
   }
   assert.equal(DEFAULT_SCALE_METHOD, "fixed_v4");
@@ -177,8 +177,8 @@ test("fixed_v4：22 题 53 分、稳定版、B/D 为 0-3、两大维度各 11 �
   const maxOf = Object.fromEntries(def.questions.map((question) => [question.key, question.max ?? 2]));
   for (const key of ["B1", "B2", "B3", "B4", "B5", "D1", "D2", "D3", "D4"]) assert.equal(maxOf[key], 3, `${key} 应为 0-3`);
   for (const key of ["A1", "A2", "A3", "A4", "G1", "G2", "E1", "E2", "F1", "F2", "F3", "F4", "F5"]) assert.equal(maxOf[key], 2, `${key} 应为 0-2`);
-  assert.equal(def.questions.filter((question) => question.perspective === "可用易用").length, 11);
-  assert.equal(def.questions.filter((question) => question.perspective === "美学").length, 11);
+  assert.equal(def.questions.filter((question) => question.perspective === "Usability and Ease of Use").length, 11);
+  assert.equal(def.questions.filter((question) => question.perspective === "Aesthetics").length, 11);
   for (const question of def.questions) {
     const levels = Object.keys(question.standards).map(Number).sort((a, b) => a - b);
     assert.deepEqual(levels, question.max === 3 ? [0, 1, 2, 3] : [0, 1, 2], `${question.key} 的档位标准不全`);
@@ -187,15 +187,15 @@ test("fixed_v4：22 题 53 分、稳定版、B/D 为 0-3、两大维度各 11 �
   const full = Object.fromEntries(def.questions.map((question) => [question.key, 3]));
   assert.equal(fixed20Total(full, true, def.questions), 53, "全给 3 也只能拿 53（0-2 题被夹到 2）");
 
-  assert.match(def.gate.text, /大面积重叠/);
-  assert.match(def.prompt_template, /大面积重叠/, "v4 的 G0 门槛原文要进提示词");
-  assert.match(def.prompt_template, /分档打分/);
-  assert.match(def.prompt_template, /标了「（0-3 分）」的题可给 0、1、2、3/);
-  assert.match(def.prompt_template, /按影响评分，不机械数缺陷/);
-  assert.match(def.prompt_template, /C1、C2 是旧版题号/);
-  const block = renderQuestionBlock(def.questions);
-  assert.match(block, /B1 ｜ 信息组织：[^\n]*（0-3 分）/);
-  assert.match(block, /\n {4}3 = 分组符合内容关系/);
-  assert.ok(!/A1 ｜[^\n]*（0-3 分）/.test(block), "0-2 题不标分值范围");
+  assert.match(def.gate.text, /widespread overlap/);
+  assert.ok(def.prompt_template.includes(def.gate.text));
+  assert.match(def.prompt_template, /anchored integer scores/);
+  assert.match(def.prompt_template, /B1-B5 and D1-D4, allow 0, 1, 2 or 3/);
+  assert.match(def.prompt_template, /Score by impact, not by mechanically counting defects/);
+  assert.match(def.prompt_template, /C1 and C2 are legacy identifiers/);
+  const block = renderQuestionBlock(def.questions, { language: "en" });
+  assert.match(block, /B1 ｜ Information Organization：[^\n]*\(0-3 points\)/);
+  assert.match(block, /\n {4}3 = Groups reflect content relationships/);
+  assert.ok(!/A1 ｜[^\n]*\(0-3 points\)/.test(block));
   assert.ok(listScaleMethods().map((entry) => entry.key).includes("fixed_v4"), "稳定版，工作台默认可选");
 });

@@ -1,4 +1,4 @@
-import { REQUIRED_FIXED20_BLANKS, questionMax } from "../fixed20_scale.mjs";
+import { missingFixed20Blanks, questionMax } from "../fixed20_scale.mjs";
 import fixed20 from "./fixed20.mjs";
 import fixedV3Pool from "./fixed_v3pool.mjs";
 import fixedV2 from "./fixed_v2.mjs";
@@ -24,7 +24,7 @@ function validate(def) {
   if (def.max !== expectedMax) {
     throw new Error(`量表 ${def.key} 满分 ${def.max} ≠ 各题满分之和 ${expectedMax}`);
   }
-  const missing = REQUIRED_FIXED20_BLANKS.filter((blank) => !String(def.prompt_template || "").includes(blank));
+  const missing = missingFixed20Blanks(def.prompt_template);
   if (missing.length) throw new Error(`量表 ${def.key} 默认提示词缺少占位符 ${missing.join("、")}`);
   return Object.freeze(def);
 }

@@ -2,6 +2,8 @@
 
 The released task set contains [84 complete briefs and 783 required screens](../dataset/README.md). Scoring uses [fixed-v4.json](../benchmarks/rubrics/fixed-v4.json): 22 criteria across six dimensions, worth 53 points, plus a separate G0 viability gate. The executable rubric and prompt are in [fixed_v4.mjs](../server/fixed_scales/fixed_v4.mjs).
 
+The current v4 release provides English criterion definitions, score anchors and judge instructions. This translation preserves the 22 criterion keys, their ordering, ranges and 53-point maximum, but changes the rubric content hash. Preserve existing batches and their original hashes; generate a new frozen configuration for new runs. Published paper results have not been re-scored with the English prompt.
+
 ## What is checked
 
 | Question | Evidence and scoring |

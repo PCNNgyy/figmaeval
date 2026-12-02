@@ -5,7 +5,7 @@ import '../styles/global.css';
 import '../styles/platform.css';
 const { title, description = project.description, active = '', schema } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const nav = [['leaderboard','Leaderboard'],['dataset','Dataset'],['gallery','Gallery'],['methodology','Methodology'],['docs','Docs']];
+const nav = [['leaderboard','Leaderboard'],['dataset','Dataset'],['gallery','Gallery'],['methodology','Methodology']];
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 ---
 <!doctype html><html lang="en"><head>

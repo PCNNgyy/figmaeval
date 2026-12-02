@@ -44,6 +44,12 @@ export const FIXED20_LAYER_HINTS = [
 export const REQUIRED_FIXED20_BLANKS = ["【Query】", "【截图清单】", "【题目清单】"];
 export const LAYER_BLANK = "【图层结构】";
 export const CRITERIA_BLANK = "【已有检查点得分】";
+const ENGLISH_BLANKS = ["[TASK_QUERY]", "[SCREENSHOT_INVENTORY]", "[CRITERION_LIST]"];
+
+export function missingFixed20Blanks(template) {
+  return REQUIRED_FIXED20_BLANKS.filter((blank, index) =>
+    !String(template || "").includes(blank) && !String(template || "").includes(ENGLISH_BLANKS[index]));
+}
 
 const clean = (value, limit = 400) => String(value ?? "").replace(/\s+/g, " ").trim().slice(0, limit);
 
@@ -142,12 +148,13 @@ export function questionMax(question) {
   return Number.isInteger(value) && value > 0 ? value : 2;
 }
 
-export function renderQuestionBlock(questions = FIXED20_QUESTIONS) {
+export function renderQuestionBlock(questions = FIXED20_QUESTIONS, { language = "zh" } = {}) {
+  const english = language === "en";
   return questions
     .map((question) => {
-      const tail = question.layer_only ? "（依据图层结构判断，不要只看截图）" : "";
-      const scope = question.scope ? `［重点看：${question.scope}］` : "";
-      const range = questionMax(question) !== 2 ? `（0-${questionMax(question)} 分）` : "";
+      const tail = question.layer_only ? (english ? " (Judge using layer evidence, not screenshots alone)" : "（依据图层结构判断，不要只看截图）") : "";
+      const scope = question.scope ? (english ? ` (Scope: ${question.scope})` : `［重点看：${question.scope}］`) : "";
+      const range = questionMax(question) !== 2 ? (english ? ` (0-${questionMax(question)} points)` : `（0-${questionMax(question)} 分）`) : "";
       const lines = [`${question.key} ｜ ${question.dimension}：${question.text}${range}${scope}${tail}`];
       const standards = question.standards || null;
       if (standards) {
@@ -155,7 +162,7 @@ export function renderQuestionBlock(questions = FIXED20_QUESTIONS) {
           if (standards[level]) lines.push(`    ${level} = ${standards[level]}`);
         });
       }
-      if (question.example) lines.push(`    反例：${question.example}`);
+      if (question.example) lines.push(english ? `    Counterexample: ${question.example}` : `    反例：${question.example}`);
       return lines.join("\n");
     })
     .join("\n");
@@ -165,7 +172,7 @@ export function normalizeFixed20Config(input = {}, method = null) {
   const template = String(input.prompt_template || "").trim()
     || String(method?.prompt_template || "").trim()
     || DEFAULT_FIXED20_PROMPT;
-  const missing = REQUIRED_FIXED20_BLANKS.filter((blank) => !template.includes(blank));
+  const missing = missingFixed20Blanks(template);
   if (missing.length) {
     throw new Error(`提示词模板缺少占位符 ${missing.join("、")}`);
   }
@@ -246,12 +253,22 @@ export function summarizeLayerTree(xml, { maxFrames = 24, nameSamples = 6 } = {}
   };
 }
 
-export function renderLayerBlock(summary, { label = "Q17~Q20", hints = FIXED20_LAYER_HINTS } = {}) {
+export function renderLayerBlock(summary, { label = "Q17~Q20", hints = FIXED20_LAYER_HINTS, language = "zh" } = {}) {
+  const english = language === "en";
   if (!summary || !summary.board_count) {
+    if (english) return `(Layer evidence is missing; mark ${label} as unjudgeable.)`;
     return `（没有拿到这份稿子的图层结构，${label} 请标为无法判定）`;
   }
-  const lines = [`共 ${summary.board_count} 个顶层画板，逐个列出结构概况：`];
+  const lines = [english ? `${summary.board_count} top-level frames; structural summary for each:` : `共 ${summary.board_count} 个顶层画板，逐个列出结构概况：`];
   summary.boards.forEach((board, index) => {
+    if (english) {
+      lines.push(`${index + 1}. ${board.name}${board.size ? ` (${board.size})` : ""}: `
+        + `${board.nodes} descendants, maximum depth ${board.max_depth}, `
+        + `${board.texts} text nodes, ${board.images} images, ${board.instances} components/instances`);
+      if (board.types.length) lines.push(`   Node types: ${board.types.join(", ")}`);
+      if (board.names.length) lines.push(`   Example layer names: ${board.names.join(" / ")}`);
+      return;
+    }
     lines.push(
       `${index + 1}. ${board.name}${board.size ? `（${board.size}）` : ""}：`
       + `子节点 ${board.nodes} 个，最大嵌套 ${board.max_depth} 层，`
@@ -262,7 +279,7 @@ export function renderLayerBlock(summary, { label = "Q17~Q20", hints = FIXED20_L
   });
   if (hints && hints.length) {
     lines.push("");
-    lines.push("怎么用这份摘要：");
+    lines.push(english ? "How to use this summary:" : "怎么用这份摘要：");
     hints.forEach((hint) => lines.push(hint));
   }
   return lines.join("\n");
@@ -272,22 +289,27 @@ export function buildFixed20Prompt(template, {
   query, imageBlock, layerSummary, criteriaSummary, questions = FIXED20_QUESTIONS,
   layerLabel, layerHints
 } = {}) {
-  const layerOptions = {};
+  const english = String(template || "").includes("[TASK_QUERY]");
+  const language = english ? "en" : "zh";
+  const layerOptions = { language };
   if (layerLabel) layerOptions.label = layerLabel;
   if (layerHints) layerOptions.hints = layerHints;
   const criteriaBlock = criteriaSummary && criteriaSummary.score_100 != null
     ? [
       "",
-      "【已有检查点得分（仅供背景参考，不要照抄它的口径，更不要用它替代你自己的观察）】",
-      `这份稿子在另一套功能性检查点下得了 ${criteriaSummary.score_100} 分。`
+      english ? "Existing checkpoint score (background only; do not copy its criteria or replace your own observations):" : "【已有检查点得分（仅供背景参考，不要照抄它的口径，更不要用它替代你自己的观察）】",
+      english ? `This design scored ${criteriaSummary.score_100} under a separate set of functional checkpoints.` : `这份稿子在另一套功能性检查点下得了 ${criteriaSummary.score_100} 分。`
     ].join("\n")
     : "";
-  return String(template || "")
-    .replaceAll("【题目清单】", renderQuestionBlock(questions))
-    .replaceAll(LAYER_BLANK, renderLayerBlock(layerSummary, layerOptions))
-    .replaceAll("【截图清单】", String(imageBlock || ""))
-    .replaceAll(CRITERIA_BLANK, criteriaBlock)
-    .replaceAll("【Query】", String(query || "").trim());
+  const replacements = [
+    ["【题目清单】", "[CRITERION_LIST]", renderQuestionBlock(questions, { language })],
+    [LAYER_BLANK, "[LAYER_STRUCTURE]", renderLayerBlock(layerSummary, layerOptions)],
+    ["【截图清单】", "[SCREENSHOT_INVENTORY]", String(imageBlock || "")],
+    [CRITERIA_BLANK, "[EXISTING_CHECKPOINT_SCORES]", criteriaBlock],
+    ["【Query】", "[TASK_QUERY]", String(query || "").trim()]
+  ];
+  return replacements.reduce((result, [legacy, translated, value]) =>
+    result.replaceAll(legacy, value).replaceAll(translated, value), String(template || ""));
 }
 
 export function buildDefaultScalePrompt({

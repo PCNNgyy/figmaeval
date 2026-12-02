@@ -1,294 +1,307 @@
-import { buildDefaultScalePrompt } from "../fixed20_scale.mjs";
-
-const USABLE = "可用易用";
-const AESTHETIC = "美学";
-
-const GATE = {
-  key: "G0",
-  dimension: "前置门槛",
-  text: "生成结果是否没有出现大面积重叠、错位、裁切、页面缺失等严重问题，能辨认主要内容，整体可以作为继续工作的基础？"
-    + "（不通过：生成结果出现大面积重叠、错位、裁切、页面缺失等严重问题 / 无法辨认主要内容 / 当前稿整体不可作为继续工作的基础；通过：进入评分）"
-};
-
+// English translation of fixed_v4. Criterion keys, scoring ranges and ordering are unchanged.
 const questions = [
   {
-    key: "A1", dimension: "用户体验", perspective: USABLE,
-    text: "用户首次查看时，能否快速、准确地判断页面用途、主要对象和当前任务？",
-    scope: "评用户能否通过标题、核心内容和关键标签，判断页面用途、主要对象和当前任务。不评信息逻辑是否正确（B3）、核心内容是否醒目（A3）。",
-    standards: {
-      2: "各关键页面的用途、主要对象和当前任务清楚，可直接判断。",
-      1: "局部表达不充分，需结合页面内其他信息才能判断。",
-      0: "关键页面用途、主要对象或当前任务不明、错误或相互矛盾，容易造成误解。"
+    "key": "A1",
+    "dimension": "User Experience",
+    "perspective": "Usability and Ease of Use",
+    "text": "On first viewing, can users quickly and accurately identify the screen purpose, main objects and current task?",
+    "scope": "Assess whether titles, core content and key labels communicate the screen purpose, main objects and current task. Do not assess logical correctness (B3) or the prominence of core content (A3).",
+    "standards": {
+      "0": "The purpose, main objects or current task on key screens are unclear, incorrect or contradictory, making misunderstanding likely.",
+      "1": "Some explanations are incomplete and require other on-screen context to interpret.",
+      "2": "The purpose, main objects and current task are clear on all key screens and can be understood directly."
     }
   },
   {
-    key: "A2", dimension: "用户体验", perspective: USABLE,
-    text: "用户能否清楚知道当前位置、所处步骤、当前选择以及系统状态？能否预知下一步？",
-    scope: "评当前位置、流程步骤、当前选择和系统状态是否明确，以及下一步或出口是否可预期。不评入口是否醒目（A3）、控件是否易于识别（A4）；无相应步骤或状态时不评价该部分。",
-    standards: {
-      2: "当前位置与状态清楚，主要流程的下一步及出口明确。",
-      1: "局部状态或下一步提示不清，但结合上下文仍可判断，不影响主要流程。",
-      0: "关键状态缺失、错误，或必要的下一步与出口不明，导致误判或流程中断。"
+    "key": "A2",
+    "dimension": "User Experience",
+    "perspective": "Usability and Ease of Use",
+    "text": "Can users clearly understand their current location, workflow step, selection and system state, and anticipate what comes next?",
+    "scope": "Assess orientation, workflow steps, selections and system states, and whether the next action or exit is predictable. Do not assess entry-point prominence (A3) or control recognizability (A4). Ignore steps or states that are not applicable to the scenario.",
+    "standards": {
+      "0": "Key states are missing or incorrect, or necessary next actions and exits are unclear, causing misjudgments or interruption of the workflow.",
+      "1": "Some states or next actions are unclear but can be inferred from context without disrupting the main workflow.",
+      "2": "Current location and states are clear, and the next action and exit in the main workflow are explicit."
     }
   },
   {
-    key: "A3", dimension: "用户体验", perspective: USABLE,
-    text: "在实际信息密度下，核心内容与主要操作是否容易定位，次要信息是否避免形成干扰？",
-    scope: "评实际信息密度下，核心内容和主要操作是否容易找到，是否被次要信息干扰。不评模块顺序是否合理（B2），不详细评价同组操作的主次与危险层级（B5）。",
-    standards: {
-      2: "各关键页面的核心内容和主要操作容易定位，次要信息不形成明显干扰。",
-      1: "局部重点不突出或存在干扰，需要稍加寻找，但不影响主要任务。",
-      0: "核心内容或主要操作缺失、隐藏或被明显淹没，影响主要任务。"
+    "key": "A3",
+    "dimension": "User Experience",
+    "perspective": "Usability and Ease of Use",
+    "text": "At the actual information density, are core content and primary actions easy to locate without interference from secondary information?",
+    "scope": "Assess the findability of core content and primary actions under the actual information density, including interference from secondary information. Do not assess module sequence (B2) or the detailed priority and risk hierarchy within an action set (B5).",
+    "standards": {
+      "0": "Core content or primary actions are missing, hidden or substantially obscured, affecting the main task.",
+      "1": "Some priorities lack emphasis or face interference and require a brief search, but the main task remains unaffected.",
+      "2": "Core content and primary actions are easy to locate on all key screens, without substantial interference from secondary information."
     }
   },
   {
-    key: "A4", dimension: "用户体验", perspective: USABLE,
-    text: "控件是否容易识别为可操作对象，其图标、标签和字段名称是否准确说明功能或输入要求？",
-    scope: "评控件能否被识别为可操作对象，图标、标签和字段说明是否准确表达功能及输入要求。不评控件是否容易找到（A3）、尺寸是否容易误触（C2）及内部布局质量（D1/D2）。",
-    standards: {
-      2: "主要控件可识别，图标与标签含义准确，关键字段输入要求清楚。",
-      1: "少数控件或说明不明确，但可结合上下文理解，核心操作不受影响。",
-      0: "关键控件无法识别、功能表达错误或关键字段要求不明，容易造成错误操作。"
-    }
-  },
-
-  {
-    key: "B1", dimension: "信息组织", perspective: USABLE, max: 3,
-    text: "信息分组是否符合用户理解内容的关系，避免组内混杂、相关内容拆散或分组粒度失当？",
-    scope: "评信息是否按任务、对象或类别合理分组，相关内容是否集中，分组粒度是否便于理解。不评组内对齐、间距和留白等布局质量。",
-    standards: {
-      3: "分组符合内容关系，组内关联紧密，相关内容无不必要拆散，粒度适宜。",
-      2: "少数内容混杂、拆散或分组过细、过粗，但整体关系仍清楚。",
-      1: "关键分组或多处分组不合理，需要反复查找、拼接信息才能理解。",
-      0: "核心信息严重混杂、错组或拆散，无法可靠判断信息归属与关系。"
+    "key": "A4",
+    "dimension": "User Experience",
+    "perspective": "Usability and Ease of Use",
+    "text": "Are controls recognizable as interactive objects, with icons, labels and field names that accurately explain their function or input requirements?",
+    "scope": "Assess whether controls appear interactive and whether icons, labels and field descriptions accurately express functions and input requirements. Do not assess findability (A3), accidental activation due to target size (legacy C2), or internal layout quality (D1/D2).",
+    "standards": {
+      "0": "Key controls are unrecognizable, their functions are misrepresented, or essential field requirements are unclear, making incorrect actions likely.",
+      "1": "A few controls or descriptions are unclear but remain understandable from context, without affecting core actions.",
+      "2": "Primary controls are recognizable, icons and labels have accurate meanings, and essential field input requirements are clear."
     }
   },
   {
-    key: "B2", dimension: "信息组织", perspective: USABLE, max: 3,
-    text: "信息顺序是否符合阅读和判断需要，优先呈现关键内容，并使相关信息自然衔接？",
-    scope: "评信息顺序是否符合阅读、判断及任务流程，关键内容是否适时呈现，相关信息是否自然衔接。不评内容是否醒目、模块间距与对齐是否协调。",
-    standards: {
-      3: "顺序符合阅读与判断需要，关键内容优先呈现，相关信息衔接自然。",
-      2: "局部顺序不理想，需要少量回看，但整体阅读与判断过程仍顺畅。",
-      1: "关键内容明显滞后或相关信息衔接断裂，需要频繁跳读、回看才能完成判断。",
-      0: "关键前提与结论、步骤顺序严重错乱，无法建立正确理解或推进主要任务。"
+    "key": "B1",
+    "dimension": "Information Organization",
+    "perspective": "Usability and Ease of Use",
+    "max": 3,
+    "text": "Does information grouping reflect how users understand content relationships, avoiding mixed groups, separated related content or inappropriate granularity?",
+    "scope": "Assess grouping by task, object or category, whether related content is kept together, and whether grouping granularity supports understanding. Do not assess alignment, spacing or whitespace within a group.",
+    "standards": {
+      "0": "Core information is severely mixed, misgrouped or split apart, making its membership and relationships unreliable to interpret.",
+      "1": "Key groups or multiple groups are inappropriate, requiring repeated searching and mental reconstruction to understand the information.",
+      "2": "A few items are mixed, separated or grouped too finely or broadly, but the overall relationships remain clear.",
+      "3": "Groups reflect content relationships, related items stay together without unnecessary separation, and granularity is appropriate."
     }
   },
   {
-    key: "B3", dimension: "信息组织", perspective: USABLE, max: 3,
-    text: "信息、状态和业务关系等逻辑是否是正确、自洽的，不存在前后矛盾或语义不合理的内容？",
-    scope: "评页面内及关联页面的信息、数据、状态、可用操作和业务关系是否正确、自洽。不评无法根据需求或页面验证的外部事实，也不评表达是否醒目、美观。",
-    standards: {
-      3: "信息、状态、操作与业务关系正确且一致，无可确认的矛盾或语义不合理。",
-      2: "存在少量非关键逻辑瑕疵，但不影响主要信息和业务关系的理解。",
-      1: "关键环节或多处逻辑不一致，需要自行推断、排除矛盾才能理解。",
-      0: "核心信息或业务关系直接矛盾，无法形成可信判断，或会导向错误结论与操作。"
+    "key": "B2",
+    "dimension": "Information Organization",
+    "perspective": "Usability and Ease of Use",
+    "max": 3,
+    "text": "Does the information sequence support reading and judgment, presenting key content at the right time and connecting related information naturally?",
+    "scope": "Assess the sequence for reading, judgment and task flow, timely presentation of key content, and continuity between related information. Do not assess prominence or coordination of module spacing and alignment.",
+    "standards": {
+      "0": "Essential premises and conclusions or workflow steps are severely out of order, preventing correct understanding or progress on the main task.",
+      "1": "Key content appears substantially too late or related information is disconnected, requiring frequent skipping and rereading to reach a judgment.",
+      "2": "Some sequences are suboptimal and require occasional backtracking, but overall reading and judgment remain smooth.",
+      "3": "The sequence supports reading and judgment, key content is presented with appropriate priority, and related information connects naturally."
     }
   },
   {
-    key: "B4", dimension: "信息组织", perspective: USABLE, max: 3,
-    text: "图标（icon）是否清晰、符合其功能或状态含义，在实际使用场景中能够被快速理解？",
-    scope: "评图标形象是否可辨，是否匹配功能或状态，以及在实际场景中的语义辨识度。不评控件是否看起来可点击、图标风格是否统一及绘制是否精致。",
-    standards: {
-      3: "图标清晰、语义贴切，结合正常使用场景即可快速、准确理解。",
-      2: "少数图标不够直观，但结合邻近标签或上下文仍可正确理解。",
-      1: "关键图标或多个图标含义模糊，即使结合场景仍难可靠判断。",
-      0: "关键图标表达错误或明显误导，容易造成相反理解或错误操作。"
+    "key": "B3",
+    "dimension": "Information Organization",
+    "perspective": "Usability and Ease of Use",
+    "max": 3,
+    "text": "Are information, states and business relationships logically correct and internally consistent, without contradictions or semantically unreasonable content?",
+    "scope": "Assess the correctness and consistency of information, data, states, available actions and business relationships within and across related screens. Do not assess external facts that cannot be verified from the requirements or screens, or visual prominence and attractiveness.",
+    "standards": {
+      "0": "Core information or business relationships directly contradict each other, preventing trustworthy judgments or leading to incorrect conclusions and actions.",
+      "1": "Key stages or multiple locations contain logical inconsistencies that require users to infer missing logic or resolve contradictions.",
+      "2": "A few non-critical logical issues exist but do not affect understanding of the main information and business relationships.",
+      "3": "Information, states, actions and business relationships are correct and consistent, with no verifiable contradictions or semantically unreasonable content."
     }
   },
   {
-    key: "B5", dimension: "信息组织", perspective: USABLE, max: 3,
-    text: "主、次及危险操作的视觉强调是否恰当，既能明确引导，又避免多个操作争抢注意、主操作过弱或危险操作被误选？",
-    scope: "评同一操作集合中主、次及危险操作的视觉强调，是否匹配任务优先级与风险。不评操作在整页是否容易找到、状态色语义及二次确认等流程保护。",
-    standards: {
-      3: "主次明确、强调适度，危险操作易于识别且不诱导误选，操作引导清楚。",
-      2: "局部强调过强或不足，但主要操作仍可识别，危险操作仍可区分。",
-      1: "主要操作明显过弱、多个操作争抢注意，或危险操作与普通操作难以区分。",
-      0: "操作强调明显误导，将危险或错误操作呈现为默认主路径，极易误选。"
-    }
-  },
-
-  {
-    key: "G1", dimension: "可交付性", perspective: USABLE, layer_only: true,
-    text: "页面、Frame和关键图层的命名是否能够表达其功能？",
-    scope: "评页面、Frame、组件和关键模块的命名是否准确、易懂且规则统一。不要求普通矢量、装饰图层逐一命名。",
-    standards: {
-      2: "主要页面、Frame、组件和关键模块命名清晰、准确且规则统一，可以快速定位。",
-      1: "大部分关键结构可以定位，少量命名存在默认、模糊或不统一的问题。",
-      0: "多半页面的关键结构使用默认名或无意义名称，无法依靠命名定位主要区块。"
+    "key": "B4",
+    "dimension": "Information Organization",
+    "perspective": "Usability and Ease of Use",
+    "max": 3,
+    "text": "Are icons clear, appropriate to their function or state, and quickly understandable in their actual usage context?",
+    "scope": "Assess whether icon shapes are identifiable, match their function or state, and communicate meaning in context. Do not assess whether a control looks clickable, icon-style consistency or drawing refinement.",
+    "standards": {
+      "0": "Key icons express incorrect or misleading meanings, making opposite interpretations or incorrect actions likely.",
+      "1": "Key icons or multiple icons have ambiguous meanings that remain unreliable to interpret even in context.",
+      "2": "A few icons are not immediately intuitive but can be interpreted correctly using nearby labels or context.",
+      "3": "Icons are clear and semantically appropriate, supporting quick, accurate understanding in the normal usage context."
     }
   },
   {
-    key: "G2", dimension: "可交付性", perspective: USABLE, layer_only: true,
-    text: "图层父子关系是否与画面中的功能区域和包含关系相符？",
-    scope: "评图层嵌套是否与页面、模块和组件的实际包含关系一致，关键图层是否归属正确。",
-    standards: {
-      2: "图层父子关系正确合理，与页面中的功能区域和包含关系一致；模块内部也按照实际包含关系合理分层。",
-      1: "页面已按大的功能模块进行图层分组、包含，但模块内部元素基本平铺，缺少子级结构。",
-      0: "未建立有效图层包含关系；Frame为空；或大量元素直接平铺在页面/根Frame下。"
-    }
-  },
-
-  {
-    key: "D1", dimension: "布局质量", perspective: AESTHETIC, max: 3,
-    text: "单个控件内部的文字、图标与容器，其比例、对齐、间距和内边距是否协调，支持清楚辨识和操作？",
-    scope: "评单个控件内部文字、图标与容器的比例、对齐、间距和内边距。不评控件之间的排列（D2）、功能语义及点击热区。",
-    standards: {
-      3: "内部比例协调、对齐准确，间距与内边距适宜，内容清楚且无明显拥挤或松散。",
-      2: "局部比例、对齐或间距不够协调，但内容清楚，操作不受明显影响。",
-      1: "关键控件或大量控件比例失当、明显偏移或拥挤，明显影响观感。",
-      0: "关键控件内部严重重叠、裁切或错位，导致内容无法辨识或操作无法完成。"
+    "key": "B5",
+    "dimension": "Information Organization",
+    "perspective": "Usability and Ease of Use",
+    "max": 3,
+    "text": "Is visual emphasis appropriate for primary, secondary and destructive actions, guiding users without competing emphasis, weak primary actions or accidental destructive choices?",
+    "scope": "Assess whether emphasis within an action set matches task priority and risk. Do not assess whole-screen action findability, semantic state colours, or workflow safeguards such as confirmation steps.",
+    "standards": {
+      "0": "Action emphasis is misleading, presenting a destructive or incorrect action as the default main path and making accidental selection highly likely.",
+      "1": "Primary actions are substantially underemphasized, multiple actions compete for attention, or destructive actions are difficult to distinguish from ordinary actions.",
+      "2": "Some actions have excessive or insufficient emphasis, but the primary action remains identifiable and destructive actions remain distinguishable.",
+      "3": "Primary and secondary actions are clearly differentiated with appropriate emphasis; destructive actions are recognizable without encouraging accidental selection."
     }
   },
   {
-    key: "D2", dimension: "布局质量", perspective: AESTHETIC, max: 3,
-    text: "组件内部间距——多个元素组合成一个功能块或内容组时，其排列、对齐、间距和内边距是否合理，清楚表达分组与主次关系？",
-    scope: "如果几个组件组合在一起，是为了构成一个更大的、功能闭环的复合组件（例如一个卡片、一个弹窗、一行复杂的表单），那么它属于D2；即包在一个底板/卡片/弹窗里的组件间距。",
-    standards: {
-      3: "排列有序、对齐协调，组内外间距区分合理，分组与主次清楚。",
-      2: "局部对齐、间距或主次表达不足，但元素关系和分组仍可辨认。",
-      1: "关键功能块或多个内容组排列混乱、过密或过散，分组与主次难以辨认。",
-      0: "关键功能块严重重叠、遮挡或错位，元素对应关系无法判断，无法正常理解或使用。"
+    "key": "G1",
+    "dimension": "Deliverable Quality",
+    "perspective": "Usability and Ease of Use",
+    "layer_only": true,
+    "text": "Do the names of pages, frames and key layers communicate their functions?",
+    "scope": "Assess whether pages, frames, components and key modules have accurate, understandable names following consistent conventions. Ordinary vector and decorative layers need not all be named individually.",
+    "standards": {
+      "0": "Key structures on most pages use default or meaningless names, preventing users from locating major regions by name.",
+      "1": "Most key structures can be located, but a few names are default, ambiguous or inconsistent.",
+      "2": "Major pages, frames, components and key modules have clear, accurate and consistent names that support quick navigation."
     }
   },
   {
-    key: "D3", dimension: "布局质量", perspective: AESTHETIC, max: 3,
-    text: "页面各主要模块的比例、位置、对齐与间距是否合理，形成清楚的分区和阅读顺序？",
-    scope: "如果几个独立的组件、卡片或区块，是在页面的大画布上进行阵列、堆叠，形成不同的阅读分区，那么它们之间的布局属于 D3。",
-    standards: {
-      3: "模块比例与位置合理，对齐有序、间距协调，分区清楚，阅读路径自然。",
-      2: "局部模块比例、对齐或间距不够合理，但整体分区和阅读路径仍清楚。",
-      1: "关键区域或页面整体明显失衡，模块拥挤或割裂，分区和阅读路径难以辨认。",
-      0: "主要模块严重重叠、遮挡或错位，页面结构失效，核心内容无法正常浏览。"
+    "key": "G2",
+    "dimension": "Deliverable Quality",
+    "perspective": "Usability and Ease of Use",
+    "layer_only": true,
+    "text": "Do layer parent-child relationships match functional regions and containment relationships in the interface?",
+    "scope": "Assess whether layer nesting matches actual containment within pages, modules and components, and whether key layers belong to the correct parents.",
+    "standards": {
+      "0": "No effective containment hierarchy exists, frames are empty, or many elements are placed flat under the page or root frame.",
+      "1": "Layers are grouped into major functional modules, but elements inside those modules remain mostly flat without meaningful child structure.",
+      "2": "Parent-child relationships are appropriate and match functional regions and containment; elements within modules are also nested according to actual containment."
     }
   },
   {
-    key: "D4", dimension: "布局质量", perspective: AESTHETIC, max: 3,
-    text: "页面全局是否不存在无意义的大面积空白？",
-    scope: "评大面积空白是否缺乏合理用途，造成空洞、结构断层或额外浏览负担。不评正常留白、短页面自然空白及有明确用途的预留空间；普通模块间距问题归D3。",
-    standards: {
-      3: "无无意义的大面积空白，留白与内容规模、页面结构相适应。",
-      2: "局部存在无意义空白，使页面略显空泛或增加少量滚动，但主要内容仍连贯。",
-      1: "关键区域或多处存在大面积无意义空白，造成明显结构断层或大量额外滚动。",
-      0: "无意义空白占据页面主体，核心内容被严重隔断或推离，页面无法有效浏览。"
-    }
-  },
-
-  {
-    key: "E1", dimension: "一致性", perspective: AESTHETIC,
-    text: "相同功能和语义的控件、内容单元与状态，是否遵循一致的名称、结构、样式和行为规则？",
-    scope: "不要求不同用途的对象强行统一；不评单个对象设计是否美观、合理。",
-    standards: {
-      2: "同类对象规则一致，相同操作与状态的表现可预期。",
-      1: "少数对象存在差异，但不影响识别和使用预期。",
-      0: "关键对象规则冲突，或同类对象普遍不一致，导致误认或需要重新学习。"
+    "key": "D1",
+    "dimension": "Layout Quality",
+    "perspective": "Aesthetics",
+    "max": 3,
+    "text": "Within an individual control, do text, icons and container have coordinated proportions, alignment, spacing and padding that support recognition and operation?",
+    "scope": "Assess proportions, alignment, spacing and padding within a single control. Do not assess arrangements between controls (D2), functional semantics or hit areas.",
+    "standards": {
+      "0": "Key controls have severe internal overlap, clipping or misalignment that makes content unrecognizable or operation impossible.",
+      "1": "Key controls or many controls have inappropriate proportions, substantial offsets or crowding that visibly degrades their appearance.",
+      "2": "Some proportions, alignment or spacing are uncoordinated, but content is clear and operation is not substantially affected.",
+      "3": "Internal proportions are balanced, alignment is accurate, spacing and padding are appropriate, and content is clear without obvious crowding or looseness."
     }
   },
   {
-    key: "E2", dimension: "一致性", perspective: AESTHETIC,
-    text: "不同页面是否共享稳定的导航、布局框架、文本层级、颜色角色和视觉语言？",
-    scope: "评不同页面是否共享稳定的导航、布局框架、文本层级、颜色角色和视觉语言。不重复评价局部对象一致性（E1）；允许业务需要的布局差异，不评视觉体系本身是否精致（F5）。",
-    standards: {
-      2: "各页面遵循统一的整体规则，页面切换后仍能沿用既有认知。",
-      1: "少数页面局部偏离，但整体框架和视觉体系仍一致。",
-      0: "关键页面或多个页面的整体规则明显冲突，切换后需重新理解导航、结构或视觉含义。"
-    }
-  },
-
-  {
-    key: "F1", dimension: "视觉表达质量", perspective: AESTHETIC,
-    text: "字号、字重、行距、行长和换行是否配合得当，使文本层级清楚且阅读舒适？",
-    scope: "评字号、字重、行距、行长和换行的配合，是否形成清楚的层级与舒适的阅读节奏。不评文案内容是否正确，也不评跨页面文本规则的一致性（E2）。",
-    standards: {
-      2: "文本层级清楚，疏密与行长适宜，换行自然，阅读顺畅。",
-      1: "局部层级区分不足、文字偏密或换行生硬，但整体阅读不受明显影响。",
-      0: "关键文本层级混乱，或大面积过密、行长失当、换行破碎，明显妨碍阅读。"
+    "key": "D2",
+    "dimension": "Layout Quality",
+    "perspective": "Aesthetics",
+    "max": 3,
+    "text": "Within a composite component or content group, are arrangement, alignment, spacing and padding appropriate and do they clearly convey grouping and relative priority?",
+    "scope": "D2 applies when multiple components form a larger, functionally self-contained composite component, such as a card, dialog or complex form row. It covers spacing between components contained in a common panel, card or dialog.",
+    "standards": {
+      "0": "Key functional blocks have severe overlap, occlusion or misalignment, making element relationships impossible to determine or the block unusable.",
+      "1": "Key functional blocks or multiple content groups have disorderly arrangements or are too dense or loose, obscuring grouping and relative priority.",
+      "2": "Some alignment, spacing or priority cues are inadequate, but element relationships and grouping remain recognizable.",
+      "3": "Elements are orderly and well aligned, spacing distinguishes relationships within and between groups appropriately, and grouping and priority are clear."
     }
   },
   {
-    key: "F2", dimension: "视觉表达质量", perspective: AESTHETIC,
-    text: "主色、辅助色与中性色的角色是否清楚，强调范围和背景搭配是否有效突出重点，避免干扰？",
-    scope: "不评跨页面颜色规则的一致性（E2）、状态色语义（F3）和中性色内部层级（F4）。",
-    standards: {
-      2: "色彩角色清楚，强调有节制，背景与内容配合得当，重点突出。",
-      1: "局部强调过多、过弱或背景抢眼，但整体重点仍可辨认。",
-      0: "色彩角色混乱，大面积抢色或强调失衡，导致重点被淹没或次要内容持续抢占注意。"
+    "key": "D3",
+    "dimension": "Layout Quality",
+    "perspective": "Aesthetics",
+    "max": 3,
+    "text": "Are the proportions, placement, alignment and spacing of major screen modules appropriate, creating clear regions and a coherent reading sequence?",
+    "scope": "D3 applies to independent components, cards or blocks arranged or stacked across the screen canvas to create distinct reading regions. It assesses layout between those major modules.",
+    "standards": {
+      "0": "Major modules have severe overlap, occlusion or misalignment, breaking the screen structure and preventing normal browsing of core content.",
+      "1": "Key regions or the overall screen are substantially unbalanced; modules are crowded or disconnected, making regions and reading paths hard to recognize.",
+      "2": "Some module proportions, alignment or spacing are suboptimal, but overall regions and reading paths remain clear.",
+      "3": "Module proportions and placement are appropriate, alignment is orderly, spacing is coordinated, and regions and reading paths are clear and natural."
     }
   },
   {
-    key: "F3", dimension: "视觉表达质量", perspective: AESTHETIC,
-    text: "成功、警告、错误、禁用等状态是否使用了合理恰当的语义色？",
-    scope: "评成功、警告、错误、危险和禁用等状态的用色是否符合常见语义或明确的产品约定。不评是否同时提供非颜色提示（C1），也不评配色美观程度。",
-    standards: {
-      2: "各类状态用色恰当，含义明确，无明显误导。",
-      1: "少数状态用色不够贴切，但结合文字或图标仍可正确判断。",
-      0: "关键状态用色与含义冲突，或多处状态色明显不当，容易造成误判。"
+    "key": "D4",
+    "dimension": "Layout Quality",
+    "perspective": "Aesthetics",
+    "max": 3,
+    "text": "Is the screen free of large, purposeless areas of whitespace?",
+    "scope": "Assess whether large empty areas lack a reasonable purpose and create visual voids, structural breaks or extra browsing effort. Exclude ordinary whitespace, natural empty areas on short screens and space reserved for a clear purpose. Ordinary module-spacing issues belong to D3.",
+    "standards": {
+      "0": "Purposeless whitespace dominates the screen, severely separating or displacing core content and preventing effective browsing.",
+      "1": "Key regions or multiple locations contain large, purposeless empty areas, creating obvious structural breaks or substantial extra scrolling.",
+      "2": "Some purposeless whitespace makes the screen slightly sparse or adds a little scrolling, but the main content remains connected.",
+      "3": "There are no large, purposeless empty areas; whitespace fits the content volume and screen structure."
     }
   },
   {
-    key: "F4", dimension: "视觉表达质量", perspective: AESTHETIC,
-    text: "中性色在真实内容中的分配，是否既能区分信息层级，又能保持辅助信息可读，避免层次混淆或过度弱化？",
-    scope: "评真实内容中主文字、次要文字、辅助信息与分隔元素的中性色分配，是否层次清楚且保持可读。不评品牌色、状态色，也不评中性色数量是否丰富。",
-    standards: {
-      2: "中性色深浅分配合理，信息层级清楚，辅助内容可读且不过度抢眼。",
-      1: "局部层次接近或辅助信息偏淡，但整体层级仍可辨、内容仍可读。",
-      0: "中性色分配明显失当，导致主要与次要信息难以区分，或必要的辅助内容难以辨认。"
+    "key": "E1",
+    "dimension": "Consistency",
+    "perspective": "Aesthetics",
+    "text": "Do controls, content units and states with the same function and meaning follow consistent naming, structure, style and behaviour rules?",
+    "scope": "Do not force objects with different purposes to be identical. Do not assess whether an individual object is attractive or well designed in isolation.",
+    "standards": {
+      "0": "Rules for key objects conflict, or equivalent objects are broadly inconsistent, causing misrecognition or repeated learning.",
+      "1": "A few objects differ, but recognition and expectations of use remain unaffected.",
+      "2": "Equivalent objects follow consistent rules, making the presentation of the same actions and states predictable."
     }
   },
   {
-    key: "F5", dimension: "视觉表达质量", perspective: AESTHETIC,
-    text: "综合构图、色彩、图形及细节处理评价：页面整体的协调感、精致度与视觉吸引力如何？",
-    scope: "不以装饰多少判断质量；不重复累计其他项的局部缺陷。",
-    standards: {
-      2: "构图均衡，色彩与图形协调，细节处理完整，整体精致且有视觉吸引力。",
-      1: "整体基本协调，但构图、素材或细节较粗糙、平淡，精致度与吸引力有限。",
-      0: "整体失衡或风格混杂，素材与细节明显粗糙，缺乏完整、协调的视觉呈现。"
+    "key": "E2",
+    "dimension": "Consistency",
+    "perspective": "Aesthetics",
+    "text": "Do different screens share stable navigation, layout frameworks, text hierarchy, colour roles and visual language?",
+    "scope": "Assess shared screen-level navigation, layout frameworks, text hierarchy, colour roles and visual language. Do not repeat local-object consistency judgments (E1). Allow layout differences required by the product; do not assess the refinement of the visual system itself (F5).",
+    "standards": {
+      "0": "Key screens or multiple screens have substantially conflicting overall rules, requiring users to relearn navigation, structure or visual meaning after switching screens.",
+      "1": "A few screens depart locally from the system, but the overall framework and visual language remain consistent.",
+      "2": "All screens follow unified overall rules, allowing users to carry their existing understanding from screen to screen."
+    }
+  },
+  {
+    "key": "F1",
+    "dimension": "Visual Presentation",
+    "perspective": "Aesthetics",
+    "text": "Do font size, weight, line height, line length and line breaks work together to create clear text hierarchy and comfortable reading?",
+    "scope": "Assess how font size, weight, line height, line length and line breaks establish hierarchy and reading rhythm. Do not assess copy correctness or consistency of text rules across screens (E2).",
+    "standards": {
+      "0": "Key text has confusing hierarchy, or widespread crowding, inappropriate line lengths or fragmented wrapping substantially impairs reading.",
+      "1": "Some hierarchy is weak, text is dense or wrapping is awkward, but overall reading is not substantially affected.",
+      "2": "Text hierarchy is clear, density and line lengths are appropriate, wrapping is natural, and reading is smooth."
+    }
+  },
+  {
+    "key": "F2",
+    "dimension": "Visual Presentation",
+    "perspective": "Aesthetics",
+    "text": "Are the roles of primary, secondary and neutral colours clear, with restrained emphasis and suitable backgrounds that highlight priorities without interference?",
+    "scope": "Do not assess cross-screen colour-rule consistency (E2), semantic state colours (F3), or hierarchy within neutral tones (F4).",
+    "standards": {
+      "0": "Colour roles are confused, widespread competing colours or unbalanced emphasis obscure priorities, or secondary content persistently dominates attention.",
+      "1": "Some emphasis is excessive or weak, or a background is distracting, but overall priorities remain recognizable.",
+      "2": "Colour roles are clear, emphasis is restrained, backgrounds and content work together, and priorities stand out."
+    }
+  },
+  {
+    "key": "F3",
+    "dimension": "Visual Presentation",
+    "perspective": "Aesthetics",
+    "text": "Are semantic colours appropriate for states such as success, warning, error and disabled?",
+    "scope": "Assess whether colours for success, warning, error, danger and disabled states follow common semantics or explicit product conventions. Do not assess additional non-colour cues (legacy C1) or the attractiveness of the colour palette.",
+    "standards": {
+      "0": "Colours conflict with the meaning of key states, or multiple state colours are inappropriate and likely to cause misjudgments.",
+      "1": "A few state colours are imperfect, but accompanying text or icons still support correct interpretation.",
+      "2": "State colours are appropriate and communicate clear meanings without substantial misdirection."
+    }
+  },
+  {
+    "key": "F4",
+    "dimension": "Visual Presentation",
+    "perspective": "Aesthetics",
+    "text": "Do neutral tones distinguish information levels in real content while keeping supporting information readable, without confusing or excessively weakening the hierarchy?",
+    "scope": "Assess neutral tones assigned to primary text, secondary text, supporting information and separators in actual content. Do not assess brand colours, state colours or the number of neutral shades.",
+    "standards": {
+      "0": "Neutral tones are substantially misassigned, making primary and secondary information difficult to distinguish or necessary supporting content difficult to recognize.",
+      "1": "Some levels are too similar or supporting information is too faint, but overall hierarchy remains distinguishable and content remains readable.",
+      "2": "Neutral tones have appropriate lightness differences, establish clear hierarchy, and keep supporting information readable without excessive prominence."
+    }
+  },
+  {
+    "key": "F5",
+    "dimension": "Visual Presentation",
+    "perspective": "Aesthetics",
+    "text": "Considering composition, colour, graphics and detail treatment together, how coherent, refined and visually appealing is the overall screen?",
+    "scope": "Do not judge quality by the amount of decoration, or repeatedly accumulate local defects already assessed under other criteria.",
+    "standards": {
+      "0": "The overall composition is unbalanced or stylistically inconsistent, and graphics and details are visibly rough, preventing a complete, coherent visual presentation.",
+      "1": "The design is broadly coherent, but ordinary or underdeveloped composition, assets or details limit refinement and visual appeal.",
+      "2": "Composition is balanced, colours and graphics are coordinated, details are complete, and the overall presentation is refined and visually appealing."
     }
   }
 ];
-
-const name = "固定型评测 v4";
-const layerLabel = "G1~G2";
-const layerHints = [
-  "- 图层命名全是 Rectangle / Frame / Group 这类默认名 → 命名与功能区域不符（G1 扣分）；",
-  "- 嵌套极浅而子节点极多 → 多半是把元素平铺着手工摆坐标，没有容器结构（G2 扣分）。"
-];
-
+const gate = {
+  "key": "G0",
+  "dimension": "Prerequisite Gate",
+  "text": "Is the generated design free from severe issues such as widespread overlap, misalignment, clipping or missing screens, with recognizable core content and sufficient overall usability to serve as a basis for further work? (Fail: severe overlap, misalignment, clipping or missing screens; unrecognizable core content; or a draft that cannot serve as a workable starting point. Pass: proceed to scoring.)"
+};
 export default {
   key: "fixed_v4",
-  name,
+  name: "Fixed Rubric v4 (English)",
   short: "v4",
   status: "stable",
   enabled: true,
-  description: "团队 2026-09-15 版 22 题：可用易用 11 题 + 美学 11 题；信息组织、布局质量每题 0-3，其余 0-2，满分 53",
-  gate: GATE,
+  description: "English translation of the 2026-09-15 fixed rubric: 22 criteria, 11 usability/ease-of-use and 11 aesthetics; B/D use 0-3, the others 0-2; maximum 53 points.",
+  gate,
   questions,
-  max: questions.reduce((sum, question) => sum + (question.max ?? 2), 0),
+  max: questions.reduce((sum, q) => sum + (q.max ?? 2), 0),
   values: [0, 1, 2, 3],
-  prompt_template: buildDefaultScalePrompt({
-    name,
-    gate: GATE,
-    questions,
-    layerLabel,
-    scaleNote: [
-      "  0-3 分的题（信息组织 B1~B5、布局质量 D1~D4）：3 = 质量良好，挑不出影响理解或使用的问题；2 = 有局部问题，但整体关系清楚、不影响主要任务；",
-      "    1 = 关键处或多处有明显问题，需要反复查找或明显影响观感；0 = 严重问题，无法可靠理解、浏览或使用。",
-      "  0-2 分的题（其余各题）：2 = 基本满足且质量较好；1 = 部分满足但存在问题，不影响主要任务；0 = 明显不满足，会造成误解、误操作或流程中断。"
-    ],
-    intro: [
-      "本量表分两大维度：可用、易用性维度（A 用户体验、B 信息组织、G 可交付性）评「是不是一个好用的、逻辑顺畅的设计」；",
-      "美学维度（D 布局质量、E 一致性、F 视觉表达质量）评「是不是一个好看的设计」。",
-      "",
-      "评审执行规则：",
-      "- 只评适用项。A2 中的步骤、选择等仅在场景需要时评估；没有步骤条不等于缺陷。",
-      "- 按影响评分，不机械数缺陷。关键判断被一个问题阻断即可评 0 分；无关紧要的瑕疵不应自动让高档降一档。",
-      "- 避免重复扣分。「按钮难找」主要归 A3，「找到后不知道做什么」主要归 A4；只有确实产生两种独立影响时才分别扣分。",
-      "  每题的「重点看」写了评什么、不评什么，按它归属；题里提到的 C1、C2 是旧版题号，v4 已取消，不单独评分。",
-      "- 证据不足不等于 0 分。静态截图无法验证加载反馈、点击结果等动态表现时，在证据里标注「未验证」；A3 缺少真实内容时，注明结论仅适用于当前样本。",
-      "- 每项记录具体依据：证据按「界面证据＋用户影响」写，例如「主操作与五个次要按钮同等突出，用户需要逐一阅读才能定位提交入口」。",
-      "- 布局问题按层归属：单个控件内部记 D1，卡片/弹窗/表单行这类功能块内部记 D2，页面主要模块之间记 D3，无意义的大面积空白记 D4。"
-    ]
-  }),
-  layer_label: layerLabel,
-  layer_hints: layerHints
+  prompt_template: "You are a senior product design reviewer scoring this design with a fixed rubric shared by all submissions: Fixed Rubric v4, containing 22 criteria.\nThe rubric is fixed. Judgments must be reproducible: the same design should receive the same scores across reviewers and review times.\n\n1. Inspect every image before scoring\nThe screenshot inventory below lists absolute file paths. Use Read to open each image in the listed order, one at a time, before assigning any score. Do not skip images or infer the remaining screens from the first one. Do not output scores until all images have been inspected. If an image cannot be opened, explain this in G0 and identify the unreadable Screen N in the evidence for affected criteria.\n\n2. G0 is a prerequisite gate, not a scored criterion\nG0: Is the generated design free from severe issues such as widespread overlap, misalignment, clipping or missing screens, with recognizable core content and sufficient overall usability to serve as a basis for further work? (Fail: severe overlap, misalignment, clipping or missing screens; unrecognizable core content; or a draft that cannot serve as a workable starting point. Pass: proceed to scoring.)\nFail only when the artifact cannot be opened, is almost entirely blank, contains only isolated colour blocks, rasterizes an entire screen or major functional region into an image, or is missing a substantial part of the explicitly required core workflow. A missing secondary screen alone is insufficient.\nIf G0 fails, the system sets the aggregate score to 0 regardless of the 22 item scores. Apply failure only to a fundamentally unusable result. Ordinary defects, unattractive styling or a missing secondary page belong in the scored criteria.\n\n3. Assign anchored integer scores to all 22 criteria\nCriteria marked (0-3 points), namely B1-B5 and D1-D4, allow 0, 1, 2 or 3. All other criteria allow 0, 1 or 2. The criterion-specific anchors below take precedence.\nFor 0-3 criteria: 3 means good quality without an identifiable issue affecting understanding or use; 2 means local issues with clear overall relationships and an unaffected main task; 1 means obvious issues in key regions or multiple locations requiring repeated searching or substantially degrading the appearance; 0 means severe issues preventing reliable understanding, browsing or use.\nFor 0-2 criteria: 2 means the requirement is met with good quality; 1 means partial satisfaction with issues that do not disrupt the main task; 0 means clear failure causing misunderstanding, incorrect actions or workflow interruption.\n\nScoring discipline:\n- Do not default every item to the middle level. If no concrete issue can be located, award the highest anchor. Use 0 for a severe failure.\n- Each evidence statement must identify Screen N, the region and the observed phenomenon, in 30-120 characters. Generic praise without located evidence is insufficient.\n- Judge only what is actually observed. Do not infer missing content from what the task query says should exist.\n\nThe usability/ease-of-use aspect contains A (User Experience), B (Information Organization) and G (Deliverable Quality). The aesthetics aspect contains D (Layout Quality), E (Consistency) and F (Visual Presentation).\n- Evaluate only applicable aspects. Assess steps and selections in A2 only where the scenario requires them. The absence of a step indicator is not inherently a defect.\n- Score by impact, not by mechanically counting defects. One issue blocking a critical judgment can justify 0; an inconsequential blemish must not automatically lower the highest level.\n- Avoid double penalties. Difficulty finding a button primarily belongs to A3; uncertainty about its function after finding it primarily belongs to A4. Penalize both only when two independent effects are observed. Follow each criterion scope. C1 and C2 are legacy identifiers removed from v4 and are not scored separately.\n- Insufficient evidence is not equivalent to 0. Mark dynamic behaviours such as loading feedback or click outcomes as unverified when screenshots cannot establish them. If A3 lacks realistic content, limit its conclusion to the supplied sample.\n- Record interface evidence and its user impact. For example: the primary action has the same emphasis as five secondary buttons, requiring users to read each label to locate submission.\n- Attribute layout issues by level: inside an individual control to D1; inside a card, dialog or form row to D2; between major screen modules to D3; large purposeless empty areas to D4.\n\n4. G1-G2 require native layer evidence\nThese criteria concern the Figma file itself: independently editable layers, meaningful naming and hierarchy, and reusable component structure. Do not infer these properties from screenshots. Use the supplied layer summary. If it is missing or inadequate, mark the affected criteria as unjudgeable, assign score 1 and state that layer evidence is missing.\n\n[LAYER_STRUCTURE]\n\n5. Output format\nOutput JSON only, without Markdown or additional explanation. Do not put double quotation marks inside string values; use single quotation marks when quoting interface copy. Do not include file paths or filenames in evidence; refer to Screen N instead.\n{\n  \"g0\": { \"pass\": true, \"reason\": \"One sentence explaining pass or fail, at most 40 characters\" },\n  \"scores\": [\n    { \"key\": \"A1\", \"score\": 2, \"evidence\": \"Screen 2, upper region: observed evidence and user impact (30-120 characters)\" }\n  ]\n}\nInclude exactly the 22 keys in the supplied criterion list, in that order, including G1 and G2. Use only integers within each criterion range. Do not output a total; the system computes it.\n\n6. Context\nDesign task query:\n[TASK_QUERY]\n\nGenerated screenshot inventory:\n[SCREENSHOT_INVENTORY]\n\nCriterion list:\n[CRITERION_LIST]\n[EXISTING_CHECKPOINT_SCORES]",
+  layer_hints: ["- Predominantly default names such as Rectangle, Frame or Group suggest that naming does not express functional regions (G1).", "- Very shallow nesting with many children suggests a flat arrangement of manually positioned elements without meaningful container structure (G2)."],
+  layer_label: "G1~G2"
 };
