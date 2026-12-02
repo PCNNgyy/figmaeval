@@ -1,5 +1,7 @@
 # FigmaEval
 
+English | [简体中文](README.zh-CN.md)
+
 [Browse all 84 tasks](https://pcnngyy.github.io/figmaeval/#dataset) · [Download native Figma files](https://github.com/PCNNgyy/figmaeval/releases/tag/dataset-native-2026-12-02) · [Evaluation protocol](benchmark/docs/evaluation.md) · [Benchmark code](benchmark/) · [Paper PDF](https://pcnngyy.github.io/figmaeval/paper/figmaeval.pdf)
 
 Benchmark implementation and interactive project page for **FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design**.
