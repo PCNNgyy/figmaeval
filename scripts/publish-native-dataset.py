@@ -10,6 +10,8 @@ from pathlib import Path
 from pathlib import PurePosixPath
 import re
 import stat
+import subprocess
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -121,21 +123,76 @@ def add_deterministic_file(archive, path, name):
     archive.writestr(info, path.read_bytes())
 
 
+def check_published(manifest, repository):
+    """Allow immutable release reruns without fetching potentially pruned Git blobs."""
+    tag = manifest['release_tag']
+    request = urllib.request.Request(
+        f'https://api.github.com/repos/{repository}/releases/tags/{tag}',
+        headers={'Accept': 'application/vnd.github+json',
+                 'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                 'X-GitHub-Api-Version': '2022-11-28'})
+    try:
+        with urllib.request.urlopen(request, timeout=60) as response:
+            release = json.load(response)
+    except urllib.error.HTTPError as error:
+        if error.code == 404:
+            return False
+        raise
+    if release['draft']:
+        return False
+    if release['tag_name'] != tag:
+        raise ValueError('Unexpected published release tag')
+    expected = {r['id'] + '.fig': r for r in manifest['tasks']}
+    names = set(expected) | {'figmaeval-native-tasks.zip', 'native-manifest.json', 'SHA256SUMS.txt'}
+    assets = release['assets']
+    if len(assets) != len(names) or {a['name'] for a in assets} != names:
+        raise ValueError('Published release has an incomplete or unexpected asset inventory')
+    for asset in assets:
+        if asset['state'] != 'uploaded' or asset['size'] <= 0:
+            raise ValueError('Published release contains an incomplete asset: ' + asset['name'])
+        if asset['name'] in expected:
+            row = expected[asset['name']]
+            if asset['size'] != row['bytes']:
+                raise ValueError('Published native file size differs: ' + asset['name'])
+            if asset.get('digest') and asset['digest'] != 'sha256:' + row['sha256']:
+                raise ValueError('Published native file digest differs: ' + asset['name'])
+    with tempfile.TemporaryDirectory(prefix='figmaeval-release-check-') as directory:
+        subprocess.run(['gh', 'release', 'download', tag, '--repo', repository,
+                        '--pattern', 'native-manifest.json', '--dir', directory], check=True)
+        published = json.loads((Path(directory) / 'native-manifest.json').read_text())
+    published['tasks'] = validate_manifest(published)
+    if published != manifest:
+        raise ValueError('Published release differs from reviewed manifest; use a new release tag')
+    return True
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--manifest', type=Path, required=True)
-    parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--output', type=Path)
     parser.add_argument('--local-source', type=Path, help='Validate local exports instead of downloading')
+    parser.add_argument('--check-published', action='store_true',
+                        help='Check immutable published assets before fetching any Git blobs')
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text())
     records = validate_manifest(manifest)
     manifest['tasks'] = records
-    args.output.mkdir(parents=True, exist_ok=True)
-    if any(args.output.iterdir()):
-        raise ValueError('Output directory must be empty; refusing stale release assets')
     repository = os.environ.get('GITHUB_REPOSITORY', 'PCNNgyy/figmaeval')
     if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repository):
         raise ValueError('Invalid GitHub repository')
+    if args.check_published:
+        published = check_published(manifest, repository)
+        if os.environ.get('GITHUB_OUTPUT'):
+            with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+                output.write('already_published=' + str(published).lower() + '\n')
+        print('Complete identical dataset is already published; no Git blobs needed.'
+              if published else 'No published dataset yet; continue verification and packaging.')
+        return
+    if args.output is None:
+        parser.error('--output is required unless --check-published is used')
+    args.output.mkdir(parents=True, exist_ok=True)
+    if any(args.output.iterdir()):
+        raise ValueError('Output directory must be empty; refusing stale release assets')
 
     def materialize(row):
         dest = args.output / (row['id'] + '.fig')

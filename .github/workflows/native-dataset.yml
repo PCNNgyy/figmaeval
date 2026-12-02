@@ -20,11 +20,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check for an identical complete published dataset
+        id: existing
+        run: python scripts/publish-native-dataset.py --manifest dataset-release/native-v1.json --check-published
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Verify and package reviewed native files
+        if: steps.existing.outputs.already_published != 'true'
         run: python scripts/publish-native-dataset.py --manifest dataset-release/native-v1.json --output native-release
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Publish downloadable dataset
+        if: steps.existing.outputs.already_published != 'true'
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
