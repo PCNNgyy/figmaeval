@@ -1,16 +1,22 @@
 # Complete FigmaEval task set / 完整测试题库
 
-This release includes **all 84 tasks and 783 required screens**. Each task has a full captured design brief and Foundations text, exact screen names and goals, and a read-only Figma starter link. The 84 briefs are directly readable on GitHub; [tasks.json](tasks.json) is the machine-readable index.
+This release includes **all 84 tasks and 783 required screens**. Start with the [interactive task catalog](https://pcnngyy.github.io/figmaeval/#dataset) or [download the native Figma task files](https://github.com/PCNNgyy/figmaeval/releases/tag/dataset-native-2026-12-02). This directory is the text edition: full captured design briefs and Foundations text, exact screen names and goals, and historical Figma references. [tasks.json](tasks.json) is the machine-readable index.
 
-本目录公开全部 **84 道题、783 个必交付屏幕**。点击下表题目可查看完整任务说明与已采集的 Foundations 文本，包括逐屏目标、必需内容、固定数据和原型连接要求；参考文件链接位于各题开头。组件与图片等原生素材通过 Figma Starter File 获取。
+本目录公开全部 **84 道题、783 个必交付屏幕**。建议先打开[题目浏览页](https://pcnngyy.github.io/figmaeval/#dataset)，或下载[原生 `.fig` 文件包](https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/figmaeval-native-tasks.zip)并导入自己的 Figma。原生文件包含题目、Foundations、组件与图片素材；无需先配置 Claude Code 或评测脚本。下表保留完整 Markdown 题目，供检索和程序化使用。
 
 ## Use the tasks
 
-Read the brief before designing. Copy the starter into a new writable Figma file for each task/model, inspect its Foundations, Components and Media pages, and deliver native editable designs in `03 · Workspace`. Source files may call the media page `04 · Media`; the current strict inference harness expects `03 · Media`. Normalize the page label in your writable copy before running that harness. Do not edit the read-only starter.
+Import the downloaded `.fig` file from the Figma file browser into your own Drafts, or duplicate an accessible public Figma starter. Read Start Here, inspect Foundations, Components and Media, and create your designs in `03 · Workspace` (add that page if absent). Use a separate writable copy for each task/model.
+
+For automated evaluation only: source files may call the media page `04 · Media`; the current strict inference harness expects `03 · Media`. Normalize the page label in your writable copy before running that harness. See the [framework setup](../README.md) after you have a usable task file.
 
 The JSON index provides `id`, `title`, `platform`, category, `starter_url`, `brief`, `brief_sha256`, `expected_screens`, `required_frames`, per-screen goals/types and the captured-page inventory. IDs follow the released screen inventory. All 783 frame names occur in the corresponding source text. The inventory includes distinct required states and overlays; an older Arena extraction can omit headings and should not be substituted for this list.
 
-The briefs preserve source wording, including any inconsistent frame references. They are captured text, not `.fig` archives or a reconstruction of the component/media libraries. Figma links are external references: access depends on the file owner's current sharing settings and was not revalidated by this text release. Task publication does not change file permissions. Source artwork, fonts and UI kits retain their original terms; this release does not grant additional rights to those assets.
+The briefs preserve source wording, including any inconsistent frame references. Native archives are distributed separately through GitHub Releases, with per-file SHA-256 checksums and provenance. Downloads were checked against the captured task text and for an empty or absent Workspace.
+
+An anonymous access check on 2026-12-02 found 11 original links with public-view metadata and 73 requiring access. Some original references are historical run copies. These links remain in the text corpus for traceability; the website labels access restrictions and recommends reviewed native downloads. A public sharing check does not guarantee browser rendering, and sharing settings can change. Publishing the dataset does not change source file permissions.
+
+Source artwork, fonts and UI kits retain their original terms; this release does not grant additional rights to those assets.
 
 For scoring and the exact limits of layer evidence, see [evaluation.md](../docs/evaluation.md). 固定量表的 G1/G2 检查命名和层级；视觉布局与 Auto Layout 的区别见该说明。
 

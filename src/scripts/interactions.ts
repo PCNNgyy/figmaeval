@@ -15,8 +15,8 @@ function selectPreview(value: string) {
   previews.forEach(preview => { preview.hidden = preview.dataset.preview !== value; });
   const detail = $<HTMLAnchorElement>('gallery-detail');
   const starter = value === 'starter';
-  detail.textContent = starter ? 'Explore the starter file ↘' : data.tasks[Number(value)].screen + ' ↘';
-  detail.hash = starter ? 'benchmark' : 'showcase';
+  detail.textContent = starter ? 'Read Foodgo brief' : data.tasks[Number(value)].screen;
+  detail.href = starter ? `${base}tasks/task-003/` : '#showcase';
 }
 
 function showPreview(value: string) {
@@ -49,7 +49,7 @@ tabs.forEach((tab,index) => {
 const canvas = document.querySelector<HTMLElement>('.design-canvas')!;
 const galleryPlay = $<HTMLButtonElement>('gallery-play');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-let playing = !reducedMotion.matches;
+let playing = false;
 let inView = false;
 let slideTimer: ReturnType<typeof setTimeout> | undefined;
 
@@ -248,3 +248,39 @@ $('copy-citation').addEventListener('click',async () => {
     $('copy-status').textContent = 'Copy unavailable. Select and copy the citation below.';
   }
 });
+
+
+// Filter the full dataset locally; the server-rendered links also work without JavaScript.
+const taskCards = [...document.querySelectorAll<HTMLElement>('[data-dataset-task]')];
+const taskSearch = $<HTMLInputElement>('task-search');
+const taskPlatform = $<HTMLSelectElement>('task-platform');
+const taskCategory = $<HTMLSelectElement>('task-category');
+const moreTasks = $<HTMLButtonElement>('more-tasks');
+let visibleTaskLimit = 12;
+function filterTasks(reset = true) {
+  if (reset) visibleTaskLimit = 12;
+  const query = taskSearch.value.trim().toLowerCase();
+  const words = query.split(/\s+/).filter(Boolean);
+  const matching = taskCards.filter(card =>
+    words.every(word => card.dataset.search!.includes(word)) &&
+    (!taskPlatform.value || card.dataset.platform === taskPlatform.value) &&
+    (!taskCategory.value || card.dataset.category === taskCategory.value));
+  const visible = new Set(matching.slice(0, visibleTaskLimit));
+  taskCards.forEach(card => { card.hidden = !visible.has(card); });
+  $('task-count').textContent = `${matching.length} ${matching.length === 1 ? 'task' : 'tasks'}${matching.length > visibleTaskLimit ? ` · showing ${visibleTaskLimit}` : ''}`;
+  $('no-tasks').hidden = matching.length > 0;
+  moreTasks.hidden = matching.length <= visibleTaskLimit;
+  moreTasks.textContent = `Show ${Math.min(12, matching.length - visibleTaskLimit)} more tasks`;
+}
+for (const input of [taskSearch, taskPlatform, taskCategory]) input.addEventListener('input', () => filterTasks());
+$('reset-task-filters').addEventListener('click', () => {
+  taskSearch.value = ''; taskPlatform.value = ''; taskCategory.value = '';
+  filterTasks(); taskSearch.focus();
+});
+moreTasks.addEventListener('click', () => {
+  const nextCardIndex = taskCards.filter(card => !card.hidden).length;
+  visibleTaskLimit += 12; filterTasks(false);
+  const newlyVisible = taskCards.filter(card => !card.hidden)[nextCardIndex];
+  newlyVisible?.querySelector<HTMLAnchorElement>('h3 a')?.focus();
+});
+filterTasks();

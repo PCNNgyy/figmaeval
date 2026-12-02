@@ -1,0 +1,44 @@
+---
+import { datasetTasks, readBrief, dataFileUrl, fileSize } from '../../data/dataset';
+import { project } from '../../data/paper';
+import '../../styles/global.css';
+export function getStaticPaths() {
+  return datasetTasks.map(task => ({ params: { id: task.id }, props: { task } }));
+}
+const { task } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const brief = readBrief(task.id);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={`${task.title}: ${task.expected_screens} required ${task.platform.toLowerCase()} screens. Open the Figma starter and read the complete FigmaEval design brief.`} />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="canonical" href={new URL(`${base}tasks/${task.id}/`, Astro.site).href} />
+    <title>{task.title} · FigmaEval task</title>
+  </head>
+  <body>
+    <a href="#task-main" class="skip-link">Skip to task brief</a>
+    <header class="masthead"><div class="masthead-inner page-width"><a class="site-brand" href={base}><img src={`${base}favicon.svg`} width="28" height="28" alt="" />FigmaEval</a><nav aria-label="Page sections"><a href={`${base}#dataset`}>All 84 tasks</a><a href={`${base}#downloads`}>Downloads</a><a href={`${base}#evaluation`}>Evaluation</a></nav></div></header>
+    <main id="task-main" class="page-width task-detail">
+      <div class="task-detail-heading">
+        <p class="eyebrow">{task.id} · {task.platform} · {task.categoryLabel}</p>
+        <h1>{task.title}</h1>
+        <p>{task.expected_screens} required screens. One complete design task.</p>
+        <div class="hero-actions">{task.availability?.native_url && <a class="button cover-primary" href={dataFileUrl(task.availability.native_url, base)} download>Download .fig{task.availability.bytes ? ` · ${fileSize(task.availability.bytes)}` : ''}</a>}<a class={`button ${task.availability?.native_url ? 'button-white' : 'cover-primary'}`} href={task.starter_url} target="_blank" rel="noopener noreferrer">{task.restricted ? 'Figma · access required' : task.availability?.source_note ? 'Open source in Figma' : 'Open starter in Figma'}</a><a class="text-link" href={`${project.github}/blob/main/benchmark/dataset/tasks/${task.id}.md`} target="_blank" rel="noopener noreferrer">Original Markdown brief</a></div>
+        <p class="task-access-note">{task.availability?.access === 'public' ? 'Public link verified without a Figma account.' : task.restricted ? (task.availability?.native_url ? 'This shared Figma link requires access permission. Import the local .fig file into your own workspace to start immediately.' : 'This shared Figma link requires access permission. A local .fig download is not available yet.') : 'Public access to this Figma link has not yet been verified.'} {task.restricted ? '' : 'Sign in to duplicate into your own Drafts, or import the local .fig file when available.'}</p>
+        {task.availability?.source_note && <p class="task-source-note">{task.availability.source_note}</p>}
+      </div>
+      <div class="task-detail-layout">
+        <aside class="task-inventory" aria-labelledby="screens-title"><h2 id="screens-title">Required screens</h2><p>Use these frame names in your deliverable.</p><ol>{task.screens.map(screen => <li><strong>{screen.name}</strong>{screen.goal && <p>{screen.goal}</p>}</li>)}</ol><a class="text-link" href={`${base}#dataset`}>Explore another task</a></aside>
+        <article class="task-full-brief" aria-label="Complete captured task brief">
+          <div class="brief-reading-note"><strong>The complete brief</strong><p>The source wording below is preserved. Open the Figma file for the native components and media; this text contains the task instructions and design foundations.</p></div>
+          {brief.map(block => block.heading ? <h2>{block.text}</h2> : <p class="brief-text">{block.text}</p>)}
+        </article>
+      </div>
+    </main>
+    <footer class="page-width site-footer"><a href={base} class="footer-brand">FigmaEval<span>.</span></a><p>84 design tasks. 783 required screens.</p><a href={`${base}#dataset`}>Back to the dataset</a></footer>
+  </body>
+</html>

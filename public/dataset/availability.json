@@ -1,0 +1,636 @@
+{
+  "checked_at": "2026-12-02T10:02:30.901782+00:00",
+  "tasks": [
+    {
+      "id": "task-001",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-001.fig",
+      "bytes": 352220,
+      "sha256": "cc0a135e25200bf2984531a7e4ebc653206e105f27f2ed933bf40cc9b021c6e2"
+    },
+    {
+      "id": "task-002",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-002.fig",
+      "bytes": 1213215,
+      "sha256": "330a8ef7d77bb1903c5d23e632c552fbfa4d7d0a4a90abb58727a0f642c0a23f"
+    },
+    {
+      "id": "task-003",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-003.fig",
+      "bytes": 14645472,
+      "sha256": "8d9b6170aa8ee5c569b68c9c6f4822c7195d6acf9eafff9ab58a983abb26dbde"
+    },
+    {
+      "id": "task-004",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-004.fig",
+      "bytes": 376283,
+      "sha256": "4e4aa435835f6d67c0d8293d793110d218aa0ea922c01f1b27ce1f55c590a8eb"
+    },
+    {
+      "id": "task-005",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-005.fig",
+      "bytes": 11112552,
+      "sha256": "6854b9d6a311a9c6dfd8499feb60786e9aff472b717d219742f764a6426845f6"
+    },
+    {
+      "id": "task-006",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-006.fig",
+      "bytes": 3233984,
+      "sha256": "c9e8d083dbe643f7e6b9c5a11392343ee2d7b7958f054043f4145467f3d0e7f6"
+    },
+    {
+      "id": "task-007",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-007.fig",
+      "bytes": 996755,
+      "sha256": "f395313cd9d22e18331c8ef95168c55500d52810249a7209403d74d60b9f7510"
+    },
+    {
+      "id": "task-008",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-008.fig",
+      "bytes": 1098732,
+      "sha256": "d37d8791c2f48870a069d502a19fb1e6136a686a2cd160421df01613edab3335"
+    },
+    {
+      "id": "task-009",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-009.fig",
+      "bytes": 3548115,
+      "sha256": "b007dd6efc20f4aae3b41a520198dd482e04d85556ac39d738305cc03f25bfe8"
+    },
+    {
+      "id": "task-010",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-010.fig",
+      "bytes": 583391,
+      "sha256": "106a309ea078b7606fd6af8e719c232d59ed4e51a29477f9c2dcc393bb02470a"
+    },
+    {
+      "id": "task-011",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-011.fig",
+      "bytes": 3081555,
+      "sha256": "7fcc71cf27706e584aa65cbc5dd042b4e68301cb5e81f0803ecfde06e778f815"
+    },
+    {
+      "id": "task-012",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-012.fig",
+      "bytes": 488661,
+      "sha256": "60eb15ecf5dde7e9ead30688a0dbdb8d5cb5462f2f690a11d98da6e0f0ae3af6"
+    },
+    {
+      "id": "task-013",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-013.fig",
+      "bytes": 2686989,
+      "sha256": "b957bb6e48203a5d39db2ef4d96e0fae3e4f1aa39699c9e83d5e4b7a0fc3332a"
+    },
+    {
+      "id": "task-014",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-014.fig",
+      "bytes": 822869,
+      "sha256": "10562367f4962555337ce34833c1aaeeeadff3a917afede1aba275a82a309ae5"
+    },
+    {
+      "id": "task-015",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-015.fig",
+      "bytes": 331152,
+      "sha256": "8088ea8ffca61fe861e80c5814c0c574b7e8176ccb3933d183b50a7079cf5fb2"
+    },
+    {
+      "id": "task-016",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-016.fig",
+      "bytes": 235772,
+      "sha256": "a6016c54c8d101d2cfcdb3f8bb5bc6b8a0084501826182b7e20caafb28ad6f47"
+    },
+    {
+      "id": "task-017",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-017.fig",
+      "bytes": 1474081,
+      "sha256": "4591aa974e1621b99b1e2b1a34acbc3ecc63a0f063224a5e03ffffc7ac664e29"
+    },
+    {
+      "id": "task-018",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-018.fig",
+      "bytes": 1810846,
+      "sha256": "c9524a0a56edce973b6210b1850612a0f0bc9655d9d98e7554889a17c7b70452"
+    },
+    {
+      "id": "task-019",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-019.fig",
+      "bytes": 192587,
+      "sha256": "eec395dbf785c4b1cd02ea780bb972b80413a4581d5867c66f7147bdd573fb0a"
+    },
+    {
+      "id": "task-020",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-020.fig",
+      "bytes": 5517113,
+      "sha256": "464c28b8fffb883944a719b0f7f014d58be1dbb8870f9479eae3da0d5644ae15"
+    },
+    {
+      "id": "task-021",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-021.fig",
+      "bytes": 8148022,
+      "sha256": "d7b9039cc3bed618e9466101c10b42f5a78bd86c6046615312b3ec814c1fbe16"
+    },
+    {
+      "id": "task-022",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-022.fig",
+      "bytes": 3231676,
+      "sha256": "da50bfb05d8e947f23762cf35ea970d0b7600ef0b8496aaf16cc00c96dd7d885"
+    },
+    {
+      "id": "task-023",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-023.fig",
+      "bytes": 1179442,
+      "sha256": "4e12d385095e5cdaf484ee3c31944af19d6876591d27c0bb8990bad52590fd37"
+    },
+    {
+      "id": "task-024",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-024.fig",
+      "bytes": 1359217,
+      "sha256": "4987733ab8aba3b6d7115632a33c04c618f07ea27720daada941d02d331dbd9f"
+    },
+    {
+      "id": "task-025",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-025.fig",
+      "bytes": 1544450,
+      "sha256": "5357330fedaa565883feadd897348b4f9c57fecc897d5a9a7b7764edf1237b95"
+    },
+    {
+      "id": "task-026",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-026.fig",
+      "bytes": 3776828,
+      "sha256": "8983aaf4caa11b25954641d2e4ad898ae3f85a37c67ae368c4ecc2d9bc192243"
+    },
+    {
+      "id": "task-027",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-027.fig",
+      "bytes": 223935,
+      "sha256": "246c75f7d3ee7b9691b35ea35f598258bf1549791d2b4f73f5048b65cb25c5a6"
+    },
+    {
+      "id": "task-028",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-028.fig",
+      "bytes": 474644,
+      "sha256": "536fcc35ab44c0dfdf12e1fbd02f2c3e6dd59d527a78c3338409302149456154"
+    },
+    {
+      "id": "task-029",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-029.fig",
+      "bytes": 703861,
+      "sha256": "4fa876e07350d546275afffcadd4e4e5044ae93428195e75f119abde30831dc2"
+    },
+    {
+      "id": "task-030",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-030.fig",
+      "bytes": 625503,
+      "sha256": "f73042e2773af4d1461c7f2414aef4ea90af447fd12d17a6932b80291f82b548",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-031",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-031.fig",
+      "bytes": 1185531,
+      "sha256": "a7033651dddf8d4b876a6f9a2d61e979b62f9b6cd1687ff50545f3d6db4aff23",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-032",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-032.fig",
+      "bytes": 2351407,
+      "sha256": "c70e71afff778be2e6a2029d69d83ddc5f66ef15530fbccdeb10e64f36bd7cb8",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-033",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-033.fig",
+      "bytes": 1533134,
+      "sha256": "3f107dfdd42840c6bbb54b9a1ea72bf45434fb945995c0ca198c9ad9caaca933",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-034",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-034.fig",
+      "bytes": 1811881,
+      "sha256": "651b9b9021b8962b68b172b737c27b81a491d120ff3f932f7abd5e55eae0ef72",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-035",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-035.fig",
+      "bytes": 578531,
+      "sha256": "4e17fd125a4ceacdd810aed4b489c222671be127d0aad106840c69e9e8414876",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-036",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-036.fig",
+      "bytes": 831222,
+      "sha256": "4b1731230f3efa9eb7042d02ff503814ce66119ebd31a9aa3591c5abd26cf34b",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-037",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-037.fig",
+      "bytes": 1003693,
+      "sha256": "dbc806a360aa3addb7a20ed9cf4dd6ce9c9db41967bff29b751ab2b3e0ccf74f",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-038",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-038.fig",
+      "bytes": 1332386,
+      "sha256": "24b94d980d51ec88ee6ea401761a5feba9c376a37e1dc6ecaacfdeb94782e2c8",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-039",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-039.fig",
+      "bytes": 1212316,
+      "sha256": "23b967c46e20a84e6c1a74cb149c231c4677f23ecd650e21506c1b7be87b50c1",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-040",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-040.fig",
+      "bytes": 2475431,
+      "sha256": "4a826915e6dbeb7b59eb054463b2aa002e636c4d1a70dcb50ddcd9aee9e682da",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-041",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-041.fig",
+      "bytes": 1071157,
+      "sha256": "6aa9eda7746d72a04358011b162aa5f68b24c3a638ed740e3b9e33c4064337f2",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-042",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-042.fig",
+      "bytes": 614271,
+      "sha256": "b12eb342123236e4259c7ff119f5a101d71900553af535b48a13e5f2a6196441",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-043",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-043.fig",
+      "bytes": 405640,
+      "sha256": "bb7ef92eeb7294143e7e24a3fc1c0024af27904f33fe28d1e74aa290418dc51c"
+    },
+    {
+      "id": "task-044",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-044.fig",
+      "bytes": 1312305,
+      "sha256": "c606d9f17cfba3cebe51d874a43cc88c6038cce2eae3a7637511eb0b327b3b61"
+    },
+    {
+      "id": "task-045",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-045.fig",
+      "bytes": 730116,
+      "sha256": "b41e5d6522f8424f2707d4e3b1fd288a89352ae50398ea0a221384b13eee956c"
+    },
+    {
+      "id": "task-046",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-046.fig",
+      "bytes": 2763505,
+      "sha256": "90ca283a6b8c5e8419cce6d671c77df6bdedf6c47fc00af351a00d8bf3ed4173"
+    },
+    {
+      "id": "task-047",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-047.fig",
+      "bytes": 2773729,
+      "sha256": "e8d1868e3a2337e16a76442df00fbf917ba99a6b99e17d7ebd1a5bb097fc8d53"
+    },
+    {
+      "id": "task-048",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-048.fig",
+      "bytes": 5230256,
+      "sha256": "37e83c2d51af1b7a9dd90e5a2a67cd859fe199050445936813fc611e6395960a"
+    },
+    {
+      "id": "task-049",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-049.fig",
+      "bytes": 317846,
+      "sha256": "c898e6321078ddf780d13fb17e3377c211548d605654b336e67d033b7d5d0564"
+    },
+    {
+      "id": "task-050",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-050.fig",
+      "bytes": 261657,
+      "sha256": "36c69b4eb29401d3f8527cd6eb4b7ce1ae60b45d14d5d89526db7f8a276e7e39"
+    },
+    {
+      "id": "task-051",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-051.fig",
+      "bytes": 221862,
+      "sha256": "ff7fc13a5ab39d7147cacde7c107328f79a4221e6dfdd748cb7bf5e9d7beb1b1"
+    },
+    {
+      "id": "task-052",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-052.fig",
+      "bytes": 241403,
+      "sha256": "c7e3ad9b3ae8a4051969c43a8fde8f32a6e586fe4762e16c5e0caa0f55b512c4"
+    },
+    {
+      "id": "task-053",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-053.fig",
+      "bytes": 2487313,
+      "sha256": "71be00fc56c12ce1c0376b347db6e063a552323b65c01d8add6c658d0e834fe1"
+    },
+    {
+      "id": "task-054",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-054.fig",
+      "bytes": 954800,
+      "sha256": "de63234174c1f2359e0fe760d8e03576af91456d1b097b1d4d0a258fe7130213"
+    },
+    {
+      "id": "task-055",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-055.fig",
+      "bytes": 900632,
+      "sha256": "b9b6d94fe215782ae67f2b642d22fc4e677881f0b8869ea9433a143678af26fc"
+    },
+    {
+      "id": "task-056",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-056.fig",
+      "bytes": 696883,
+      "sha256": "9eadf7b5f650c2ffad68b864dacae892211897c02db60e5fcaf1c296761ba3fe"
+    },
+    {
+      "id": "task-057",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-057.fig",
+      "bytes": 1267504,
+      "sha256": "9f6b2acab5197e6ea0c80698d090b493cf0701d77b0d0a940683013b4fd14ba8"
+    },
+    {
+      "id": "task-058",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-058.fig",
+      "bytes": 241608,
+      "sha256": "2fec2671abb3eb4c4146c8b327eaf6ed1b81dac96591636e3826259770690f08"
+    },
+    {
+      "id": "task-059",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-059.fig",
+      "bytes": 1415317,
+      "sha256": "0beaacacaf9b3e48ecc6494440955f4072922743dd567667748af5dd6c3df2b6"
+    },
+    {
+      "id": "task-060",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-060.fig",
+      "bytes": 675147,
+      "sha256": "f939a4bc9bfee083d66a1836728e7199fc6cab53b52bc2f326fc8780fd3bdb7b"
+    },
+    {
+      "id": "task-061",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-061.fig",
+      "bytes": 1122889,
+      "sha256": "1d25ccac6688d837b48050dc39b9ed0bac34459298593e586671e98616f118e8"
+    },
+    {
+      "id": "task-062",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-062.fig",
+      "bytes": 634462,
+      "sha256": "37882119d79ac4865c0c856c6203ad574acc5ef1ef4873ec81b8f09be85b7e53"
+    },
+    {
+      "id": "task-063",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-063.fig",
+      "bytes": 855354,
+      "sha256": "8dbc1ab43fb18156c72ad02c584d07719b078a7abb212e273ffa12ebd5176695",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-064",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-064.fig",
+      "bytes": 3318614,
+      "sha256": "f71fdb18659fd9069ea719e1ba1cd27490ed14d54768e25d18f628c93795efa0",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-065",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-065.fig",
+      "bytes": 1302497,
+      "sha256": "17dec10eb5d0689508d99dd7769619f97975f9c49a6aa0b939a20e4824ebdbfe",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-066",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-066.fig",
+      "bytes": 661978,
+      "sha256": "b80aa11aa637aff38b9d813f9b9b0a765a0f6650afdea8d976ca5dd4ba11e663",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-067",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-067.fig",
+      "bytes": 4526983,
+      "sha256": "d487e625523e78497af23f9cb227076f564d38d8a6bc10842eea2fc3819da1e7",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-068",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-068.fig",
+      "bytes": 2295921,
+      "sha256": "dd7afb678153042315bb8df65bf3a5dcff8cf21c9193095dd53769c50a9afce1",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-069",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-069.fig",
+      "bytes": 4486296,
+      "sha256": "a98410ac3208c30915704a1f2607bdff02dea9020eb04a8448983d00fc866de6",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-070",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-070.fig",
+      "bytes": 2411913,
+      "sha256": "49064885f2cd84d1b56d6530115a04249c0eb67667dfdcfb45e24357fcec839d",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-071",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-071.fig",
+      "bytes": 244351,
+      "sha256": "39817274e2a5a0b2551c7b00eff16fd71c451351e75a6e1c8b03465def255b36",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-072",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-072.fig",
+      "bytes": 1318329,
+      "sha256": "afe2e415e0ca719fc541f06ebf50d763b507775528a7b0368e47ba4654d0fc80",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-073",
+      "access": "public",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-073.fig",
+      "bytes": 689612,
+      "sha256": "f3d1ecf993546cf30b863998544b43f946ae51ac978a1820aa27386e99f589ce",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-074",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-074.fig",
+      "bytes": 282731,
+      "sha256": "b1df055cc91a21fe60bee5a7563fbc77ff1057af9b44ae36db3989aaa069c339",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-075",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-075.fig",
+      "bytes": 473766,
+      "sha256": "b70e7ed7fc3a492b6c88d52d51032b82b7e5be1bedc85fb7f12c90032c7fc03c",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-076",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-076.fig",
+      "bytes": 277609,
+      "sha256": "61e289da5ab3106f567be3b7a6b9b1b6ca096e62f2c1c2ea6f9240a5c557f773",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-077",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-077.fig",
+      "bytes": 512565,
+      "sha256": "5a7750199a1f31a864d4232550154b92ca29f317925811a38e0bfae40a7d0ae3",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-078",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-078.fig",
+      "bytes": 2172494,
+      "sha256": "4aa35aa304cd639a55ebd5ae31e22f4e5a0fb1ba3239bfc69db573c37e6ffa59",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-079",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-079.fig",
+      "bytes": 1041015,
+      "sha256": "335b9693407afeb746d6a1e8f21e89b727dc36ed698599c76ad5d6c9a2000a1d",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-080",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-080.fig",
+      "bytes": 570174,
+      "sha256": "55d56135a04a0a7701af57cf582b0afa724b9631414d658c4d0fb4e67efd8d38",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-081",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-081.fig",
+      "bytes": 342456,
+      "sha256": "06ebf5aee949b4b1ff1cf789b307fc21804795b845389e87117653604b91ecf1",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-082",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-082.fig",
+      "bytes": 608212,
+      "sha256": "cbda1b7c248146e1152c61014cc2c3998194c0518e937b9211ecf8f4078b5ec3",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-083",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-083.fig",
+      "bytes": 785280,
+      "sha256": "2c0c84a937f9a207d04d441ace9bf27f9389d35e63bb8ba5807b6268b69df437",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    },
+    {
+      "id": "task-084",
+      "access": "restricted",
+      "native_url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/task-084.fig",
+      "bytes": 341492,
+      "sha256": "a361d4b90e27cc31a726ff186b7a104fb846bde674e17738c5aaed488f450423",
+      "source_note": "This historical Figma reference is a run copy. Use the reviewed local .fig template to start this task."
+    }
+  ],
+  "bundles": [
+    {
+      "url": "https://github.com/PCNNgyy/figmaeval/releases/download/dataset-native-2026-12-02/figmaeval-native-tasks.zip",
+      "label": "Download all 84 .fig files",
+      "bytes": 145302427,
+      "sha256": "0767cd2c3741afc93433273c12cd1ffc8961a5813dae5d13570c412cf2b42e23"
+    }
+  ]
+}
