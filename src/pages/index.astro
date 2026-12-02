@@ -109,10 +109,11 @@ const icons = {
           <p class="section-aside">84 briefs · 783 required screens.<br />Choose a task below to see exactly what to build.</p>
         </div>
         <div class="dataset-intro">
-          <div><strong>Use the original Figma file</strong><p>Choose a verified public link to explore a starter in Figma. Links marked “Access required” may need permission; use the local .fig download when available.</p></div>
-          <div><strong>Or import a local copy</strong><p>Download a <code>.fig</code> file and import it into your Figma workspace. <a href="#downloads">See the available downloads</a>.</p></div>
+          <div><strong>Download and import a task</strong><p>Download a <code>.fig</code> file and import it into your own Figma workspace. No permission to the original shared file is needed. <a href="#downloads">Get the task files</a>.</p></div>
+          <div><strong>Or open the original Figma link</strong><p>Public links can be viewed directly. If a link asks for access, use that task’s <code>.fig</code> download to get started.</p></div>
         </div>
-        {publicCount > 0 && <p class="access-note"><span class="access-badge">{publicCount} / 84 public links verified</span> Checked without a Figma account{availability.checked_at ? ` on ${availability.checked_at.slice(0, 10)}` : ''}. Sign in to Figma to duplicate or edit your own copy.</p>}
+        {nativeCount > 0 && <p class="access-note"><span class="access-badge">{nativeCount} {nativeCount === datasetTasks.length ? 'tasks · complete .fig dataset available' : 'tasks available as .fig downloads'}</span> Download a task below or <a href="#downloads">get the full archive</a>. Sign in to your own Figma account to import and edit.</p>}
+        {publicCount > 0 && <details class="source-access-details"><summary>Original Figma link access</summary><p>{publicCount} original links were verified as publicly viewable without a Figma account{availability.checked_at ? ` on ${availability.checked_at.slice(0, 10)}` : ''}; {datasetTasks.filter(task => task.restricted).length} require access permission. This is the sharing status of the original links. The .fig downloads above are available independently of those permissions.</p></details>}
         <form class="dataset-filters" role="search" aria-label="Find a design task" onsubmit="return false">
           <label class="dataset-search"><span>Search tasks</span><input id="task-search" type="search" placeholder="Try Foodgo, finance, or a screen name…" aria-controls="dataset-grid" /></label>
           <label><span>Platform</span><select id="task-platform" aria-controls="dataset-grid"><option value="">All platforms</option><option value="Phone">Phone</option><option value="Web">Web</option></select></label>
